@@ -9,7 +9,8 @@ interface Props {
   onNodeClick: (id: string) => void;
 }
 
-const NODE_R = 14;
+const NODE_R = 9;
+const radiusOf = (n: GraphNode) => NODE_R + Math.min(n.sitelinks / 40, 5);
 const imageCache = new Map<string, HTMLImageElement | "loading" | "failed">();
 
 /** Lazy-load an avatar once; returns the image when ready. */
@@ -69,8 +70,22 @@ export default function GraphCanvas({ nodes, links, focusId, onNodeClick }: Prop
     return map;
   }, [links]);
 
+  // Spread nodes out: strong repulsion, long links (shorter for parent-child so families cluster).
   useEffect(() => {
-    const t = setTimeout(() => fgRef.current?.zoomToFit(500, 60), 600);
+    const fg = fgRef.current;
+    if (!fg) return;
+    fg.d3Force("charge")?.strength(-450).distanceMax(600);
+    fg.d3Force("link")?.distance((l: GraphEdge) => (l.type === "parent_child" ? 90 : 150));
+    fg.d3ReheatSimulation();
+  }, [graphData]);
+
+  useEffect(() => {
+    const t = setTimeout(() => {
+      const fg = fgRef.current;
+      if (!fg) return;
+      fg.zoomToFit(500, 90);
+      setTimeout(() => fg.zoom() > 2.5 && fg.zoom(2.5, 300), 600);
+    }, 1500);
     return () => clearTimeout(t);
   }, [graphData]);
 
@@ -81,7 +96,7 @@ export default function GraphCanvas({ nodes, links, focusId, onNodeClick }: Prop
     (node: any, ctx: CanvasRenderingContext2D, scale: number) => {
       const n = node as GraphNode & { x: number; y: number };
       const isFocus = n.id === focusId;
-      const r = isFocus ? NODE_R * 1.5 : NODE_R;
+      const r = isFocus ? radiusOf(n) * 1.5 : radiusOf(n);
 
       ctx.save();
       ctx.beginPath();
@@ -108,13 +123,17 @@ export default function GraphCanvas({ nodes, links, focusId, onNodeClick }: Prop
       ctx.strokeStyle = isFocus ? "#38bdf8" : "#475569";
       ctx.stroke();
 
-      if (scale > 1.2 || isFocus || hover === n.id) {
-        ctx.font = `${11 / Math.max(scale, 1) + 2}px sans-serif`;
-        ctx.textAlign = "center";
-        ctx.textBaseline = "top";
-        ctx.fillStyle = "#e2e8f0";
-        ctx.fillText(n.name, n.x, n.y + r + 2);
-      }
+      // Name label: constant on-screen size, on a dark pill so it stays readable over edges.
+      const fontPx = (isFocus ? 14 : 11) / scale;
+      ctx.font = `${isFocus ? "600 " : ""}${fontPx}px sans-serif`;
+      const w = ctx.measureText(n.name).width;
+      const ly = n.y + r + 2 / scale;
+      ctx.fillStyle = "rgba(11,15,23,0.85)";
+      ctx.fillRect(n.x - w / 2 - 2 / scale, ly, w + 4 / scale, fontPx + 3 / scale);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      ctx.fillStyle = isFocus ? "#7dd3fc" : "#e2e8f0";
+      ctx.fillText(n.name, n.x, ly + 1.5 / scale);
     },
     [focusId, hover, repaint],
   );
@@ -128,19 +147,26 @@ export default function GraphCanvas({ nodes, links, focusId, onNodeClick }: Prop
         graphData={graphData}
         backgroundColor="#0b0f17"
         nodeRelSize={NODE_R}
+        d3VelocityDecay={0.3}
         nodeCanvasObject={drawNode}
         nodePointerAreaPaint={(node, color, ctx) => {
           const n = node as GraphNode & { x: number; y: number };
           ctx.fillStyle = color;
           ctx.beginPath();
-          ctx.arc(n.x, n.y, NODE_R * 1.2, 0, 2 * Math.PI);
+          ctx.arc(n.x, n.y, radiusOf(n) * 1.2, 0, 2 * Math.PI);
           ctx.fill();
         }}
         nodeLabel={(n) => (n as GraphNode).name}
         onNodeHover={(n) => setHover(n ? (n as GraphNode).id : null)}
         onNodeClick={(n) => onNodeClick((n as GraphNode).id)}
         linkColor={(l) => EDGE_STYLE[(l as GraphEdge).type].color}
-        linkWidth={(l) => ((l as GraphEdge).type === "parent_child" ? 1 : 2)}
+        linkWidth={(l) => ((l as GraphEdge).type === "parent_child" ? 1.5 : 3)}
+        linkLabel={(l) => {
+          const e = l as unknown as { source: GraphNode; target: GraphNode } & GraphEdge;
+          const years = e.startYear ? ` ${e.startYear}${e.endYear ? "–" + e.endYear : "–"}` : "";
+          const kids = e.sharedChildren?.length ? ` · kids: ${e.sharedChildren.map((c) => c.name).join(", ")}` : "";
+          return `${e.source.name} – ${e.target.name}: ${EDGE_STYLE[e.type].label}${years}${kids}`;
+        }}
         linkLineDash={(l) => EDGE_STYLE[(l as GraphEdge).type].dash ?? null}
         linkCurvature={(l) => curvature.get(l as GraphEdge) ?? 0}
         linkDirectionalArrowLength={(l) => ((l as GraphEdge).type === "parent_child" ? 6 : 0)}
