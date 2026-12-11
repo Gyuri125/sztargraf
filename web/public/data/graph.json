@@ -1,51 +1,3894 @@
-﻿{
-  "meta": { "generatedAt": "2026-12-11T08:00:00Z", "nodeCount": 17, "edgeCount": 17, "mock": true },
-  "nodes": [
-    { "id": "Q35332", "name": "Brad Pitt", "roles": ["actor", "producer"], "birthYear": 1963, "sitelinks": 145 },
-    { "id": "Q32522", "name": "Jennifer Aniston", "roles": ["actor"], "birthYear": 1969, "sitelinks": 120 },
-    { "id": "Q13909", "name": "Angelina Jolie", "roles": ["actor", "director"], "birthYear": 1975, "sitelinks": 150 },
-    { "id": "M_THORNTON", "name": "Billy Bob Thornton", "roles": ["actor"], "birthYear": 1955, "sitelinks": 90 },
-    { "id": "M_MILLER", "name": "Jonny Lee Miller", "roles": ["actor"], "birthYear": 1972, "sitelinks": 60 },
-    { "id": "M_THEROUX", "name": "Justin Theroux", "roles": ["actor", "screenwriter"], "birthYear": 1971, "sitelinks": 50 },
-    { "id": "M_CRUISE", "name": "Tom Cruise", "roles": ["actor", "producer"], "birthYear": 1962, "sitelinks": 140 },
-    { "id": "M_KIDMAN", "name": "Nicole Kidman", "roles": ["actor"], "birthYear": 1967, "sitelinks": 130 },
-    { "id": "M_HOLMES", "name": "Katie Holmes", "roles": ["actor"], "birthYear": 1978, "sitelinks": 80 },
-    { "id": "M_URBAN", "name": "Keith Urban", "roles": ["singer"], "birthYear": 1967, "sitelinks": 70 },
-    { "id": "M_WSMITH", "name": "Will Smith", "roles": ["actor", "singer"], "birthYear": 1968, "sitelinks": 140 },
-    { "id": "M_JADA", "name": "Jada Pinkett Smith", "roles": ["actor"], "birthYear": 1971, "sitelinks": 80 },
-    { "id": "M_ZAMPINO", "name": "Sheree Zampino", "roles": ["actor"], "birthYear": 1967, "sitelinks": 15 },
-    { "id": "M_AFFLECK", "name": "Ben Affleck", "roles": ["actor", "director"], "birthYear": 1972, "sitelinks": 130 },
-    { "id": "M_GARNER", "name": "Jennifer Garner", "roles": ["actor"], "birthYear": 1972, "sitelinks": 90 },
-    { "id": "M_JLO", "name": "Jennifer Lopez", "roles": ["singer", "actor"], "birthYear": 1969, "sitelinks": 140 },
-    { "id": "M_JSMITH", "name": "Jaden Smith", "roles": ["actor", "rapper"], "birthYear": 1998, "sitelinks": 40 }
-  ],
-  "edges": [
-    { "source": "Q35332", "target": "Q32522", "type": "ex_spouse", "startYear": 2000, "endYear": 2005 },
-    { "source": "Q35332", "target": "Q13909", "type": "ex_spouse", "startYear": 2014, "endYear": 2019,
-      "sharedChildren": [
-        { "name": "Maddox", "birthYear": 2001 }, { "name": "Pax", "birthYear": 2003 },
-        { "name": "Zahara", "birthYear": 2005 }, { "name": "Shiloh", "birthYear": 2006 },
-        { "name": "Knox", "birthYear": 2008 }, { "name": "Vivienne", "birthYear": 2008 }
-      ] },
-    { "source": "Q13909", "target": "M_THORNTON", "type": "ex_spouse", "startYear": 2000, "endYear": 2003 },
-    { "source": "Q13909", "target": "M_MILLER", "type": "ex_spouse", "startYear": 1996, "endYear": 1999 },
-    { "source": "Q32522", "target": "M_THEROUX", "type": "ex_spouse", "startYear": 2015, "endYear": 2018 },
-    { "source": "M_CRUISE", "target": "M_KIDMAN", "type": "ex_spouse", "startYear": 1990, "endYear": 2001,
-      "sharedChildren": [ { "name": "Isabella", "birthYear": 1992 }, { "name": "Connor", "birthYear": 1995 } ] },
-    { "source": "M_CRUISE", "target": "M_HOLMES", "type": "ex_spouse", "startYear": 2006, "endYear": 2012,
-      "sharedChildren": [ { "name": "Suri", "birthYear": 2006 } ] },
-    { "source": "M_KIDMAN", "target": "M_URBAN", "type": "spouse", "startYear": 2006 },
-    { "source": "M_WSMITH", "target": "M_JADA", "type": "spouse", "startYear": 1997 },
-    { "source": "M_WSMITH", "target": "M_ZAMPINO", "type": "ex_spouse", "startYear": 1992, "endYear": 1995,
-      "sharedChildren": [ { "name": "Trey", "birthYear": 1992 } ] },
-    { "source": "M_AFFLECK", "target": "M_GARNER", "type": "ex_spouse", "startYear": 2005, "endYear": 2018,
-      "sharedChildren": [ { "name": "Violet", "birthYear": 2005 }, { "name": "Seraphina", "birthYear": 2009 }, { "name": "Samuel", "birthYear": 2012 } ] },
-    { "source": "M_AFFLECK", "target": "M_JLO", "type": "ex_spouse", "startYear": 2022, "endYear": 2024 },
-    { "source": "M_AFFLECK", "target": "M_JLO", "type": "ex_partner", "startYear": 2002, "endYear": 2004 },
-    { "source": "M_WSMITH", "target": "M_JSMITH", "type": "parent_child" },
-    { "source": "M_JADA", "target": "M_JSMITH", "type": "parent_child" },
-    { "source": "Q35332", "target": "M_AFFLECK", "type": "ex_partner", "startYear": 2000, "endYear": 2001, "note": "MOCK: fictional test edge for the pathfinder" },
-    { "source": "M_HOLMES", "target": "M_AFFLECK", "type": "ex_partner", "startYear": 2000, "endYear": 2001, "note": "MOCK: fictional test edge" }
-  ]
+{
+ "meta": {
+  "generatedAt": "2026-12-11T09:04:29Z",
+  "nodeCount": 175,
+  "edgeCount": 177,
+  "mock": false
+ },
+ "nodes": [
+  {
+   "id": "Q22686",
+   "name": "Donald Trump",
+   "roles": [
+    "actor",
+    "business magnate",
+    "businessperson",
+    "chief executive officer",
+    "entrepreneur"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20Presidential%20Portrait%20of%20President%20Donald%20J.%20Trump%20%282025%29%20%283x4%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q22686",
+   "sitelinks": 340
+  },
+  {
+   "id": "Q692",
+   "name": "William Shakespeare",
+   "roles": [
+    "actor",
+    "dramaturge",
+    "playwright",
+    "poet",
+    "stage actor"
+   ],
+   "birthYear": 1564,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q692",
+   "sitelinks": 336
+  },
+  {
+   "id": "Q2831",
+   "name": "Michael Jackson",
+   "roles": [
+    "composer",
+    "dancer",
+    "music executive",
+    "musician",
+    "philanthropist"
+   ],
+   "birthYear": 1958,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201983%20%283x4%20cropped%29%20%28contrast%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2831",
+   "sitelinks": 325
+  },
+  {
+   "id": "Q9960",
+   "name": "Ronald Reagan",
+   "roles": [
+    "actor",
+    "announcer",
+    "anti-communist",
+    "art collector",
+    "character actor"
+   ],
+   "birthYear": 1911,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronald%20Reagan%201981%20presidential%20portrait.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q9960",
+   "sitelinks": 306
+  },
+  {
+   "id": "Q5593",
+   "name": "Pablo Picasso",
+   "roles": [
+    "architectural drafter",
+    "artist",
+    "assemblage artist",
+    "ceramicist",
+    "choreographer"
+   ],
+   "birthYear": 1881,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1973%20Dokfilm%20Picasso%20de%20Lucien%20Clergue%20Condor%20Films.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q5593",
+   "sitelinks": 266
+  },
+  {
+   "id": "Q882",
+   "name": "Charlie Chaplin",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "comedian",
+    "composer",
+    "director"
+   ],
+   "birthYear": 1889,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Chaplin%20portrait%20Getty%201739411952.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q882",
+   "sitelinks": 265
+  },
+  {
+   "id": "Q9696",
+   "name": "John F. Kennedy",
+   "roles": [
+    "anti-communist",
+    "journalist",
+    "naval officer",
+    "politician",
+    "statesperson"
+   ],
+   "birthYear": 1917,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20F.%20Kennedy%2C%20White%20House%20color%20photo%20portrait.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q9696",
+   "sitelinks": 252
+  },
+  {
+   "id": "Q5577",
+   "name": "Salvador Dalí",
+   "roles": [
+    "actor",
+    "artist",
+    "designer",
+    "draftsperson",
+    "film actor"
+   ],
+   "birthYear": 1904,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvador%20Dal%C3%AD%201939.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q5577",
+   "sitelinks": 248
+  },
+  {
+   "id": "Q4616",
+   "name": "Marilyn Monroe",
+   "roles": [
+    "Playboy Playmate",
+    "actor",
+    "autobiographer",
+    "fashion model",
+    "film actor"
+   ],
+   "birthYear": 1926,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn%20Monroe%20in%20How%20to%20Marry%20a%20Millionaire.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q4616",
+   "sitelinks": 244
+  },
+  {
+   "id": "Q34424",
+   "name": "Shakira",
+   "roles": [
+    "actor",
+    "choreographer",
+    "composer",
+    "guitarist",
+    "manufacturer"
+   ],
+   "birthYear": 1977,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16%20Gala%20de%20los%20Latin%20Grammy%2C%2003%20%28cropped%2901.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q34424",
+   "sitelinks": 241
+  },
+  {
+   "id": "Q4617",
+   "name": "Corbin Bleu",
+   "roles": [
+    "actor",
+    "dancer",
+    "film actor",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corbin%20Bleu%20at%20MEGACON%202025%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q4617",
+   "sitelinks": 225
+  },
+  {
+   "id": "Q303",
+   "name": "Elvis Presley",
+   "roles": [
+    "singer"
+   ],
+   "birthYear": 1935,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis%20Presley%20Publicity%20Photo%20for%20The%20Trouble%20with%20Girls%201968.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q303",
+   "sitelinks": 216
+  },
+  {
+   "id": "Q23434",
+   "name": "Ernest Hemingway",
+   "roles": [
+    "film director",
+    "journalist",
+    "novelist",
+    "playwright",
+    "poet"
+   ],
+   "birthYear": 1899,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ErnestHemingway.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q23434",
+   "sitelinks": 210
+  },
+  {
+   "id": "Q30487",
+   "name": "Mikhail Gorbachev",
+   "roles": [
+    "economist",
+    "environmentalist",
+    "film actor",
+    "jurist",
+    "lawyer"
+   ],
+   "birthYear": 1931,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GorbachevMS.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q30487",
+   "sitelinks": 204
+  },
+  {
+   "id": "Q4612",
+   "name": "Marlene Dietrich",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "entertainer",
+    "film actor",
+    "musician"
+   ],
+   "birthYear": 1901,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlene%20Dietrich%20Ross-Verlag%200875%28crop%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q4612",
+   "sitelinks": 204
+  },
+  {
+   "id": "Q9364",
+   "name": "Jean-Paul Sartre",
+   "roles": [
+    "biographer",
+    "epistemologist",
+    "essayist",
+    "intellectual",
+    "literary critic"
+   ],
+   "birthYear": 1905,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Jean%20Paul%20Sartre%20and%20Simone%20De%20Beauvoir%20welcomed%20by%20Avraham%20Shlonsky%20and%20Leah%20Goldberg%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q9364",
+   "sitelinks": 204
+  },
+  {
+   "id": "Q23559",
+   "name": "Benito Mussolini",
+   "roles": [
+    "actor",
+    "journalist",
+    "playwright",
+    "politician",
+    "teacher"
+   ],
+   "birthYear": 1883,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mussolini%20mezzobusto.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q23559",
+   "sitelinks": 202
+  },
+  {
+   "id": "Q19848",
+   "name": "Lady Gaga",
+   "roles": [
+    "singer",
+    "songwriter"
+   ],
+   "birthYear": 1986,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Gaga%20at%20the%20White%20House%20in%202023%20%281%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q19848",
+   "sitelinks": 199
+  },
+  {
+   "id": "Q1744",
+   "name": "Madonna",
+   "roles": [
+    "actor",
+    "art collector",
+    "author",
+    "businessperson",
+    "children's writer"
+   ],
+   "birthYear": 1958,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MadonnaO2171023%20%2897%20of%20133%29%20%2853269593787%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1744",
+   "sitelinks": 195
+  },
+  {
+   "id": "Q7197",
+   "name": "Simone de Beauvoir",
+   "roles": [
+    "author",
+    "autobiographer",
+    "diarist",
+    "essayist",
+    "feminist"
+   ],
+   "birthYear": 1908,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/French%20Existentialist%20and%20Writer%20Simone%20De%20Beauvoir.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7197",
+   "sitelinks": 190
+  },
+  {
+   "id": "Q7374",
+   "name": "Alfred Hitchcock",
+   "roles": [
+    "actor",
+    "cinematographer",
+    "director",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1899,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitchcock%2C%20Alfred%2002.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7374",
+   "sitelinks": 190
+  },
+  {
+   "id": "Q1203",
+   "name": "John Lennon",
+   "roles": [
+    "actor",
+    "author",
+    "composer",
+    "draftsperson",
+    "film actor"
+   ],
+   "birthYear": 1940,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%2C%201974%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1203",
+   "sitelinks": 186
+  },
+  {
+   "id": "Q392",
+   "name": "Bob Dylan",
+   "roles": [
+    "actor",
+    "artist",
+    "author",
+    "autobiographer",
+    "composer"
+   ],
+   "birthYear": 1941,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DylanYoungKilkenny140719v2%20%2850%20of%2052%29%20%2852246124397%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q392",
+   "sitelinks": 186
+  },
+  {
+   "id": "Q12897",
+   "name": "Pelé",
+   "roles": [
+    "actor",
+    "association football player",
+    "athlete",
+    "composer",
+    "film actor"
+   ],
+   "birthYear": 1940,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pele%20con%20brasil%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q12897",
+   "sitelinks": 185
+  },
+  {
+   "id": "Q7742",
+   "name": "Louis XIV of France",
+   "roles": [
+    "actor",
+    "art collector",
+    "monarch",
+    "politician",
+    "statesperson"
+   ],
+   "birthYear": 1638,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20XIV%20of%20France.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7742",
+   "sitelinks": 185
+  },
+  {
+   "id": "Q26876",
+   "name": "Taylor Swift",
+   "roles": [
+    "actor",
+    "composer",
+    "lyricist",
+    "musician",
+    "singer"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Swift%20at%20the%202023%20MTV%20Video%20Music%20Awards%20%283%29.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q26876",
+   "sitelinks": 183
+  },
+  {
+   "id": "Q34086",
+   "name": "Justin Bieber",
+   "roles": [
+    "guitarist",
+    "musician",
+    "singer",
+    "singer-songwriter",
+    "skateboarder"
+   ],
+   "birthYear": 1994,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P20260719DT-1213%20President%20Donald%20J.%20Trump%20and%20First%20Lady%20Melania%20Trump%20attend%20the%20FIFA%20World%20Cup%20Final%20%28cropped%202%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q34086",
+   "sitelinks": 181
+  },
+  {
+   "id": "Q36153",
+   "name": "Beyoncé",
+   "roles": [
+    "actor",
+    "businessperson",
+    "composer",
+    "dancer",
+    "musician"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beyonc%C3%A9%20-%20Tottenham%20Hotspur%20Stadium%20-%201st%20June%202023%20%2810%20of%20118%29%20%2852946364598%29%20%28best%20crop%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q36153",
+   "sitelinks": 180
+  },
+  {
+   "id": "Q83287",
+   "name": "Selena Gomez",
+   "roles": [
+    "actor",
+    "businessperson",
+    "child actor",
+    "fashion designer",
+    "filmmaker"
+   ],
+   "birthYear": 1992,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Selena%20Gomez%20at%20the%202024%20Toronto%20International%20Film%20Festival%2010%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q83287",
+   "sitelinks": 178
+  },
+  {
+   "id": "Q13909",
+   "name": "Angelina Jolie",
+   "roles": [
+    "actor",
+    "model",
+    "philanthropist"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelina%20Jolie-643531%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q13909",
+   "sitelinks": 173
+  },
+  {
+   "id": "Q8877",
+   "name": "Steven Spielberg",
+   "roles": [
+    "actor",
+    "art collector",
+    "director",
+    "executive producer",
+    "film actor"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Steven%20Spielberg%202025.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q8877",
+   "sitelinks": 172
+  },
+  {
+   "id": "Q16397",
+   "name": "Bruce Lee",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1940,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Lee%201973%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q16397",
+   "sitelinks": 170
+  },
+  {
+   "id": "Q409",
+   "name": "Bob Marley",
+   "roles": [
+    "composer",
+    "guitarist",
+    "singer",
+    "singer-songwriter"
+   ],
+   "birthYear": 1945,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Marley%20%281976%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q409",
+   "sitelinks": 166
+  },
+  {
+   "id": "Q7546",
+   "name": "Ingmar Bergman",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "director",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1918,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingmar%20Bergman%20%281966%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7546",
+   "sitelinks": 166
+  },
+  {
+   "id": "Q7371",
+   "name": "Federico Fellini",
+   "roles": [
+    "author",
+    "director",
+    "draftsperson",
+    "film director",
+    "film screenwriter"
+   ],
+   "birthYear": 1920,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20Fellini%20NYWTS%202.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7371",
+   "sitelinks": 164
+  },
+  {
+   "id": "Q35332",
+   "name": "Brad Pitt",
+   "roles": [
+    "actor",
+    "executive producer",
+    "film actor",
+    "film producer",
+    "television actor"
+   ],
+   "birthYear": 1963,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Pitt-69858.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q35332",
+   "sitelinks": 149
+  },
+  {
+   "id": "Q40715",
+   "name": "Jennifer Lopez",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "choreographer",
+    "dancer",
+    "executive producer"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Lopez%20at%20the%202025%20Sundance%20Film%20Festival%20%28cropped%203%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q40715",
+   "sitelinks": 140
+  },
+  {
+   "id": "Q42493",
+   "name": "Katy Perry",
+   "roles": [
+    "actor",
+    "businessperson",
+    "composer",
+    "dancer",
+    "entrepreneur"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katy%20Perry%202026%20Tribeca%20Film%20Festival%20%28cropped%201%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q42493",
+   "sitelinks": 139
+  },
+  {
+   "id": "Q6107",
+   "name": "Tupac Shakur",
+   "roles": [
+    "activist",
+    "actor",
+    "dancer",
+    "film actor",
+    "poet"
+   ],
+   "birthYear": 1971,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tupac%20Shakur%20driver%27s%20license%20photo%20%281996%29%20%28cropped%29.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q6107",
+   "sitelinks": 136
+  },
+  {
+   "id": "Q34460",
+   "name": "Gwyneth Paltrow",
+   "roles": [
+    "actor",
+    "businessperson",
+    "film actor",
+    "film director",
+    "musician"
+   ],
+   "birthYear": 1972,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwyneth%20Paltrow%20avp%20Iron%20Man%203%20Paris.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q34460",
+   "sitelinks": 132
+  },
+  {
+   "id": "Q32522",
+   "name": "Jennifer Aniston",
+   "roles": [
+    "actor",
+    "executive producer",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JenniferAnistonHWoFFeb2012.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q32522",
+   "sitelinks": 128
+  },
+  {
+   "id": "Q47293",
+   "name": "Erich Maria Remarque",
+   "roles": [
+    "editing staff",
+    "novelist",
+    "pacifist",
+    "playwright",
+    "screenwriter"
+   ],
+   "birthYear": 1898,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-R04034%2C%20Erich%20Maria%20Remarque%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q47293",
+   "sitelinks": 125
+  },
+  {
+   "id": "Q432473",
+   "name": "Melania Trump",
+   "roles": [
+    "businessperson",
+    "celebrity",
+    "jewelry designer",
+    "model",
+    "writer"
+   ],
+   "birthYear": 1970,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Melania%20Trump%E2%80%99s%20Official%20White%20House%20Portrait%20%282025%29%20%28much%20further%20cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q432473",
+   "sitelinks": 122
+  },
+  {
+   "id": "Q42869",
+   "name": "Nicolas Cage",
+   "roles": [
+    "actor",
+    "character actor",
+    "director",
+    "executive producer",
+    "film actor"
+   ],
+   "birthYear": 1964,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Cage%20at%20Los%20Angeles%20Comic%20Con%202026-2.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q42869",
+   "sitelinks": 121
+  },
+  {
+   "id": "Q80046",
+   "name": "Charlize Theron",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "television actor",
+    "voice actor"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CharlizeTheron-byPhilipRomano2.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q80046",
+   "sitelinks": 119
+  },
+  {
+   "id": "Q1375057",
+   "name": "Kendall Jenner",
+   "roles": [
+    "actor",
+    "model"
+   ],
+   "birthYear": 1995,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kendall%20Jenner%20for%20Adanola%202%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1375057",
+   "sitelinks": 115
+  },
+  {
+   "id": "Q23359",
+   "name": "Taylor Lautner",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "musician",
+    "podcaster"
+   ],
+   "birthYear": 1992,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Lautner%20Comic-Con%202012.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q23359",
+   "sitelinks": 114
+  },
+  {
+   "id": "Q80596",
+   "name": "Arthur Miller",
+   "roles": [
+    "essayist",
+    "journalist",
+    "novelist",
+    "playwright",
+    "prose writer"
+   ],
+   "birthYear": 1915,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Miller%20by%20Wolfgang%20Fischer-01.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q80596",
+   "sitelinks": 114
+  },
+  {
+   "id": "Q10490",
+   "name": "Ayrton Senna",
+   "roles": [
+    "Formula One driver",
+    "businessperson",
+    "philanthropist",
+    "racing automobile driver"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayrton%20Senna%20Pesawat%20RC%20Cropped.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q10490",
+   "sitelinks": 110
+  },
+  {
+   "id": "Q44380",
+   "name": "Cameron Diaz",
+   "roles": [
+    "actor",
+    "executive producer",
+    "fashion model",
+    "film actor",
+    "film producer"
+   ],
+   "birthYear": 1972,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cameron%20Diaz%20at%20WWD%20Style%20Awards%202026-1998.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q44380",
+   "sitelinks": 110
+  },
+  {
+   "id": "Q193426",
+   "name": "Nancy Reagan",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "businessperson",
+    "film actor",
+    "lawyer"
+   ],
+   "birthYear": 1921,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy%20Reagan.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q193426",
+   "sitelinks": 107
+  },
+  {
+   "id": "Q165421",
+   "name": "Jacqueline Kennedy Onassis",
+   "roles": [
+    "journalist",
+    "literary editor",
+    "model",
+    "socialite",
+    "writer"
+   ],
+   "birthYear": 1929,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie%20Kennedy%20Color%20Portrait%20%283x4%20cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q165421",
+   "sitelinks": 105
+  },
+  {
+   "id": "Q133050",
+   "name": "Susan Sarandon",
+   "roles": [
+    "activist",
+    "actor",
+    "film actor",
+    "film producer",
+    "television actor"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premios%20Goya%202026%20-%20Susan%20Sarandon%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q133050",
+   "sitelinks": 104
+  },
+  {
+   "id": "Q44063",
+   "name": "Reese Witherspoon",
+   "roles": [
+    "actor",
+    "businessperson",
+    "film actor",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1976,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reese%20Witherspoon%20at%20Nashville%20Film%20Festival%202026.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q44063",
+   "sitelinks": 104
+  },
+  {
+   "id": "Q76478",
+   "name": "Kirsten Dunst",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor",
+    "voice actor"
+   ],
+   "birthYear": 1982,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirsten%20Dunst%20Cannes%202016.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q76478",
+   "sitelinks": 104
+  },
+  {
+   "id": "Q131725",
+   "name": "Joan Baez",
+   "roles": [
+    "activist",
+    "composer",
+    "dancer",
+    "guitarist",
+    "musician"
+   ],
+   "birthYear": 1941,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan%20Baez%20at%20The%20Egg%20%28Albany%2C%20NY%29%2C%20March%202016%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q131725",
+   "sitelinks": 103
+  },
+  {
+   "id": "Q44221",
+   "name": "Sean Penn",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Superpower%20%282023%29-60535.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q44221",
+   "sitelinks": 100
+  },
+  {
+   "id": "Q102642",
+   "name": "Diane Keaton",
+   "roles": [
+    "film actor"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diane%20Keaton%20by%20Firooz%20Zahedi%202.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q102642",
+   "sitelinks": 100
+  },
+  {
+   "id": "Q117012",
+   "name": "Yoko Ono",
+   "roles": [
+    "artist",
+    "composer",
+    "conceptual artist",
+    "film director",
+    "filmmaker"
+   ],
+   "birthYear": 1933,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MX%20MM%20YOKO%20ONO%20VISITANTE%20DISTINGUIDA%20CDMX.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q117012",
+   "sitelinks": 99
+  },
+  {
+   "id": "Q106383",
+   "name": "Isabelle Adjani",
+   "roles": [
+    "actor",
+    "co-producer",
+    "executive producer",
+    "film actor",
+    "musician"
+   ],
+   "birthYear": 1955,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabelle%20Adjani%20Cannes%202018.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q106383",
+   "sitelinks": 93
+  },
+  {
+   "id": "Q17507",
+   "name": "Gerard Piqué",
+   "roles": [
+    "association football player",
+    "businessperson"
+   ],
+   "birthYear": 1987,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GerardPique.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q17507",
+   "sitelinks": 91
+  },
+  {
+   "id": "Q200101",
+   "name": "Jonas Salk",
+   "roles": [
+    "epidemiologist",
+    "immunologist",
+    "inventor",
+    "physician",
+    "virologist"
+   ],
+   "birthYear": 1914,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonas%20Salk%20candid.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q200101",
+   "sitelinks": 90
+  },
+  {
+   "id": "Q62766",
+   "name": "Jay-Z",
+   "roles": [
+    "actor",
+    "businessperson",
+    "composer",
+    "entrepreneur",
+    "film actor"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jay-Z%20meets%20with%20New%20York%20Senate%20Majority%20Leader%20in%20Albany%20%28cropped%29.webp?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q62766",
+   "sitelinks": 88
+  },
+  {
+   "id": "Q169946",
+   "name": "Kate Hudson",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "screenwriter"
+   ],
+   "birthYear": 1979,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Hudson%20-%20Song%20Sung%20Blue.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q169946",
+   "sitelinks": 88
+  },
+  {
+   "id": "Q23842",
+   "name": "Jean Gabin",
+   "roles": [
+    "cattle rearer",
+    "dancer",
+    "film actor",
+    "horse breeder",
+    "musician"
+   ],
+   "birthYear": 1904,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Gabin%201958.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q23842",
+   "sitelinks": 87
+  },
+  {
+   "id": "Q133313",
+   "name": "Jake Gyllenhaal",
+   "roles": [
+    "actor",
+    "executive producer",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1980,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake%20Gyllenhaal%202019%20by%20Glenn%20Francis.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q133313",
+   "sitelinks": 86
+  },
+  {
+   "id": "Q239411",
+   "name": "Ivanka Trump",
+   "roles": [
+    "businessperson",
+    "fashion designer",
+    "model",
+    "non-fiction writer",
+    "politician"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivanka%20Trump%20official%20portrait%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q239411",
+   "sitelinks": 85
+  },
+  {
+   "id": "Q3626966",
+   "name": "Harry Styles",
+   "roles": [
+    "activist",
+    "actor",
+    "film actor",
+    "guitarist",
+    "humanitarian"
+   ],
+   "birthYear": 1994,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HarryStylesWembley170623%20%2814%20of%2093%29%20%2852982076132%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q3626966",
+   "sitelinks": 83
+  },
+  {
+   "id": "Q168992",
+   "name": "Jessica Simpson",
+   "roles": [
+    "actor",
+    "fashion designer",
+    "film actor",
+    "recording artist",
+    "singer"
+   ],
+   "birthYear": 1980,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Simpson%20Joining%20Forces%20with%20the%20Rockies%20April%202011%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q168992",
+   "sitelinks": 83
+  },
+  {
+   "id": "Q229760",
+   "name": "Rita Ora",
+   "roles": [
+    "actor",
+    "film actor",
+    "lyricist",
+    "model",
+    "musician"
+   ],
+   "birthYear": 1990,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver%20Mark%20-%20Rita%20Ora%2C%20Berlin%202018.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q229760",
+   "sitelinks": 83
+  },
+  {
+   "id": "Q170530",
+   "name": "Sarah Jessica Parker",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "model",
+    "stage actor"
+   ],
+   "birthYear": 1965,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Jessica%20Parker%202022.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q170530",
+   "sitelinks": 81
+  },
+  {
+   "id": "Q295803",
+   "name": "Tom Hiddleston",
+   "roles": [
+    "actor",
+    "comedian",
+    "film actor",
+    "film producer",
+    "musician"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Hiddleston%20at%20the%202024%20Toronto%20International%20Film%20Festival%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q295803",
+   "sitelinks": 80
+  },
+  {
+   "id": "Q152176",
+   "name": "Paul Éluard",
+   "roles": [
+    "art collector",
+    "artist",
+    "librettist",
+    "painter",
+    "poet"
+   ],
+   "birthYear": 1895,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eluard%20Harcourt%201945.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q152176",
+   "sitelinks": 79
+  },
+  {
+   "id": "Q170467",
+   "name": "Philip V of Spain",
+   "roles": [
+    "art collector",
+    "politician",
+    "ruler"
+   ],
+   "birthYear": 1683,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Felipe%20V%20de%20Espa%C3%B1a.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q170467",
+   "sitelinks": 79
+  },
+  {
+   "id": "Q200355",
+   "name": "Olivia Wilde",
+   "roles": [
+    "activist",
+    "actor",
+    "businessperson",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivia%20Wilde%20at%20the%202026%20Sundance%20Film%20Festival%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q200355",
+   "sitelinks": 79
+  },
+  {
+   "id": "Q95030",
+   "name": "Warren Beatty",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1937,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Beatty.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q95030",
+   "sitelinks": 76
+  },
+  {
+   "id": "Q167696",
+   "name": "Nicole Scherzinger",
+   "roles": [
+    "actor",
+    "ballet dancer",
+    "dancer",
+    "fashion designer",
+    "film actor"
+   ],
+   "birthYear": 1978,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicole%20Scherzinger%202012.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q167696",
+   "sitelinks": 75
+  },
+  {
+   "id": "Q220901",
+   "name": "Laura Dern",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "screenwriter"
+   ],
+   "birthYear": 1967,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laura%20Dern%202017%20%28facecrop%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q220901",
+   "sitelinks": 75
+  },
+  {
+   "id": "Q229184",
+   "name": "Lily Collins",
+   "roles": [
+    "actor",
+    "fashion model",
+    "film actor",
+    "model",
+    "socialite"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolkien%20%2833926801908%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q229184",
+   "sitelinks": 75
+  },
+  {
+   "id": "Q102813",
+   "name": "Yul Brynner",
+   "roles": [
+    "acrobat",
+    "actor",
+    "circus performer",
+    "director",
+    "film actor"
+   ],
+   "birthYear": 1920,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yul%20Brynner%20Anna%20and%20the%20King%20television%201972.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q102813",
+   "sitelinks": 73
+  },
+  {
+   "id": "Q190602",
+   "name": "Annette Bening",
+   "roles": [
+    "actor",
+    "film actor",
+    "stage actor",
+    "television actor",
+    "voice actor"
+   ],
+   "birthYear": 1958,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AnnetteBeningSept2013TIFF.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q190602",
+   "sitelinks": 73
+  },
+  {
+   "id": "Q154842",
+   "name": "Max Ernst",
+   "roles": [
+    "architectural drafter",
+    "art historian",
+    "artist",
+    "collagist",
+    "designer"
+   ],
+   "birthYear": 1891,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Ernst%201968.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q154842",
+   "sitelinks": 72
+  },
+  {
+   "id": "Q191064",
+   "name": "Liv Ullmann",
+   "roles": [
+    "actor",
+    "author",
+    "autobiographer",
+    "director",
+    "film actor"
+   ],
+   "birthYear": 1938,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Liv%20Ullmann%202024%20%28cropped%29.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q191064",
+   "sitelinks": 71
+  },
+  {
+   "id": "Q175104",
+   "name": "Jennifer Love Hewitt",
+   "roles": [
+    "actor",
+    "dancer",
+    "film actor",
+    "film producer",
+    "musician"
+   ],
+   "birthYear": 1979,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Love%20Hewitt%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q175104",
+   "sitelinks": 71
+  },
+  {
+   "id": "Q95055",
+   "name": "Jane Wyman",
+   "roles": [
+    "actor"
+   ],
+   "birthYear": 1917,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiganotomo-janewyman-dec1953.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q95055",
+   "sitelinks": 70
+  },
+  {
+   "id": "Q81637",
+   "name": "Calvin Harris",
+   "roles": [
+    "composer",
+    "disc jockey",
+    "musician",
+    "record producer",
+    "singer"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calvin%20Harris%20-%20Press%20Image%201.tif?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q81637",
+   "sitelinks": 69
+  },
+  {
+   "id": "Q95050",
+   "name": "Paulette Goddard",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "model",
+    "stage actor"
+   ],
+   "birthYear": 1910,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulette%20Goddard%20NY%20Sunday%20News%201936.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q95050",
+   "sitelinks": 69
+  },
+  {
+   "id": "Q272972",
+   "name": "Robin Wright",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1966,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Wright%20Cannes%202017%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q272972",
+   "sitelinks": 69
+  },
+  {
+   "id": "Q242351",
+   "name": "Ivana Trump",
+   "roles": [
+    "actor",
+    "alpine skier",
+    "autobiographer",
+    "designer",
+    "entrepreneur"
+   ],
+   "birthYear": 1949,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivana%20Trump%20cropped%20retouched.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q242351",
+   "sitelinks": 67
+  },
+  {
+   "id": "Q460756",
+   "name": "Maya Plisetskaya",
+   "roles": [
+    "actor",
+    "ballet dancer",
+    "ballet master",
+    "ballet teacher",
+    "choreographer"
+   ],
+   "birthYear": 1925,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya%20Plisetskaya%20%282009-04-21%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q460756",
+   "sitelinks": 67
+  },
+  {
+   "id": "Q202735",
+   "name": "Billy Bob Thornton",
+   "roles": [
+    "actor",
+    "composer",
+    "director",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1955,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy%20Bob%20Thornton%202017%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q202735",
+   "sitelinks": 65
+  },
+  {
+   "id": "Q192990",
+   "name": "Guy Ritchie",
+   "roles": [
+    "director",
+    "film director",
+    "film producer",
+    "screenwriter"
+   ],
+   "birthYear": 1968,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GuyRitchiebyKathyHutchins.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q192990",
+   "sitelinks": 64
+  },
+  {
+   "id": "Q343633",
+   "name": "Burgess Meredith",
+   "roles": [
+    "actor",
+    "character actor",
+    "director",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1907,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BurgessMeredithFeb1938.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q343633",
+   "sitelinks": 64
+  },
+  {
+   "id": "Q16128113",
+   "name": "Sasha Clements",
+   "roles": [
+    "actor",
+    "film actor",
+    "model"
+   ],
+   "birthYear": 1990,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q16128113",
+   "sitelinks": 63
+  },
+  {
+   "id": "Q185122",
+   "name": "Carmen Electra",
+   "roles": [
+    "OnlyFans model",
+    "Playboy Playmate",
+    "actor",
+    "dancer",
+    "film actor"
+   ],
+   "birthYear": 1972,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmen%20Electra%20crop.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q185122",
+   "sitelinks": 63
+  },
+  {
+   "id": "Q201608",
+   "name": "Dennis Rodman",
+   "roles": [
+    "actor",
+    "amateur wrestler",
+    "basketball coach",
+    "basketball player",
+    "film actor"
+   ],
+   "birthYear": 1961,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Rodman%2002%20%2834649289162%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q201608",
+   "sitelinks": 62
+  },
+  {
+   "id": "Q215215",
+   "name": "John Mayer",
+   "roles": [
+    "actor",
+    "artist",
+    "blogger",
+    "composer",
+    "guitarist"
+   ],
+   "birthYear": 1977,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnMayerin2019.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q215215",
+   "sitelinks": 61
+  },
+  {
+   "id": "Q13628723",
+   "name": "Jared Kushner",
+   "roles": [
+    "businessperson",
+    "celebrity",
+    "entrepreneur",
+    "financier",
+    "investor"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Kushner%202025.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q13628723",
+   "sitelinks": 61
+  },
+  {
+   "id": "Q207596",
+   "name": "Daryl Hannah",
+   "roles": [
+    "actor",
+    "dancer",
+    "director",
+    "environmentalist",
+    "film actor"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daryl%20Hannah%20by%20Dana%20Fineman.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q207596",
+   "sitelinks": 61
+  },
+  {
+   "id": "Q211462",
+   "name": "Brandon Lee",
+   "roles": [
+    "Thai boxer",
+    "actor",
+    "film actor",
+    "martial artist",
+    "television actor"
+   ],
+   "birthYear": 1965,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandon%20lee%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q211462",
+   "sitelinks": 60
+  },
+  {
+   "id": "Q234773",
+   "name": "Priscilla Presley",
+   "roles": [
+    "actor",
+    "entrepreneur",
+    "film actor",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1945,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Priscilla%20Presley%202014.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q234773",
+   "sitelinks": 60
+  },
+  {
+   "id": "Q237324",
+   "name": "Lisa Marie Presley",
+   "roles": [
+    "composer",
+    "film actor",
+    "musician",
+    "poet",
+    "pop singer"
+   ],
+   "birthYear": 1968,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisa%20Marie%20Presley%20at%20car%20race%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q237324",
+   "sitelinks": 60
+  },
+  {
+   "id": "Q230523",
+   "name": "Juliette Lewis",
+   "roles": [
+    "actor",
+    "film actor",
+    "musician",
+    "singer",
+    "television actor"
+   ],
+   "birthYear": 1973,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliette%20Lewis%20by%20Gage%20Skidmore.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230523",
+   "sitelinks": 59
+  },
+  {
+   "id": "Q155407",
+   "name": "Jean-Michel Basquiat",
+   "roles": [
+    "actor",
+    "architectural drafter",
+    "artist",
+    "artivist",
+    "cartoonist"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Warhol%2C%20Jean-Michel%20Basquiat%2C%20Bruno%20Bischofberger%20and%20Fransesco%20Clemente%2C%20New%20York%2C%201984%20%28cropped%29%20%282%29.tif?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q155407",
+   "sitelinks": 58
+  },
+  {
+   "id": "Q3713655",
+   "name": "Donald Trump Jr.",
+   "roles": [
+    "businessperson",
+    "entrepreneur",
+    "television presenter"
+   ],
+   "birthYear": 1977,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald%20Trump%2C%20Jr.%20%2853808883476%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q3713655",
+   "sitelinks": 58
+  },
+  {
+   "id": "Q295855",
+   "name": "Carlos Saura",
+   "roles": [
+    "director",
+    "film director",
+    "film screenwriter",
+    "filmmaker",
+    "photographer"
+   ],
+   "birthYear": 1932,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premios%20Goya%202018%20-%20Carlos%20Saura.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q295855",
+   "sitelinks": 58
+  },
+  {
+   "id": "Q229520",
+   "name": "Raisa Gorbacheva",
+   "roles": [
+    "philosopher",
+    "politician",
+    "public figure",
+    "sociologist",
+    "university teacher"
+   ],
+   "birthYear": 1932,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RIAN%20archive%2023852%20Gorbachev%20listens%20to%20interpreter%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q229520",
+   "sitelinks": 57
+  },
+  {
+   "id": "Q230636",
+   "name": "Geraldine Chaplin",
+   "roles": [
+    "actor",
+    "dancer",
+    "film actor",
+    "screenwriter",
+    "television actor"
+   ],
+   "birthYear": 1944,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Geraldine%20Chaplin%2C%20Berlinale%202023.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230636",
+   "sitelinks": 57
+  },
+  {
+   "id": "Q12071552",
+   "name": "Tiffany Trump",
+   "roles": [
+    "Internet celebrity",
+    "model",
+    "singer",
+    "sociologist"
+   ],
+   "birthYear": 1993,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiffany%20Trump%20RNC%20July%202016.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q12071552",
+   "sitelinks": 55
+  },
+  {
+   "id": "Q230555",
+   "name": "Gene Tierney",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "character actor",
+    "film actor",
+    "stage actor"
+   ],
+   "birthYear": 1920,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio%20publicity%20Gene%20Tierney.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230555",
+   "sitelinks": 55
+  },
+  {
+   "id": "Q204943",
+   "name": "Brian Jones",
+   "roles": [
+    "bandleader",
+    "guitarist",
+    "multi-instrumentalist",
+    "record producer"
+   ],
+   "birthYear": 1942,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian-Jones-1965%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q204943",
+   "sitelinks": 55
+  },
+  {
+   "id": "Q230023",
+   "name": "Leslie Caron",
+   "roles": [
+    "actor",
+    "ballet dancer",
+    "film actor",
+    "musician",
+    "singer"
+   ],
+   "birthYear": 1931,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Il%20padre%20di%20famiglia%2013.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230023",
+   "sitelinks": 53
+  },
+  {
+   "id": "Q275987",
+   "name": "Clara Petacci",
+   "roles": [
+    "politician"
+   ],
+   "birthYear": 1912,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Petacci.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q275987",
+   "sitelinks": 52
+  },
+  {
+   "id": "Q152549",
+   "name": "Maria Theresa of Spain",
+   "roles": [
+    "regent"
+   ],
+   "birthYear": 1638,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Detail%20of%20Marie%20Th%C3%A9r%C3%A8se%20d%27Autriche%20by%20Nocret.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q152549",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q20983703",
+   "name": "Hailey Bieber",
+   "roles": [
+    "businessperson",
+    "media personality",
+    "model",
+    "socialite"
+   ],
+   "birthYear": 1996,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hailey%20Bieber%20at%20WWD%20Style%20Awards%202026.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q20983703",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q216179",
+   "name": "Bryan Ferry",
+   "roles": [
+    "actor",
+    "composer",
+    "guitarist",
+    "musician",
+    "pianist"
+   ],
+   "birthYear": 1945,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bryan%20ferry%20VieillesCharrues2007.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q216179",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q230303",
+   "name": "Caroline Kennedy",
+   "roles": [
+    "ambassador",
+    "author",
+    "diplomat",
+    "journalist",
+    "jurist"
+   ],
+   "birthYear": 1957,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caroline%20Kennedy%2C%20U.S.%20Ambassador%202.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230303",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q106907",
+   "name": "Giulietta Masina",
+   "roles": [
+    "dancer",
+    "film actor",
+    "stage actor",
+    "television writer"
+   ],
+   "birthYear": 1921,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giulietta%20Masina%20%281966%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q106907",
+   "sitelinks": 50
+  },
+  {
+   "id": "Q2597050",
+   "name": "Marla Maples",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "socialite",
+    "television actor"
+   ],
+   "birthYear": 1963,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marla%20Maples%20%282014%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2597050",
+   "sitelinks": 50
+  },
+  {
+   "id": "Q297142",
+   "name": "Joe DiMaggio",
+   "roles": [
+    "baseball player"
+   ],
+   "birthYear": 1914,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DiMaggio%20cropped.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q297142",
+   "sitelinks": 50
+  },
+  {
+   "id": "Q235989",
+   "name": "Angie Dickinson",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor"
+   ],
+   "birthYear": 1931,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angie%20Dickinson%20Police%20Woman%201976.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q235989",
+   "sitelinks": 50
+  },
+  {
+   "id": "Q235020",
+   "name": "Amy Irving",
+   "roles": [
+    "actor",
+    "comedian",
+    "film producer",
+    "singer",
+    "television actor"
+   ],
+   "birthYear": 1953,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy%20Irving%20cropped.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q235020",
+   "sitelinks": 48
+  },
+  {
+   "id": "Q784173",
+   "name": "Louis, Grand Dauphin",
+   "roles": [
+    "prelate"
+   ],
+   "birthYear": 1661,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyacinthe%20Rigaud%20-%20Louis%20de%20France%2C%20Dauphin%20%281661-1711%29%2C%20dit%20le%20Grand%20Dauphin%20-%20Google%20Art%20Project.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q784173",
+   "sitelinks": 48
+  },
+  {
+   "id": "Q459348",
+   "name": "Oona Castilla Chaplin",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor"
+   ],
+   "birthYear": 1986,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oona%20Chaplin%202016.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q459348",
+   "sitelinks": 48
+  },
+  {
+   "id": "Q120085",
+   "name": "Martha Gellhorn",
+   "roles": [
+    "journalist",
+    "novelist",
+    "war correspondent",
+    "writer"
+   ],
+   "birthYear": 1908,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martha%20Gellhorn.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q120085",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q230670",
+   "name": "Françoise d'Aubigné, Marquise de Maintenon",
+   "roles": [
+    "correspondent",
+    "dancer",
+    "philosopher",
+    "salonnière"
+   ],
+   "birthYear": 1635,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Mignard%20-%20Fran%C3%A7oise%20d%27Aubign%C3%A9%2C%20marquise%20de%20Maintenon%20%281694%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230670",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q454010",
+   "name": "Amanda Lear",
+   "roles": [
+    "actor",
+    "singer",
+    "television presenter"
+   ],
+   "birthYear": 1939,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amanda%20Lear%202010%20a.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q454010",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q572761",
+   "name": "Eiza Gonzalez",
+   "roles": [
+    "actor",
+    "presenter",
+    "singer",
+    "songwriter"
+   ],
+   "birthYear": 1990,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiza%20Gonz%C3%A1lez%20at%202026%20London%20Film%20Festival%2001%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q572761",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q40162",
+   "name": "Kate Capshaw",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "model",
+    "teacher"
+   ],
+   "birthYear": 1953,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Capshaw%2C%20actress.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q40162",
+   "sitelinks": 45
+  },
+  {
+   "id": "Q316064",
+   "name": "John F. Kennedy Jr.",
+   "roles": [
+    "jurist",
+    "lawyer",
+    "publisher"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Kennedy%20Jr%201999.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q316064",
+   "sitelinks": 45
+  },
+  {
+   "id": "Q3731533",
+   "name": "Eric Trump",
+   "roles": [
+    "businessperson",
+    "socialite",
+    "television presenter"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Consensus%202025%20-%20Eric%20Trump%2010%20%283x4%20cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q3731533",
+   "sitelinks": 45
+  },
+  {
+   "id": "Q1127505",
+   "name": "Louis, Dauphin of France, Duke of Burgundy",
+   "roles": [
+    "politician"
+   ],
+   "birthYear": 1682,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Duc%20de%20Bourgogne.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1127505",
+   "sitelinks": 45
+  },
+  {
+   "id": "Q311238",
+   "name": "Sean Lennon",
+   "roles": [
+    "actor",
+    "composer",
+    "guitarist",
+    "musician",
+    "pianist"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sean%20Lennon%20Nice%202007%20bw%201.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q311238",
+   "sitelinks": 44
+  },
+  {
+   "id": "Q254947",
+   "name": "Riley Keough",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "film screenwriter"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Riley%20Keough%20Jay%20Kelly-42%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q254947",
+   "sitelinks": 44
+  },
+  {
+   "id": "Q253192",
+   "name": "Cynthia Lennon",
+   "roles": [
+    "artist",
+    "publicist",
+    "visual artist"
+   ],
+   "birthYear": 1939,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cynthia%20Lennon%2C%201964.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q253192",
+   "sitelinks": 43
+  },
+  {
+   "id": "Q275939",
+   "name": "Xuxa",
+   "roles": [
+    "businessperson",
+    "singer",
+    "television presenter"
+   ],
+   "birthYear": 1963,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xuxa%20on%20the%20Pr%C3%AAmio%20Multishow%20de%20M%C3%BAsica%20Brasileira%202021%20red%20carpet.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q275939",
+   "sitelinks": 43
+  },
+  {
+   "id": "Q357974",
+   "name": "Julian Lennon",
+   "roles": [
+    "actor",
+    "composer",
+    "guitarist",
+    "musician",
+    "photographer"
+   ],
+   "birthYear": 1963,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julian%20Lennon.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q357974",
+   "sitelinks": 43
+  },
+  {
+   "id": "Q313578",
+   "name": "Vanilla Ice",
+   "roles": [
+    "actor",
+    "musician",
+    "rapper",
+    "record producer",
+    "singer"
+   ],
+   "birthYear": 1967,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanilla%20Ice%202010%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q313578",
+   "sitelinks": 42
+  },
+  {
+   "id": "Q232674",
+   "name": "Minka Kelly",
+   "roles": [
+    "actor",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1980,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minka%20Kelly%20in%202020.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q232674",
+   "sitelinks": 42
+  },
+  {
+   "id": "Q551725",
+   "name": "Paul Scarron",
+   "roles": [
+    "novelist",
+    "philosopher",
+    "playwright",
+    "poet",
+    "writer"
+   ],
+   "birthYear": 1610,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Scarron%202.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q551725",
+   "sitelinks": 42
+  },
+  {
+   "id": "Q551512",
+   "name": "Claude Lanzmann",
+   "roles": [
+    "French resistance fighter",
+    "director",
+    "documentarian",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1925,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20lanzmann.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q551512",
+   "sitelinks": 40
+  },
+  {
+   "id": "Q230982",
+   "name": "Madame de Montespan",
+   "roles": [
+    "lady-in-waiting"
+   ],
+   "birthYear": 1640,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20de%20Montespan%20Pierre%20Mignard%20Studio.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230982",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q236161",
+   "name": "Dora Maar",
+   "roles": [
+    "choreographer",
+    "etcher",
+    "model",
+    "painter",
+    "photographer"
+   ],
+   "birthYear": 1907,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q236161",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q237251",
+   "name": "Anne Hathaway",
+   "roles": [],
+   "birthYear": 1556,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AnneHathaway%20CUL%20Page4DetailB.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q237251",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q540665",
+   "name": "Françoise Gilot",
+   "roles": [
+    "art critic",
+    "draftsperson",
+    "graphic artist",
+    "illustrator",
+    "lithographer"
+   ],
+   "birthYear": 1921,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7oise%20Gilot.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q540665",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q233868",
+   "name": "Elizabeth McGovern",
+   "roles": [
+    "actor",
+    "film actor",
+    "singer-songwriter",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1961,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20McGovern%20at%20September%202025%20Downton%20Abbey%20The%20Grand%20Finale%20Premiere%20in%20New%20York.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q233868",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q241019",
+   "name": "Mildred Harris",
+   "roles": [
+    "film actor"
+   ],
+   "birthYear": 1901,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mildred%20Harris%20-%20Motion%20Picture%20Magazine%20-%201918.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q241019",
+   "sitelinks": 38
+  },
+  {
+   "id": "Q40057",
+   "name": "Jessica Capshaw",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor"
+   ],
+   "birthYear": 1976,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q40057",
+   "sitelinks": 38
+  },
+  {
+   "id": "Q7516",
+   "name": "Jonny Lee Miller",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "stage actor"
+   ],
+   "birthYear": 1972,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonny%20Lee%20Miller%20Comic-Con%202012%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7516",
+   "sitelinks": 38
+  },
+  {
+   "id": "Q17487638",
+   "name": "Billie Lourd",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor"
+   ],
+   "birthYear": 1992,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie%20Lourd%20at%20the%202026%20New%20York%20Film%20Festival-46.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q17487638",
+   "sitelinks": 38
+  },
+  {
+   "id": "Q32337",
+   "name": "Lita Grey",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "film actor"
+   ],
+   "birthYear": 1908,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lita%20Grey.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q32337",
+   "sitelinks": 37
+  },
+  {
+   "id": "Q310796",
+   "name": "Damian Marley",
+   "roles": [
+    "composer",
+    "disc jockey",
+    "musician",
+    "rapper",
+    "record producer"
+   ],
+   "birthYear": 1978,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Damian%20Marley%20Summerjam%2020150704%20IMG%200167%20cropped%20by%20Emha.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q310796",
+   "sitelinks": 37
+  },
+  {
+   "id": "Q1754735",
+   "name": "Marie Avgeropoulos",
+   "roles": [
+    "actor",
+    "film actor",
+    "model"
+   ],
+   "birthYear": 1986,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Avgeropoulos%20%28The%20Hundred%20panel%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1754735",
+   "sitelinks": 37
+  },
+  {
+   "id": "Q57623",
+   "name": "Maria Anna Victoria of Bavaria",
+   "roles": [
+    "aristocrat"
+   ],
+   "birthYear": 1660,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duchess%20Maria%20Anna%20Christina%20Victoria%20of%20Bavaria%2C%20%27la%20Grande%20Dauphine%27..jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q57623",
+   "sitelinks": 37
+  },
+  {
+   "id": "Q464056",
+   "name": "Gala Dalí",
+   "roles": [
+    "artist",
+    "model"
+   ],
+   "birthYear": 1894,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gala%20Dali%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q464056",
+   "sitelinks": 36
+  },
+  {
+   "id": "Q234923",
+   "name": "Harriet Andersson",
+   "roles": [
+    "actor",
+    "film actor"
+   ],
+   "birthYear": 1932,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harriet%20Andersson%2002.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q234923",
+   "sitelinks": 35
+  },
+  {
+   "id": "Q236181",
+   "name": "Sandra Bernhard",
+   "roles": [
+    "actor",
+    "comedian",
+    "film actor",
+    "musician",
+    "singer"
+   ],
+   "birthYear": 1955,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandra%20Bernhard%20crop.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q236181",
+   "sitelinks": 35
+  },
+  {
+   "id": "Q547914",
+   "name": "Nelson Algren",
+   "roles": [
+    "novelist",
+    "writer"
+   ],
+   "birthYear": 1909,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Algren%20NYWTS.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q547914",
+   "sitelinks": 35
+  },
+  {
+   "id": "Q558664",
+   "name": "Alex Rodriguez",
+   "roles": [
+    "baseball commentator",
+    "baseball player",
+    "professional baseball player"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P20260305MR-0276%20President%20Donald%20J.%20Trump%20hosts%20MLS%20Champions%20Inter%20Miami%20CF%20at%20the%20White%20House%20%28cropped%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q558664",
+   "sitelinks": 35
+  },
+  {
+   "id": "Q818048",
+   "name": "Benny Blanco",
+   "roles": [
+    "author",
+    "music executive",
+    "record producer",
+    "songwriter"
+   ],
+   "birthYear": 1988,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Bowtie%202018.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q818048",
+   "sitelinks": 35
+  },
+  {
+   "id": "Q137808",
+   "name": "Oona O'Neill",
+   "roles": [
+    "actor"
+   ],
+   "birthYear": 1925,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oona%20O%27Neill%20-%201943.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q137808",
+   "sitelinks": 34
+  },
+  {
+   "id": "Q698411",
+   "name": "Shannon Lee",
+   "roles": [
+    "actor",
+    "entrepreneur",
+    "film actor",
+    "film producer",
+    "singer"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shannon%20Lee.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q698411",
+   "sitelinks": 34
+  },
+  {
+   "id": "Q7137312",
+   "name": "Paris Jackson",
+   "roles": [
+    "activist",
+    "actor",
+    "model",
+    "singer-songwriter"
+   ],
+   "birthYear": 1998,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris-Michael%20Katherine%20Jackson%20at%2082nd%20Venice%20International%20Film%20Festival%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7137312",
+   "sitelinks": 34
+  },
+  {
+   "id": "Q256738",
+   "name": "Linn Ullmann",
+   "roles": [
+    "actor",
+    "journalist",
+    "literary critic",
+    "writer"
+   ],
+   "birthYear": 1966,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Linn-Ullmann-Foto-Agnete-Brun.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q256738",
+   "sitelinks": 33
+  },
+  {
+   "id": "Q23000814",
+   "name": "Barron Trump",
+   "roles": [
+    "university student"
+   ],
+   "birthYear": 2006,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barron%20Trump%20at%20Donald%20Trump%27s%20second%20inauguration%20%282%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q23000814",
+   "sitelinks": 33
+  },
+  {
+   "id": "Q7836292",
+   "name": "Travis Kelce",
+   "roles": [
+    "American football player",
+    "athlete",
+    "podcaster"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Kelce%20in%20the%20Oval%20Office%20of%20the%20White%20House%20on%20June%205%2C%202023%20-%20P20230605AS-0902%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7836292",
+   "sitelinks": 33
+  },
+  {
+   "id": "Q270356",
+   "name": "Paloma Ruiz Picasso",
+   "roles": [
+    "actor",
+    "businessperson",
+    "choreographer",
+    "designer",
+    "entrepreneur"
+   ],
+   "birthYear": 1949,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PICASSOS%20EN%20MALAGA-16.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q270356",
+   "sitelinks": 32
+  },
+  {
+   "id": "Q27440303",
+   "name": "Joe Alwyn",
+   "roles": [
+    "actor",
+    "film actor",
+    "songwriter"
+   ],
+   "birthYear": 1991,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Alwyn.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q27440303",
+   "sitelinks": 32
+  },
+  {
+   "id": "Q199418",
+   "name": "Ziggy Marley",
+   "roles": [
+    "composer",
+    "musician",
+    "singer",
+    "songwriter",
+    "voice actor"
+   ],
+   "birthYear": 1968,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggy%20Marley%201997.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q199418",
+   "sitelinks": 31
+  },
+  {
+   "id": "Q203165",
+   "name": "Alma Reville",
+   "roles": [
+    "assistant director",
+    "film actor",
+    "film editor",
+    "film screenwriter",
+    "screenwriter"
+   ],
+   "birthYear": 1899,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alma%20Reville.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q203165",
+   "sitelinks": 31
+  },
+  {
+   "id": "Q554315",
+   "name": "Taylor Kinney",
+   "roles": [
+    "actor",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Kinney%20BTVR%2014%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q554315",
+   "sitelinks": 31
+  },
+  {
+   "id": "Q231173",
+   "name": "Torrie Wilson",
+   "roles": [
+    "actor",
+    "model",
+    "professional wrestler"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/10.1.10TorrieWilsonByLuigiNovi%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q231173",
+   "sitelinks": 31
+  },
+  {
+   "id": "Q232125",
+   "name": "Louise de La Vallière",
+   "roles": [
+    "lady-in-waiting",
+    "royal mistress",
+    "woman of letters"
+   ],
+   "birthYear": 1644,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louise%20de%20la%20Valli%C3%A8re.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q232125",
+   "sitelinks": 30
+  },
+  {
+   "id": "Q714884",
+   "name": "Rachele Guidi",
+   "roles": [
+    "restaurateur"
+   ],
+   "birthYear": 1890,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20-%20Rachele%20Guidi.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q714884",
+   "sitelinks": 30
+  },
+  {
+   "id": "Q317929",
+   "name": "Charles of France, Duke of Berry",
+   "roles": [
+    "aristocrat"
+   ],
+   "birthYear": 1686,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20of%20France%2C%20Duke%20of%20Berry%20wearing%20the%20sash%20of%20the%20order%20of%20the%20Holy%20Spirit%20%2818th%20century%2C%20Nicolas%20de%20Largilli%C3%A8re%29%20.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q317929",
+   "sitelinks": 30
+  }
+ ],
+ "edges": [
+  {
+   "source": "Q16397",
+   "target": "Q211462",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q16397",
+   "target": "Q698411",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q22686",
+   "target": "Q239411",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q22686",
+   "target": "Q3713655",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q22686",
+   "target": "Q3731533",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q22686",
+   "target": "Q12071552",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q22686",
+   "target": "Q23000814",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q303",
+   "target": "Q237324",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q409",
+   "target": "Q199418",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q409",
+   "target": "Q310796",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q882",
+   "target": "Q230636",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q1203",
+   "target": "Q311238",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q1203",
+   "target": "Q357974",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q2831",
+   "target": "Q7137312",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q5593",
+   "target": "Q270356",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q7546",
+   "target": "Q256738",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q7742",
+   "target": "Q784173",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q8877",
+   "target": "Q40057",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q83287",
+   "target": "Q818048",
+   "type": "ex_partner",
+   "startYear": 2023,
+   "endYear": 2025
+  },
+  {
+   "source": "Q1203",
+   "target": "Q253192",
+   "type": "ex_spouse",
+   "startYear": 1962,
+   "endYear": 1968
+  },
+  {
+   "source": "Q1203",
+   "target": "Q117012",
+   "type": "ex_spouse",
+   "startYear": 1969,
+   "endYear": 1980
+  },
+  {
+   "source": "Q13909",
+   "target": "Q7516",
+   "type": "ex_spouse",
+   "startYear": 1996,
+   "endYear": 1999
+  },
+  {
+   "source": "Q13909",
+   "target": "Q35332",
+   "type": "ex_spouse",
+   "startYear": 2014,
+   "endYear": 2019,
+   "sharedChildren": [
+    {
+     "name": "Shiloh Jolie",
+     "birthYear": 2006
+    },
+    {
+     "name": "Knox Jolie-Pitt",
+     "birthYear": 2008
+    },
+    {
+     "name": "Vivienne Jolie",
+     "birthYear": 2008
+    }
+   ]
+  },
+  {
+   "source": "Q13909",
+   "target": "Q202735",
+   "type": "ex_spouse",
+   "startYear": 2000,
+   "endYear": 2003
+  },
+  {
+   "source": "Q1744",
+   "target": "Q44221",
+   "type": "ex_spouse",
+   "startYear": 1985,
+   "endYear": 1989
+  },
+  {
+   "source": "Q1744",
+   "target": "Q192990",
+   "type": "ex_spouse",
+   "startYear": 2000,
+   "endYear": 2008,
+   "sharedChildren": [
+    {
+     "name": "Rocco Ritchie",
+     "birthYear": 2000
+    }
+   ]
+  },
+  {
+   "source": "Q22686",
+   "target": "Q2597050",
+   "type": "ex_spouse",
+   "startYear": 1993,
+   "endYear": 1999
+  },
+  {
+   "source": "Q22686",
+   "target": "Q432473",
+   "type": "spouse",
+   "startYear": 2005
+  },
+  {
+   "source": "Q22686",
+   "target": "Q242351",
+   "type": "ex_spouse",
+   "startYear": 1977,
+   "endYear": 1990
+  },
+  {
+   "source": "Q23434",
+   "target": "Q120085",
+   "type": "ex_spouse",
+   "startYear": 1940,
+   "endYear": 1945
+  },
+  {
+   "source": "Q23559",
+   "target": "Q714884",
+   "type": "ex_spouse",
+   "startYear": 1915,
+   "endYear": 1945,
+   "sharedChildren": [
+    {
+     "name": "Edda Mussolini",
+     "birthYear": 1910
+    },
+    {
+     "name": "Vittorio Mussolini",
+     "birthYear": 1916
+    },
+    {
+     "name": "Bruno Mussolini",
+     "birthYear": 1918
+    },
+    {
+     "name": "Romano Mussolini",
+     "birthYear": 1927
+    },
+    {
+     "name": "Anna Maria Mussolini",
+     "birthYear": 1929
+    }
+   ]
+  },
+  {
+   "source": "Q2831",
+   "target": "Q237324",
+   "type": "ex_spouse",
+   "startYear": 1994,
+   "endYear": 1996
+  },
+  {
+   "source": "Q303",
+   "target": "Q234773",
+   "type": "ex_spouse",
+   "startYear": 1967,
+   "endYear": 1973
+  },
+  {
+   "source": "Q30487",
+   "target": "Q229520",
+   "type": "ex_spouse",
+   "startYear": 1953,
+   "endYear": 1999,
+   "sharedChildren": [
+    {
+     "name": "Irina Virganskaya",
+     "birthYear": 1957
+    }
+   ]
+  },
+  {
+   "source": "Q34086",
+   "target": "Q20983703",
+   "type": "spouse",
+   "startYear": 2018,
+   "sharedChildren": [
+    {
+     "name": "Jack Blues Bieber",
+     "birthYear": 2024
+    }
+   ]
+  },
+  {
+   "source": "Q36153",
+   "target": "Q62766",
+   "type": "spouse",
+   "startYear": 2008,
+   "sharedChildren": [
+    {
+     "name": "Blue Ivy Carter",
+     "birthYear": 2012
+    },
+    {
+     "name": "Rumi Carter",
+     "birthYear": 2017
+    },
+    {
+     "name": "Sir Carter",
+     "birthYear": 2017
+    }
+   ]
+  },
+  {
+   "source": "Q4616",
+   "target": "Q297142",
+   "type": "ex_spouse",
+   "startYear": 1954,
+   "endYear": 1955
+  },
+  {
+   "source": "Q4616",
+   "target": "Q80596",
+   "type": "ex_spouse",
+   "startYear": 1956,
+   "endYear": 1961
+  },
+  {
+   "source": "Q4617",
+   "target": "Q16128113",
+   "type": "spouse",
+   "startYear": 2016
+  },
+  {
+   "source": "Q5577",
+   "target": "Q464056",
+   "type": "ex_spouse",
+   "startYear": 1958,
+   "endYear": 1982
+  },
+  {
+   "source": "Q692",
+   "target": "Q237251",
+   "type": "ex_spouse",
+   "startYear": 1582,
+   "endYear": 1616,
+   "sharedChildren": [
+    {
+     "name": "Susanna Hall",
+     "birthYear": 1583
+    },
+    {
+     "name": "Hamnet Shakespeare",
+     "birthYear": 1585
+    },
+    {
+     "name": "Judith Quiney",
+     "birthYear": 1585
+    }
+   ]
+  },
+  {
+   "source": "Q7371",
+   "target": "Q106907",
+   "type": "ex_spouse",
+   "startYear": 1943,
+   "endYear": 1993
+  },
+  {
+   "source": "Q7374",
+   "target": "Q203165",
+   "type": "ex_spouse",
+   "startYear": 1926,
+   "endYear": 1980,
+   "sharedChildren": [
+    {
+     "name": "Pat Hitchcock",
+     "birthYear": 1928
+    }
+   ]
+  },
+  {
+   "source": "Q7742",
+   "target": "Q152549",
+   "type": "ex_spouse",
+   "startYear": 1660,
+   "endYear": 1683,
+   "sharedChildren": [
+    {
+     "name": "Princess Anne Élisabeth of France",
+     "birthYear": 1662
+    },
+    {
+     "name": "Princess Marie Anne of France",
+     "birthYear": 1664
+    },
+    {
+     "name": "Marie Thérèse, Madame Royale",
+     "birthYear": 1667
+    },
+    {
+     "name": "Philippe Charles, Duke of Anjou",
+     "birthYear": 1668
+    },
+    {
+     "name": "Louis François, Duke of Anjou",
+     "birthYear": 1672
+    }
+   ]
+  },
+  {
+   "source": "Q7742",
+   "target": "Q230670",
+   "type": "ex_spouse",
+   "startYear": 1683,
+   "endYear": 1715
+  },
+  {
+   "source": "Q7742",
+   "target": "Q230670",
+   "type": "ex_spouse",
+   "startYear": 1684,
+   "endYear": 1715
+  },
+  {
+   "source": "Q882",
+   "target": "Q137808",
+   "type": "ex_spouse",
+   "startYear": 1943,
+   "endYear": 1977,
+   "sharedChildren": [
+    {
+     "name": "Michael Chaplin",
+     "birthYear": 1946
+    },
+    {
+     "name": "Josephine Chaplin",
+     "birthYear": 1949
+    },
+    {
+     "name": "Victoria Chaplin",
+     "birthYear": 1951
+    },
+    {
+     "name": "Eugene Chaplin",
+     "birthYear": 1953
+    },
+    {
+     "name": "Jane Chaplin",
+     "birthYear": 1957
+    },
+    {
+     "name": "Annette Emily Chaplin",
+     "birthYear": 1959
+    },
+    {
+     "name": "Christopher Chaplin",
+     "birthYear": 1962
+    }
+   ]
+  },
+  {
+   "source": "Q882",
+   "target": "Q241019",
+   "type": "ex_spouse",
+   "startYear": 1918,
+   "endYear": 1920
+  },
+  {
+   "source": "Q882",
+   "target": "Q32337",
+   "type": "ex_spouse",
+   "startYear": 1924,
+   "endYear": 1927,
+   "sharedChildren": [
+    {
+     "name": "Charles Chaplin",
+     "birthYear": 1925
+    },
+    {
+     "name": "Sydney Chaplin",
+     "birthYear": 1926
+    }
+   ]
+  },
+  {
+   "source": "Q882",
+   "target": "Q95050",
+   "type": "ex_spouse",
+   "startYear": 1936,
+   "endYear": 1942
+  },
+  {
+   "source": "Q8877",
+   "target": "Q40162",
+   "type": "spouse",
+   "startYear": 1991,
+   "sharedChildren": [
+    {
+     "name": "Theo Spielberg",
+     "birthYear": 1988
+    },
+    {
+     "name": "Sasha Spielberg",
+     "birthYear": 1990
+    },
+    {
+     "name": "Sawyer Spielberg",
+     "birthYear": 1992
+    },
+    {
+     "name": "Destry Spielberg",
+     "birthYear": 1996
+    }
+   ]
+  },
+  {
+   "source": "Q8877",
+   "target": "Q235020",
+   "type": "ex_spouse",
+   "startYear": 1985,
+   "endYear": 1989,
+   "sharedChildren": [
+    {
+     "name": "Max Spielberg",
+     "birthYear": 1985
+    }
+   ]
+  },
+  {
+   "source": "Q9960",
+   "target": "Q95055",
+   "type": "ex_spouse",
+   "startYear": 1940,
+   "endYear": 1949,
+   "sharedChildren": [
+    {
+     "name": "Maureen Reagan",
+     "birthYear": 1941
+    },
+    {
+     "name": "Christine Reagan",
+     "birthYear": 1947
+    }
+   ]
+  },
+  {
+   "source": "Q9960",
+   "target": "Q193426",
+   "type": "ex_spouse",
+   "startYear": 1952,
+   "endYear": 2004,
+   "sharedChildren": [
+    {
+     "name": "Patti Davis",
+     "birthYear": 1952
+    },
+    {
+     "name": "Ron Reagan",
+     "birthYear": 1958
+    }
+   ]
+  },
+  {
+   "source": "Q83287",
+   "target": "Q818048",
+   "type": "spouse",
+   "startYear": 2025
+  },
+  {
+   "source": "Q26876",
+   "target": "Q7836292",
+   "type": "spouse",
+   "startYear": 2026
+  },
+  {
+   "source": "Q12897",
+   "target": "Q275939",
+   "type": "ex_partner",
+   "startYear": 1981,
+   "endYear": 1986
+  },
+  {
+   "source": "Q13909",
+   "target": "Q35332",
+   "type": "ex_partner",
+   "startYear": 2005,
+   "endYear": 2014,
+   "sharedChildren": [
+    {
+     "name": "Shiloh Jolie",
+     "birthYear": 2006
+    },
+    {
+     "name": "Knox Jolie-Pitt",
+     "birthYear": 2008
+    },
+    {
+     "name": "Vivienne Jolie",
+     "birthYear": 2008
+    }
+   ]
+  },
+  {
+   "source": "Q1744",
+   "target": "Q95030",
+   "type": "ex_partner",
+   "startYear": 1989,
+   "endYear": 1990
+  },
+  {
+   "source": "Q1744",
+   "target": "Q236181",
+   "type": "ex_partner",
+   "startYear": 1985,
+   "endYear": 1988
+  },
+  {
+   "source": "Q1744",
+   "target": "Q313578",
+   "type": "ex_partner",
+   "startYear": 1990,
+   "endYear": 1991
+  },
+  {
+   "source": "Q1744",
+   "target": "Q201608",
+   "type": "ex_partner",
+   "startYear": 1990,
+   "endYear": 1990
+  },
+  {
+   "source": "Q1744",
+   "target": "Q558664",
+   "type": "ex_partner",
+   "startYear": 2008,
+   "endYear": 2008
+  },
+  {
+   "source": "Q1744",
+   "target": "Q155407",
+   "type": "ex_partner",
+   "startYear": 1982,
+   "endYear": 1983
+  },
+  {
+   "source": "Q1744",
+   "target": "Q6107",
+   "type": "ex_partner",
+   "startYear": 1994,
+   "endYear": 1995
+  },
+  {
+   "source": "Q1744",
+   "target": "Q316064",
+   "type": "ex_partner",
+   "startYear": 1988,
+   "endYear": 1988
+  },
+  {
+   "source": "Q19848",
+   "target": "Q554315",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2016
+  },
+  {
+   "source": "Q23559",
+   "target": "Q275987",
+   "type": "ex_partner",
+   "startYear": 1932,
+   "endYear": 1945
+  },
+  {
+   "source": "Q26876",
+   "target": "Q3626966",
+   "type": "ex_partner",
+   "startYear": 2012,
+   "endYear": 2013
+  },
+  {
+   "source": "Q26876",
+   "target": "Q295803",
+   "type": "ex_partner",
+   "startYear": 2016,
+   "endYear": 2016
+  },
+  {
+   "source": "Q26876",
+   "target": "Q23359",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2009
+  },
+  {
+   "source": "Q26876",
+   "target": "Q133313",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2011
+  },
+  {
+   "source": "Q26876",
+   "target": "Q215215",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2010
+  },
+  {
+   "source": "Q26876",
+   "target": "Q27440303",
+   "type": "ex_partner",
+   "startYear": 2017,
+   "endYear": 2023
+  },
+  {
+   "source": "Q26876",
+   "target": "Q7836292",
+   "type": "ex_partner",
+   "startYear": 2023,
+   "endYear": 2026
+  },
+  {
+   "source": "Q26876",
+   "target": "Q81637",
+   "type": "ex_partner",
+   "startYear": 2015,
+   "endYear": 2016
+  },
+  {
+   "source": "Q34086",
+   "target": "Q83287",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2018
+  },
+  {
+   "source": "Q34424",
+   "target": "Q17507",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2022,
+   "sharedChildren": [
+    {
+     "name": "Milan Piqué",
+     "birthYear": 2013
+    },
+    {
+     "name": "Sasha Piqué Mebarak",
+     "birthYear": 2015
+    }
+   ]
+  },
+  {
+   "source": "Q392",
+   "target": "Q131725",
+   "type": "partner"
+  },
+  {
+   "source": "Q4612",
+   "target": "Q9696",
+   "type": "partner"
+  },
+  {
+   "source": "Q4612",
+   "target": "Q23842",
+   "type": "partner"
+  },
+  {
+   "source": "Q4612",
+   "target": "Q102813",
+   "type": "partner"
+  },
+  {
+   "source": "Q4612",
+   "target": "Q47293",
+   "type": "partner"
+  },
+  {
+   "source": "Q4616",
+   "target": "Q9696",
+   "type": "partner"
+  },
+  {
+   "source": "Q4617",
+   "target": "Q16128113",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2016
+  },
+  {
+   "source": "Q5577",
+   "target": "Q454010",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q5593",
+   "target": "Q540665",
+   "type": "ex_partner",
+   "startYear": 1943,
+   "endYear": 1953,
+   "sharedChildren": [
+    {
+     "name": "Claude Picasso",
+     "birthYear": 1947
+    }
+   ]
+  },
+  {
+   "source": "Q5593",
+   "target": "Q236161",
+   "type": "ex_partner",
+   "startYear": 1936,
+   "endYear": 1943
+  },
+  {
+   "source": "Q7197",
+   "target": "Q9364",
+   "type": "partner"
+  },
+  {
+   "source": "Q7197",
+   "target": "Q547914",
+   "type": "partner"
+  },
+  {
+   "source": "Q7197",
+   "target": "Q551512",
+   "type": "partner"
+  },
+  {
+   "source": "Q7546",
+   "target": "Q234923",
+   "type": "partner"
+  },
+  {
+   "source": "Q7546",
+   "target": "Q191064",
+   "type": "partner"
+  },
+  {
+   "source": "Q7742",
+   "target": "Q232125",
+   "type": "partner",
+   "sharedChildren": [
+    {
+     "name": "Charles de La Baume Le Blanc",
+     "birthYear": 1663
+    },
+    {
+     "name": "Philippe de Bourbon",
+     "birthYear": 1665
+    },
+    {
+     "name": "Marie Anne de Bourbon",
+     "birthYear": 1666
+    },
+    {
+     "name": "Louis, Count of Vermandois",
+     "birthYear": 1667
+    }
+   ]
+  },
+  {
+   "source": "Q7742",
+   "target": "Q230982",
+   "type": "partner",
+   "sharedChildren": [
+    {
+     "name": "louise Françoise de Bourbon",
+     "birthYear": 1669
+    },
+    {
+     "name": "unknown son Bourbon",
+     "birthYear": 1669
+    },
+    {
+     "name": "Louis Auguste, Duke of Maine",
+     "birthYear": 1670
+    },
+    {
+     "name": "Louis César, Count of Vexin",
+     "birthYear": 1672
+    },
+    {
+     "name": "Louise Françoise de Bourbon",
+     "birthYear": 1673
+    },
+    {
+     "name": "Louise Marie Anne de Bourbon",
+     "birthYear": 1674
+    },
+    {
+     "name": "Françoise Marie de Bourbon",
+     "birthYear": 1677
+    },
+    {
+     "name": "Louis Alexandre, Count of Toulouse",
+     "birthYear": 1678
+    }
+   ]
+  },
+  {
+   "source": "Q117012",
+   "target": "Q311238",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q137808",
+   "target": "Q230636",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q152549",
+   "target": "Q784173",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q191064",
+   "target": "Q256738",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q230636",
+   "target": "Q459348",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q234773",
+   "target": "Q237324",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q237324",
+   "target": "Q254947",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q239411",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q3713655",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q3731533",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q253192",
+   "target": "Q357974",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q2597050",
+   "target": "Q12071552",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q133313",
+   "target": "Q76478",
+   "type": "ex_partner",
+   "startYear": 2002,
+   "endYear": 2004
+  },
+  {
+   "source": "Q133313",
+   "target": "Q44063",
+   "type": "ex_partner",
+   "startYear": 2007,
+   "endYear": 2009
+  },
+  {
+   "source": "Q16128113",
+   "target": "Q4617",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2016
+  },
+  {
+   "source": "Q17507",
+   "target": "Q34424",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2022,
+   "sharedChildren": [
+    {
+     "name": "Milan Piqué",
+     "birthYear": 2013
+    },
+    {
+     "name": "Sasha Piqué Mebarak",
+     "birthYear": 2015
+    }
+   ]
+  },
+  {
+   "source": "Q191064",
+   "target": "Q7546",
+   "type": "ex_partner",
+   "startYear": 1965,
+   "endYear": 1970
+  },
+  {
+   "source": "Q201608",
+   "target": "Q1744",
+   "type": "ex_partner",
+   "startYear": 1994,
+   "endYear": 1994
+  },
+  {
+   "source": "Q202735",
+   "target": "Q220901",
+   "type": "ex_partner",
+   "startYear": 1997,
+   "endYear": 1999
+  },
+  {
+   "source": "Q215215",
+   "target": "Q168992",
+   "type": "ex_partner",
+   "startYear": 2006,
+   "endYear": 2007
+  },
+  {
+   "source": "Q215215",
+   "target": "Q42493",
+   "type": "ex_partner",
+   "startYear": 2012,
+   "endYear": 2015
+  },
+  {
+   "source": "Q215215",
+   "target": "Q175104",
+   "type": "ex_partner",
+   "startYear": 2001,
+   "endYear": 2006
+  },
+  {
+   "source": "Q215215",
+   "target": "Q232674",
+   "type": "ex_partner",
+   "startYear": 2007,
+   "endYear": 2008
+  },
+  {
+   "source": "Q215215",
+   "target": "Q32522",
+   "type": "ex_partner",
+   "startYear": 2008,
+   "endYear": 2009
+  },
+  {
+   "source": "Q230636",
+   "target": "Q295855",
+   "type": "ex_partner",
+   "startYear": 1967,
+   "endYear": 1979
+  },
+  {
+   "source": "Q23359",
+   "target": "Q1754735",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2014
+  },
+  {
+   "source": "Q23359",
+   "target": "Q17487638",
+   "type": "ex_partner",
+   "startYear": 2016,
+   "endYear": 2017
+  },
+  {
+   "source": "Q23359",
+   "target": "Q229184",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2011
+  },
+  {
+   "source": "Q236161",
+   "target": "Q5593",
+   "type": "ex_partner",
+   "startYear": 1935,
+   "endYear": 1945
+  },
+  {
+   "source": "Q27440303",
+   "target": "Q26876",
+   "type": "ex_partner",
+   "startYear": 2016,
+   "endYear": 2023
+  },
+  {
+   "source": "Q275939",
+   "target": "Q10490",
+   "type": "ex_partner",
+   "startYear": 1988,
+   "endYear": 1990
+  },
+  {
+   "source": "Q316064",
+   "target": "Q170530",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q316064",
+   "target": "Q207596",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q35332",
+   "target": "Q230523",
+   "type": "ex_partner",
+   "startYear": 1990,
+   "endYear": 1993
+  },
+  {
+   "source": "Q35332",
+   "target": "Q34460",
+   "type": "ex_partner",
+   "startYear": 1994,
+   "endYear": 1997
+  },
+  {
+   "source": "Q35332",
+   "target": "Q32522",
+   "type": "ex_partner",
+   "startYear": 1998,
+   "endYear": 2000
+  },
+  {
+   "source": "Q3626966",
+   "target": "Q200355",
+   "type": "ex_partner",
+   "startYear": 2021,
+   "endYear": 2022
+  },
+  {
+   "source": "Q3626966",
+   "target": "Q1375057",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2014
+  },
+  {
+   "source": "Q3626966",
+   "target": "Q167696",
+   "type": "ex_partner",
+   "startYear": 2014,
+   "endYear": 2014
+  },
+  {
+   "source": "Q201608",
+   "target": "Q185122",
+   "type": "ex_spouse",
+   "startYear": 1998,
+   "endYear": 1999
+  },
+  {
+   "source": "Q230670",
+   "target": "Q551725",
+   "type": "ex_spouse",
+   "startYear": 1651,
+   "endYear": 1660
+  },
+  {
+   "source": "Q237324",
+   "target": "Q42869",
+   "type": "ex_spouse",
+   "startYear": 2002,
+   "endYear": 2004
+  },
+  {
+   "source": "Q239411",
+   "target": "Q13628723",
+   "type": "spouse",
+   "startYear": 2009
+  },
+  {
+   "source": "Q35332",
+   "target": "Q32522",
+   "type": "ex_spouse",
+   "startYear": 2000,
+   "endYear": 2005
+  },
+  {
+   "source": "Q9696",
+   "target": "Q230303",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q9696",
+   "target": "Q316064",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q40162",
+   "target": "Q40057",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q432473",
+   "target": "Q23000814",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q540665",
+   "target": "Q270356",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q784173",
+   "target": "Q170467",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q784173",
+   "target": "Q317929",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q784173",
+   "target": "Q1127505",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q44221",
+   "target": "Q272972",
+   "type": "ex_spouse",
+   "startYear": 1996,
+   "endYear": 2010
+  },
+  {
+   "source": "Q464056",
+   "target": "Q152176",
+   "type": "ex_spouse",
+   "startYear": 1917,
+   "endYear": 1929
+  },
+  {
+   "source": "Q47293",
+   "target": "Q95050",
+   "type": "ex_spouse",
+   "startYear": 1958,
+   "endYear": 1970
+  },
+  {
+   "source": "Q540665",
+   "target": "Q5593",
+   "type": "ex_spouse",
+   "startYear": 1943,
+   "endYear": 1953,
+   "sharedChildren": [
+    {
+     "name": "Claude Picasso",
+     "birthYear": 1947
+    }
+   ]
+  },
+  {
+   "source": "Q540665",
+   "target": "Q200101",
+   "type": "ex_spouse",
+   "startYear": 1970,
+   "endYear": 1995
+  },
+  {
+   "source": "Q784173",
+   "target": "Q57623",
+   "type": "spouse",
+   "startYear": 1680
+  },
+  {
+   "source": "Q95030",
+   "target": "Q190602",
+   "type": "spouse",
+   "startYear": 1992
+  },
+  {
+   "source": "Q95050",
+   "target": "Q343633",
+   "type": "ex_spouse",
+   "startYear": 1944,
+   "endYear": 1949
+  },
+  {
+   "source": "Q9696",
+   "target": "Q165421",
+   "type": "ex_spouse",
+   "startYear": 1953,
+   "endYear": 1963
+  },
+  {
+   "source": "Q44221",
+   "target": "Q233868",
+   "type": "partner"
+  },
+  {
+   "source": "Q44221",
+   "target": "Q80046",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2015
+  },
+  {
+   "source": "Q44221",
+   "target": "Q133050",
+   "type": "partner"
+  },
+  {
+   "source": "Q454010",
+   "target": "Q204943",
+   "type": "ex_partner",
+   "startYear": 1966,
+   "endYear": 1967
+  },
+  {
+   "source": "Q454010",
+   "target": "Q216179",
+   "type": "partner"
+  },
+  {
+   "source": "Q464056",
+   "target": "Q154842",
+   "type": "ex_partner",
+   "startYear": 1922,
+   "endYear": 1924
+  },
+  {
+   "source": "Q47293",
+   "target": "Q4612",
+   "type": "partner",
+   "startYear": 1937
+  },
+  {
+   "source": "Q551512",
+   "target": "Q7197",
+   "type": "ex_partner",
+   "startYear": 1952,
+   "endYear": 1959
+  },
+  {
+   "source": "Q558664",
+   "target": "Q231173",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2014
+  },
+  {
+   "source": "Q558664",
+   "target": "Q40715",
+   "type": "ex_partner",
+   "startYear": 2017,
+   "endYear": 2021
+  },
+  {
+   "source": "Q558664",
+   "target": "Q169946",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2010
+  },
+  {
+   "source": "Q558664",
+   "target": "Q44380",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2011
+  },
+  {
+   "source": "Q81637",
+   "target": "Q229760",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2014
+  },
+  {
+   "source": "Q81637",
+   "target": "Q572761",
+   "type": "ex_partner",
+   "startYear": 2016,
+   "endYear": 2016
+  },
+  {
+   "source": "Q95030",
+   "target": "Q460756",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q95030",
+   "target": "Q102642",
+   "type": "ex_partner",
+   "startYear": 1979,
+   "endYear": 1981
+  },
+  {
+   "source": "Q95030",
+   "target": "Q106383",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q95030",
+   "target": "Q230023",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q9696",
+   "target": "Q230555",
+   "type": "partner"
+  },
+  {
+   "source": "Q9696",
+   "target": "Q235989",
+   "type": "partner"
+  },
+  {
+   "source": "Q540665",
+   "target": "Q5593",
+   "type": "partner",
+   "sharedChildren": [
+    {
+     "name": "Claude Picasso",
+     "birthYear": 1947
+    }
+   ]
+  }
+ ]
 }
-
