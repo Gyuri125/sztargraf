@@ -1,0 +1,27 @@
+# Node / web
+node_modules/
+web/dist/
+web/.vite/
+*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# ETL cache (lokális SPARQL cache)
+pipeline/.cache/
+.cache/
+
+# Env / titkok
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
