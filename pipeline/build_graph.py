@@ -163,7 +163,7 @@ def write_atomic(graph: Graph, path: Path) -> None:
 # ---------- main ----------
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--limit", type=int, default=100, help="number of discovered seeds when seeds.json is empty")
+    ap.add_argument("--limit", type=int, default=100, help="extra seeds discovered by popularity (0 = only seeds.json)")
     ap.add_argument("--hops", type=int, default=1, help="BFS expansion hops from the seeds")
     ap.add_argument("--min-sitelinks", type=int, default=30, help="popularity threshold for nodes")
     ap.add_argument("--min-nodes", type=int, default=10, help="refuse to write a graph smaller than this")
@@ -174,10 +174,13 @@ def main(argv: list[str] | None = None) -> int:
     import fetch_wikidata as wd  # local module (script dir is on sys.path)
 
     cache = not args.no_cache
-    seeds = json.loads(SEEDS_FILE.read_text(encoding="utf-8-sig")) if SEEDS_FILE.exists() else []
-    if not seeds:
-        print(f"seeds.json empty -> discovering top {args.limit} people", file=sys.stderr)
-        seeds = wd.discover_seeds(args.limit, args.min_sitelinks, cache)
+    # Hand-picked seeds (Q-IDs or English names) always come first; discovery adds the most famous on top.
+    raw_seeds = json.loads(SEEDS_FILE.read_text(encoding="utf-8-sig")) if SEEDS_FILE.exists() else []
+    seeds = wd.resolve_names(raw_seeds, cache)
+    print(f"{len(seeds)} curated seeds resolved from {len(raw_seeds)} entries", file=sys.stderr, flush=True)
+    if args.limit > 0:
+        print(f"discovering top {args.limit} people by sitelinks", file=sys.stderr, flush=True)
+        seeds += [s for s in wd.discover_seeds(args.limit, args.min_sitelinks, cache) if s not in set(seeds)]
 
     known: set[str] = set(seeds)
     frontier = list(seeds)
