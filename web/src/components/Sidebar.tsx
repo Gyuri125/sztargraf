@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { EDGE_STYLE, type GraphEdge, type GraphFile, type GraphNode } from "../types";
+import { DEFAULT_FOCUS, EDGE_STYLE, type GraphEdge, type GraphFile, type GraphNode } from "../types";
 
 interface Props {
   data: GraphFile;
@@ -60,14 +60,19 @@ export default function Sidebar({ data, nodeId, focused, onSelect, onFocus, onCl
   );
 
   return (
-    <aside className="absolute right-0 top-0 z-10 h-full w-[22rem] max-w-full overflow-y-auto border-l border-slate-800 bg-slate-950/95 p-4 text-sm shadow-2xl">
+    <aside className="absolute right-0 top-0 z-10 h-full w-[22rem] max-w-full overflow-y-auto animate-slide-in glass border-l border-slate-800 p-4 text-sm shadow-2xl">
       <button onClick={onClose} className="float-right rounded px-2 text-slate-400 hover:bg-slate-800" aria-label="Close">
         ✕
       </button>
 
       <div className="flex items-center gap-3">
         {node.imageUrl ? (
-          <img src={node.imageUrl} alt="" className="h-20 w-20 rounded-full border-2 border-slate-700 object-cover" />
+          <img
+            src={node.imageUrl}
+            alt=""
+            className="h-20 w-20 rounded-full border-2 border-slate-700 object-cover"
+            style={{ objectPosition: `${(node.imageFocus ?? DEFAULT_FOCUS).x * 100}% ${(node.imageFocus ?? DEFAULT_FOCUS).y * 100}%` }}
+          />
         ) : (
           <div className="h-20 w-20 rounded-full bg-slate-800" />
         )}
