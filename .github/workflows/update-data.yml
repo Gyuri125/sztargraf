@@ -30,7 +30,7 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
 
       - name: Fetch Wikidata & rebuild graph.json
-        run: python -u pipeline/build_graph.py --limit 300 --hops 1 --min-sitelinks 20 --min-nodes 50
+        run: python -u pipeline/build_graph.py --limit 1000 --hops 1 --min-sitelinks 20 --min-birth-year 1900 --min-nodes 50
 
       - name: Validate pipeline tests
         run: pytest pipeline -q
