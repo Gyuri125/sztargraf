@@ -77,8 +77,16 @@ class Graph(BaseModel):
 
 
 # ---------- build ----------
-def build(people: dict[str, dict], relations: list[dict], min_sitelinks: int) -> tuple[list[Node], list[Edge]]:
-    famous = {i: p for i, p in people.items() if p["sitelinks"] >= min_sitelinks and p.get("name")}
+def build(
+    people: dict[str, dict], relations: list[dict], min_sitelinks: int, min_birth_year: int | None = None
+) -> tuple[list[Node], list[Edge]]:
+    famous = {
+        i: p
+        for i, p in people.items()
+        if p["sitelinks"] >= min_sitelinks
+        and p.get("name")
+        and (min_birth_year is None or (p.get("birthYear") is not None and p["birthYear"] >= min_birth_year))
+    }
 
     children_of: dict[str, set[str]] = defaultdict(set)
     for r in relations:
@@ -166,6 +174,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--limit", type=int, default=100, help="extra seeds discovered by popularity (0 = only seeds.json)")
     ap.add_argument("--hops", type=int, default=1, help="BFS expansion hops from the seeds")
     ap.add_argument("--min-sitelinks", type=int, default=30, help="popularity threshold for nodes")
+    ap.add_argument("--min-birth-year", type=int, default=1900, help="exclude historical figures born before this year (0 = no limit)")
     ap.add_argument("--min-nodes", type=int, default=10, help="refuse to write a graph smaller than this")
     ap.add_argument("--dry-run", action="store_true", help="validate and print stats, do not write")
     ap.add_argument("--no-cache", action="store_true")
@@ -178,9 +187,14 @@ def main(argv: list[str] | None = None) -> int:
     raw_seeds = json.loads(SEEDS_FILE.read_text(encoding="utf-8-sig")) if SEEDS_FILE.exists() else []
     seeds = wd.resolve_names(raw_seeds, cache)
     print(f"{len(seeds)} curated seeds resolved from {len(raw_seeds)} entries", file=sys.stderr, flush=True)
+    min_year = args.min_birth_year or None
     if args.limit > 0:
-        print(f"discovering top {args.limit} people by sitelinks", file=sys.stderr, flush=True)
-        seeds += [s for s in wd.discover_seeds(args.limit, args.min_sitelinks, cache) if s not in set(seeds)]
+        print(f"discovering top {args.limit} modern celebrities (born >= {min_year or 'any'})", file=sys.stderr, flush=True)
+        seeds += [
+            s
+            for s in wd.discover_seeds(args.limit, args.min_sitelinks, cache, min_birth_year=min_year or 1900)
+            if s not in set(seeds)
+        ]
 
     known: set[str] = set(seeds)
     frontier = list(seeds)
@@ -199,7 +213,7 @@ def main(argv: list[str] | None = None) -> int:
         frontier = [i for i in new if people.get(i, {}).get("sitelinks", 0) >= args.min_sitelinks]
         print(f"hop {hop}: {len(rels)} relations, next frontier {len(frontier)}", file=sys.stderr)
 
-    nodes, edges = build(people, relations, args.min_sitelinks)
+    nodes, edges = build(people, relations, args.min_sitelinks, min_birth_year=min_year)
     nodes, edges = apply_overrides(nodes, edges, OVERRIDES_FILE)
     try:
         graph = make_graph(nodes, edges)
