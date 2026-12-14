@@ -75,7 +75,7 @@ export default function PathFinder({ nodes, path, searched, onSearch, onClear, o
   const byId = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
 
   return (
-    <div className="rounded-lg bg-slate-900/95 p-2.5 text-xs shadow-lg">
+    <div className="rounded-lg glass animate-fade-up p-2.5 text-xs shadow-lg">
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-medium text-amber-300">Pathfinder</span>
         <Picker label="From celebrity…" nodes={nodes} selected={from} onPick={setFrom} />
