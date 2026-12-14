@@ -12,6 +12,8 @@ export interface GraphNode {
   roles: string[];
   birthYear?: number;
   imageUrl?: string;
+  /** Where the square avatar crop sits inside the photo, 0..1 on each axis (set from image reviews). */
+  imageFocus?: { x: number; y: number };
   wikiUrl?: string;
   sitelinks: number;
 }
@@ -25,6 +27,16 @@ export interface GraphEdge {
   sharedChildren?: Child[];
   note?: string;
 }
+
+export interface ImageReview {
+  status: "approved" | "rejected";
+  /** Crop focus, 0..1 (0 = left/top, 1 = right/bottom). */
+  x?: number;
+  y?: number;
+}
+export type ImageReviews = Record<string, ImageReview>;
+
+export const DEFAULT_FOCUS = { x: 0.5, y: 0.12 };
 
 export interface GraphFile {
   meta: { generatedAt: string; nodeCount: number; edgeCount: number; mock?: boolean };
