@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Iterable
@@ -14,15 +15,19 @@ USER_AGENT = "sztargraf/0.1 (https://github.com/Gyuri125/sztargraf; celebrity re
 CACHE_DIR = Path(__file__).parent / ".cache"
 WD = "http://www.wikidata.org/entity/"
 
-# Occupations used for seed discovery: actor, singer, film director, model, television actor
-DISCOVERY_OCCUPATIONS = ["Q33999", "Q177220", "Q2526255", "Q4610556", "Q10800557"]
+# Occupations used for seed discovery: actor, singer, film director, model, television actor,
+# rapper, musician, comedian, film producer, television presenter, athlete, businessperson (celebrity-adjacent)
+DISCOVERY_OCCUPATIONS = [
+    "Q33999", "Q177220", "Q2526255", "Q4610556", "Q10800557", "Q2252262",
+    "Q639669", "Q245068", "Q3282637", "Q947873", "Q2066131", "Q43845",
+]
 
 
 def qid(uri: str) -> str:
     return uri.rsplit("/", 1)[-1]
 
 
-def sparql(query: str, use_cache: bool = True, retries: int = 3) -> list[dict]:
+def sparql(query: str, use_cache: bool = True, retries: int = 2) -> list[dict]:
     """Run a SPARQL query and return the bindings. Results are cached by query hash."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     key = hashlib.sha256(query.encode("utf-8")).hexdigest()[:24]
@@ -30,6 +35,7 @@ def sparql(query: str, use_cache: bool = True, retries: int = 3) -> list[dict]:
     if use_cache and cache_file.exists():
         return json.loads(cache_file.read_text(encoding="utf-8"))
 
+    print(f"  [wikidata] query {key} ...", file=sys.stderr, flush=True)
     last_err: Exception | None = None
     for attempt in range(retries):
         try:
@@ -37,7 +43,7 @@ def sparql(query: str, use_cache: bool = True, retries: int = 3) -> list[dict]:
                 ENDPOINT,
                 params={"query": query, "format": "json"},
                 headers={"User-Agent": USER_AGENT, "Accept": "application/sparql-results+json"},
-                timeout=90,
+                timeout=75,
             )
             if resp.status_code == 429:
                 time.sleep(int(resp.headers.get("Retry-After", "5")))
@@ -62,18 +68,80 @@ def _chunks(items: list[str], size: int) -> Iterable[list[str]]:
         yield items[i : i + size]
 
 
-def discover_seeds(limit: int, min_sitelinks: int, use_cache: bool = True) -> list[str]:
-    """Find the most widely-covered people (by sitelinks) with a relevant occupation."""
-    occ = " ".join(f"wd:{o}" for o in DISCOVERY_OCCUPATIONS)
-    query = f"""
-    SELECT ?p ?links WHERE {{
-      VALUES ?occ {{ {occ} }}
-      ?p wdt:P106 ?occ ; wdt:P31 wd:Q5 ; wikibase:sitelinks ?links .
-      FILTER(?links >= {min_sitelinks})
-    }} ORDER BY DESC(?links) LIMIT {limit}
-    """
-    return [qid(_val(r, "p")) for r in sparql(query, use_cache)]
+def _is_qid(s: str) -> bool:
+    return len(s) > 1 and s[0] == "Q" and s[1:].isdigit()
 
+
+def resolve_names(entries: list[str], use_cache: bool = True) -> list[str]:
+    """Turn a mixed list of Q-IDs and English names into Q-IDs.
+
+    A name is resolved with the wbsearchentities API; among the top hits the *human*
+    with the most Wikipedia sitelinks wins (so "Chris Hemsworth" is the actor, not a namesake).
+    """
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    out: list[str] = []
+    for entry in entries:
+        entry = entry.strip()
+        if not entry or entry.startswith("#"):
+            continue
+        if _is_qid(entry):
+            out.append(entry)
+            continue
+        cache_file = CACHE_DIR / ("name_" + hashlib.sha256(entry.lower().encode()).hexdigest()[:20] + ".json")
+        if use_cache and cache_file.exists():
+            found = json.loads(cache_file.read_text(encoding="utf-8"))
+        else:
+            found = None
+            failed = False
+            try:
+                hits = requests.get(
+                    "https://www.wikidata.org/w/api.php",
+                    params={"action": "wbsearchentities", "search": entry, "language": "en",
+                            "type": "item", "limit": 6, "format": "json"},
+                    headers={"User-Agent": USER_AGENT}, timeout=30,
+                ).json().get("search", [])
+                ids = [h["id"] for h in hits]
+                if ids:
+                    values = " ".join(f"wd:{i}" for i in ids)
+                    rows = sparql(f"SELECT ?p ?links WHERE {{ VALUES ?p {{ {values} }} ?p wdt:P31 wd:Q5 ; wikibase:sitelinks ?links }}", use_cache)
+                    humans = sorted(rows, key=lambda r: -int(_val(r, "links")))
+                    found = qid(_val(humans[0], "p")) if humans else None
+            except (requests.RequestException, ValueError, RuntimeError) as err:
+                failed = True
+                print(f"  could not resolve {entry!r}: {err}", file=sys.stderr)
+            if not failed:
+                cache_file.write_text(json.dumps(found), encoding="utf-8")
+            time.sleep(0.3)
+        if found:
+            out.append(found)
+        else:
+            print(f"  unresolved name: {entry}", file=sys.stderr, flush=True)
+    return out
+
+
+def discover_seeds(limit: int, min_sitelinks: int, use_cache: bool = True) -> list[str]:
+    """Find the most widely-covered people (by sitelinks) across celebrity-type occupations.
+
+    One query per occupation (a single huge UNION tends to hit the 60s Wikidata timeout),
+    merged and ranked by sitelinks.
+    """
+    best: dict[str, int] = {}
+    for occ in DISCOVERY_OCCUPATIONS:
+        query = f"""
+        SELECT DISTINCT ?p ?links WHERE {{
+          ?p wdt:P106 wd:{occ} ; wdt:P31 wd:Q5 ; wikibase:sitelinks ?links .
+          FILTER(?links >= {min_sitelinks})
+        }} ORDER BY DESC(?links) LIMIT {limit}
+        """
+        try:
+            rows = sparql(query, use_cache)
+        except RuntimeError as err:  # skip an occupation that times out, keep the rest
+            print(f"skipping occupation {occ}: {err}")
+            continue
+        for r in rows:
+            best[qid(_val(r, "p"))] = int(_val(r, "links"))
+    ranked = sorted(best, key=lambda k: -best[k])
+    return ranked[:limit]
 
 def fetch_people(ids: list[str], use_cache: bool = True) -> dict[str, dict]:
     """Basic info for people: label, birth year, image, sitelinks, occupations."""
