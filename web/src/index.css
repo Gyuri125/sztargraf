@@ -5,6 +5,63 @@ body,
 #root {
   height: 100%;
   margin: 0;
-  background: #0b0f17;
   color: #e5e7eb;
+}
+
+body {
+  background:
+    radial-gradient(1200px 700px at 15% 10%, rgba(56, 189, 248, 0.09), transparent 60%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(168, 85, 247, 0.09), transparent 60%),
+    #0b0f17;
+  background-attachment: fixed;
+}
+
+/* Frosted-glass panels used across the UI */
+.glass {
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes fade-up {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.animate-slide-in {
+  animation: slide-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.animate-fade-up {
+  animation: fade-up 0.2s ease-out;
+}
+
+.title-gradient {
+  background: linear-gradient(90deg, #7dd3fc, #c4b5fd 55%, #f9a8d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 8px;
 }
