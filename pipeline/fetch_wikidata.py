@@ -15,11 +15,12 @@ USER_AGENT = "sztargraf/0.1 (https://github.com/Gyuri125/sztargraf; celebrity re
 CACHE_DIR = Path(__file__).parent / ".cache"
 WD = "http://www.wikidata.org/entity/"
 
-# Occupations used for seed discovery: actor, singer, film director, model, television actor,
-# rapper, musician, comedian, film producer, television presenter, athlete, businessperson (celebrity-adjacent)
+# Occupations used for seed discovery: modern entertainment & sports
+# actor, film actor, TV actor, singer, rapper, musician, model,
+# footballer, basketball player, tennis player, racing driver, F1 driver, athlete, comedian, TV presenter, film director
 DISCOVERY_OCCUPATIONS = [
-    "Q33999", "Q177220", "Q2526255", "Q4610556", "Q10800557", "Q2252262",
-    "Q639669", "Q245068", "Q3282637", "Q947873", "Q2066131", "Q43845",
+    "Q33999", "Q10800557", "Q10798782", "Q177220", "Q2252262", "Q639669", "Q4610556",
+    "Q937857", "Q3665646", "Q10833314", "Q378622", "Q10841764", "Q2066131", "Q245068", "Q947873", "Q2526255",
 ]
 
 
@@ -27,7 +28,7 @@ def qid(uri: str) -> str:
     return uri.rsplit("/", 1)[-1]
 
 
-def sparql(query: str, use_cache: bool = True, retries: int = 2) -> list[dict]:
+def sparql(query: str, use_cache: bool = True, retries: int = 4) -> list[dict]:
     """Run a SPARQL query and return the bindings. Results are cached by query hash."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     key = hashlib.sha256(query.encode("utf-8")).hexdigest()[:24]
@@ -55,7 +56,7 @@ def sparql(query: str, use_cache: bool = True, retries: int = 2) -> list[dict]:
             return bindings
         except (requests.RequestException, KeyError, ValueError) as err:
             last_err = err
-            time.sleep(2 ** attempt)
+            time.sleep(3 * (2 ** attempt))
     raise RuntimeError(f"SPARQL query failed after {retries} attempts: {last_err}")
 
 
@@ -119,24 +120,25 @@ def resolve_names(entries: list[str], use_cache: bool = True) -> list[str]:
     return out
 
 
-def discover_seeds(limit: int, min_sitelinks: int, use_cache: bool = True) -> list[str]:
-    """Find the most widely-covered people (by sitelinks) across celebrity-type occupations.
+def discover_seeds(limit: int, min_sitelinks: int, use_cache: bool = True, min_birth_year: int = 1900) -> list[str]:
+    """Find the most widely-covered modern celebrities (by sitelinks) across entertainment & sports.
 
     One query per occupation (a single huge UNION tends to hit the 60s Wikidata timeout),
-    merged and ranked by sitelinks.
+    filtered by birth year so historical figures/monarchs are excluded.
     """
     best: dict[str, int] = {}
+    per_occ = min(limit, 300)
     for occ in DISCOVERY_OCCUPATIONS:
         query = f"""
         SELECT DISTINCT ?p ?links WHERE {{
-          ?p wdt:P106 wd:{occ} ; wdt:P31 wd:Q5 ; wikibase:sitelinks ?links .
-          FILTER(?links >= {min_sitelinks})
-        }} ORDER BY DESC(?links) LIMIT {limit}
+          ?p wdt:P106 wd:{occ} ; wdt:P31 wd:Q5 ; wdt:P569 ?born ; wikibase:sitelinks ?links .
+          FILTER(?links >= {min_sitelinks} && ?born >= "{min_birth_year}-01-01T00:00:00Z"^^xsd:dateTime)
+        }} ORDER BY DESC(?links) LIMIT {per_occ}
         """
         try:
             rows = sparql(query, use_cache)
         except RuntimeError as err:  # skip an occupation that times out, keep the rest
-            print(f"skipping occupation {occ}: {err}")
+            print(f"skipping occupation {occ}: {err}", file=sys.stderr, flush=True)
             continue
         for r in rows:
             best[qid(_val(r, "p"))] = int(_val(r, "links"))
