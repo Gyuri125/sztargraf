@@ -10,5 +10,5 @@ if not exist .venv (
 )
 
 rem Edit the numbers to taste: more --limit = more celebrities, lower --min-sitelinks = less famous people included.
-.venv\Scripts\python pipeline\build_graph.py --limit 300 --hops 1 --min-sitelinks 20 --min-nodes 50
+.venv\Scripts\python pipeline\build_graph.py --limit 1000 --hops 1 --min-sitelinks 20 --min-birth-year 1900 --min-nodes 50
 pause
