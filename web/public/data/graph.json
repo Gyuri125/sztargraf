@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21T14:28:28Z",
-  "nodeCount": 1524,
-  "edgeCount": 1518,
+  "generatedAt": "2026-12-28T15:48:18Z",
+  "nodeCount": 1531,
+  "edgeCount": 1522,
   "mock": false
  },
  "nodes": [
@@ -34,7 +34,7 @@
    "birthYear": 1958,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201983%20%283x4%20cropped%29%20%28contrast%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q2831",
-   "sitelinks": 325
+   "sitelinks": 326
   },
   {
    "id": "Q9960",
@@ -64,7 +64,7 @@
    "birthYear": 1917,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20F.%20Kennedy%2C%20White%20House%20color%20photo%20portrait.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q9696",
-   "sitelinks": 252
+   "sitelinks": 253
   },
   {
    "id": "Q5577",
@@ -109,7 +109,7 @@
    "birthYear": 1977,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16%20Gala%20de%20los%20Latin%20Grammy%2C%2003%20%28cropped%2901.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q34424",
-   "sitelinks": 242
+   "sitelinks": 243
   },
   {
    "id": "Q615",
@@ -135,7 +135,7 @@
    "birthYear": 1989,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corbin%20Bleu%20at%20MEGACON%202025%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q4617",
-   "sitelinks": 225
+   "sitelinks": 226
   },
   {
    "id": "Q303",
@@ -146,7 +146,7 @@
    "birthYear": 1935,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis%20Presley%20Publicity%20Photo%20for%20The%20Trouble%20with%20Girls%201968.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q303",
-   "sitelinks": 216
+   "sitelinks": 217
   },
   {
    "id": "Q11571",
@@ -172,7 +172,7 @@
    "birthYear": 1927,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Garcia%20Marquez.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q5878",
-   "sitelinks": 210
+   "sitelinks": 211
   },
   {
    "id": "Q11256",
@@ -187,7 +187,7 @@
    "birthYear": 1926,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidel%20Castro%201950s.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q11256",
-   "sitelinks": 209
+   "sitelinks": 208
   },
   {
    "id": "Q34670",
@@ -205,21 +205,6 @@
    "sitelinks": 206
   },
   {
-   "id": "Q30487",
-   "name": "Mikhail Gorbachev",
-   "roles": [
-    "economist",
-    "environmentalist",
-    "film actor",
-    "jurist",
-    "lawyer"
-   ],
-   "birthYear": 1931,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GorbachevMS.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q30487",
-   "sitelinks": 204
-  },
-  {
    "id": "Q317521",
    "name": "Elon Musk",
    "roles": [
@@ -232,6 +217,21 @@
    "birthYear": 1971,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q317521",
+   "sitelinks": 205
+  },
+  {
+   "id": "Q30487",
+   "name": "Mikhail Gorbachev",
+   "roles": [
+    "economist",
+    "environmentalist",
+    "film actor",
+    "jurist",
+    "lawyer"
+   ],
+   "birthYear": 1931,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GorbachevMS.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q30487",
    "sitelinks": 204
   },
   {
@@ -408,7 +408,7 @@
    "birthYear": 1981,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beyonc%C3%A9%20-%20Tottenham%20Hotspur%20Stadium%20-%201st%20June%202023%20%2810%20of%20118%29%20%2852946364598%29%20%28best%20crop%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q36153",
-   "sitelinks": 180
+   "sitelinks": 181
   },
   {
    "id": "Q56226",
@@ -419,7 +419,7 @@
    "birthYear": 1984,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Jong-un%20and%20Vladimir%20Putin%20%282023-09-13%29%2012%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q56226",
-   "sitelinks": 178
+   "sitelinks": 179
   },
   {
    "id": "Q83287",
@@ -492,6 +492,21 @@
    "sitelinks": 170
   },
   {
+   "id": "Q7546",
+   "name": "Ingmar Bergman",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "director",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1918,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingmar%20Bergman%20%281966%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7546",
+   "sitelinks": 167
+  },
+  {
    "id": "Q409",
    "name": "Bob Marley",
    "roles": [
@@ -506,19 +521,19 @@
    "sitelinks": 166
   },
   {
-   "id": "Q7546",
-   "name": "Ingmar Bergman",
+   "id": "Q7371",
+   "name": "Federico Fellini",
    "roles": [
-    "actor",
-    "autobiographer",
+    "author",
     "director",
-    "film actor",
-    "film director"
+    "draftsperson",
+    "film director",
+    "film screenwriter"
    ],
-   "birthYear": 1918,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingmar%20Bergman%20%281966%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q7546",
-   "sitelinks": 166
+   "birthYear": 1920,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20Fellini%20NYWTS%202.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q7371",
+   "sitelinks": 165
   },
   {
    "id": "Q1426",
@@ -544,21 +559,6 @@
    "birthYear": 1954,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie%20Chan%20-%202025%20Locarno%20Film%20Festival.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q36970",
-   "sitelinks": 164
-  },
-  {
-   "id": "Q7371",
-   "name": "Federico Fellini",
-   "roles": [
-    "author",
-    "director",
-    "draftsperson",
-    "film director",
-    "film screenwriter"
-   ],
-   "birthYear": 1920,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20Fellini%20NYWTS%202.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q7371",
    "sitelinks": 164
   },
   {
@@ -826,6 +826,21 @@
    "sitelinks": 148
   },
   {
+   "id": "Q151892",
+   "name": "Ariana Grande",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "musician",
+    "pop musician"
+   ],
+   "birthYear": 1993,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ArianaGrande-byPhilipRomano2.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q151892",
+   "sitelinks": 147
+  },
+  {
    "id": "Q1631",
    "name": "Édith Piaf",
    "roles": [
@@ -853,7 +868,7 @@
    "birthYear": 1990,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Watson%202013.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q39476",
-   "sitelinks": 146
+   "sitelinks": 147
   },
   {
    "id": "Q410",
@@ -886,19 +901,19 @@
    "sitelinks": 146
   },
   {
-   "id": "Q151892",
-   "name": "Ariana Grande",
+   "id": "Q43203",
+   "name": "Clint Eastwood",
    "roles": [
+    "activist",
     "actor",
-    "film actor",
-    "model",
-    "musician",
-    "pop musician"
+    "composer",
+    "director",
+    "film actor"
    ],
-   "birthYear": 1993,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ArianaGrande-byPhilipRomano2.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q151892",
-   "sitelinks": 145
+   "birthYear": 1930,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20visits%20MCB%20Camp%20Pendleton%20%281%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q43203",
+   "sitelinks": 144
   },
   {
    "id": "Q4235",
@@ -1003,6 +1018,21 @@
    "birthYear": 1969,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Lopez%20at%20the%202025%20Sundance%20Film%20Festival%20%28cropped%203%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q40715",
+   "sitelinks": 140
+  },
+  {
+   "id": "Q765165",
+   "name": "Leonid Brezhnev",
+   "roles": [
+    "engineer",
+    "film actor",
+    "military personnel",
+    "politician",
+    "surveyor"
+   ],
+   "birthYear": 1906,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonid%20Brezjnev%2C%20leider%20van%20de%20Sovjet-Unie%2C%20Bestanddeelnr%20925-6564.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q765165",
    "sitelinks": 140
   },
   {
@@ -1122,18 +1152,18 @@
    "sitelinks": 137
   },
   {
-   "id": "Q43203",
-   "name": "Clint Eastwood",
+   "id": "Q873",
+   "name": "Meryl Streep",
    "roles": [
-    "activist",
     "actor",
-    "composer",
-    "director",
-    "film actor"
+    "film actor",
+    "film producer",
+    "musician",
+    "singer"
    ],
-   "birthYear": 1930,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20at%202010%20New%20York%20Film%20Festival.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q43203",
+   "birthYear": 1949,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meryl%20Streep-%20Press%20conference%20for%20the%20film%20%22The%20Devil%20Wears%20Prada%202%22%20-%2055194765350%20%28cropped1%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q873",
    "sitelinks": 137
   },
   {
@@ -1197,21 +1227,6 @@
    "sitelinks": 136
   },
   {
-   "id": "Q873",
-   "name": "Meryl Streep",
-   "roles": [
-    "actor",
-    "film actor",
-    "film producer",
-    "musician",
-    "singer"
-   ],
-   "birthYear": 1949,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meryl%20Streep-%20Press%20conference%20for%20the%20film%20%22The%20Devil%20Wears%20Prada%202%22%20-%2055194765350%20%28cropped1%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q873",
-   "sitelinks": 136
-  },
-  {
    "id": "Q205707",
    "name": "Bradley Cooper",
    "roles": [
@@ -1224,6 +1239,17 @@
    "birthYear": 1975,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bradley%20Cooper.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q205707",
+   "sitelinks": 135
+  },
+  {
+   "id": "Q21621995",
+   "name": "Kylian Mbappé",
+   "roles": [
+    "association football player"
+   ],
+   "birthYear": 1998,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylian%20Mbappe%20France%20v%20Senegal%2016%20June%202026-391%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q21621995",
    "sitelinks": 135
   },
   {
@@ -1272,17 +1298,6 @@
    "sitelinks": 134
   },
   {
-   "id": "Q21621995",
-   "name": "Kylian Mbappé",
-   "roles": [
-    "association football player"
-   ],
-   "birthYear": 1998,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylian%20Mbappe%20France%20v%20Senegal%2016%20June%202026-391%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q21621995",
-   "sitelinks": 134
-  },
-  {
    "id": "Q41173",
    "name": "Demi Lovato",
    "roles": [
@@ -1295,6 +1310,21 @@
    "birthYear": 1992,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Demi%20Lovato%20Interview%20Feb%202020.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q41173",
+   "sitelinks": 134
+  },
+  {
+   "id": "Q56016",
+   "name": "Katharine Hepburn",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1907,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katharine%20Hepburn%20publicity%20photograph.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q56016",
    "sitelinks": 134
   },
   {
@@ -1325,21 +1355,6 @@
    "birthYear": 1934,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sophia%20Loren%201962.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q43252",
-   "sitelinks": 133
-  },
-  {
-   "id": "Q56016",
-   "name": "Katharine Hepburn",
-   "roles": [
-    "actor",
-    "autobiographer",
-    "film actor",
-    "stage actor",
-    "television actor"
-   ],
-   "birthYear": 1907,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katharine%20Hepburn%20publicity%20photograph.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q56016",
    "sitelinks": 133
   },
   {
@@ -1463,6 +1478,21 @@
    "sitelinks": 130
   },
   {
+   "id": "Q11459",
+   "name": "Serena Williams",
+   "roles": [
+    "actor",
+    "athlete",
+    "autobiographer",
+    "businessperson",
+    "designer"
+   ],
+   "birthYear": 1981,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serena%20Williams%20at%202013%20US%20Open.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q11459",
+   "sitelinks": 129
+  },
+  {
    "id": "Q17163",
    "name": "Johan Cruyff",
    "roles": [
@@ -1506,21 +1536,6 @@
    "sitelinks": 129
   },
   {
-   "id": "Q11459",
-   "name": "Serena Williams",
-   "roles": [
-    "actor",
-    "athlete",
-    "autobiographer",
-    "businessperson",
-    "designer"
-   ],
-   "birthYear": 1981,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serena%20Williams%20at%202013%20US%20Open.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q11459",
-   "sitelinks": 128
-  },
-  {
    "id": "Q32522",
    "name": "Jennifer Aniston",
    "roles": [
@@ -1533,6 +1548,20 @@
    "birthYear": 1969,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JenniferAnistonHWoFFeb2012.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q32522",
+   "sitelinks": 128
+  },
+  {
+   "id": "Q503706",
+   "name": "Chris Pratt",
+   "roles": [
+    "actor",
+    "film actor",
+    "television actor",
+    "voice actor"
+   ],
+   "birthYear": 1979,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pratt%20%2843004432134%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q503706",
    "sitelinks": 128
   },
   {
@@ -1563,20 +1592,6 @@
    "birthYear": 1970,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariah%20Carey%20Library%20of%20Congress%202023%202%20%28cropped%2902.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q41076",
-   "sitelinks": 127
-  },
-  {
-   "id": "Q503706",
-   "name": "Chris Pratt",
-   "roles": [
-    "actor",
-    "film actor",
-    "television actor",
-    "voice actor"
-   ],
-   "birthYear": 1979,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pratt%20%2843004432134%29%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q503706",
    "sitelinks": 127
   },
   {
@@ -1770,6 +1785,21 @@
    "sitelinks": 123
   },
   {
+   "id": "Q3925",
+   "name": "Grace Kelly",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "musician",
+    "stage actor"
+   ],
+   "birthYear": 1929,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gracia%20van%20Monaco%20%281972%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q3925",
+   "sitelinks": 123
+  },
+  {
    "id": "Q41142",
    "name": "Jane Fonda",
    "roles": [
@@ -1860,6 +1890,21 @@
    "sitelinks": 121
   },
   {
+   "id": "Q2023710",
+   "name": "Tom Holland",
+   "roles": [
+    "actor",
+    "dancer",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1996,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TomHolland-byPhilipRomano.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2023710",
+   "sitelinks": 121
+  },
+  {
    "id": "Q37628",
    "name": "Mila Kunis",
    "roles": [
@@ -1872,21 +1917,6 @@
    "birthYear": 1983,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mila%20Kunis%20TIFF%202025%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q37628",
-   "sitelinks": 121
-  },
-  {
-   "id": "Q3925",
-   "name": "Grace Kelly",
-   "roles": [
-    "actor",
-    "film actor",
-    "model",
-    "musician",
-    "stage actor"
-   ],
-   "birthYear": 1929,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gracia%20van%20Monaco%20%281972%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q3925",
    "sitelinks": 121
   },
   {
@@ -1919,21 +1949,6 @@
    "sitelinks": 121
   },
   {
-   "id": "Q2023710",
-   "name": "Tom Holland",
-   "roles": [
-    "actor",
-    "dancer",
-    "film actor",
-    "stage actor",
-    "television actor"
-   ],
-   "birthYear": 1996,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TomHolland-byPhilipRomano.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q2023710",
-   "sitelinks": 120
-  },
-  {
    "id": "Q39666",
    "name": "Penélope Cruz",
    "roles": [
@@ -1962,6 +1977,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Cameron%20at%2053rd%20Saturn%20Awards%202026-01%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q42574",
    "sitelinks": 120
+  },
+  {
+   "id": "Q125121",
+   "name": "Aretha Franklin",
+   "roles": [
+    "activist",
+    "composer",
+    "pianist",
+    "record producer",
+    "singer"
+   ],
+   "birthYear": 1942,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aretha%20Franklin%201968.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q125121",
+   "sitelinks": 119
   },
   {
    "id": "Q2808",
@@ -2037,21 +2067,6 @@
    "sitelinks": 118
   },
   {
-   "id": "Q125121",
-   "name": "Aretha Franklin",
-   "roles": [
-    "activist",
-    "composer",
-    "pianist",
-    "record producer",
-    "singer"
-   ],
-   "birthYear": 1942,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aretha%20Franklin%201968.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q125121",
-   "sitelinks": 118
-  },
-  {
    "id": "Q23466",
    "name": "Chris Pine",
    "roles": [
@@ -2092,6 +2107,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Keir%20Starmer%20meets%20Sir%20Lewis%20Hamilton%20%2854566928382%29%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q9673",
    "sitelinks": 118
+  },
+  {
+   "id": "Q162202",
+   "name": "Nicki Minaj",
+   "roles": [
+    "actor",
+    "film actor",
+    "musician",
+    "rapper",
+    "singer"
+   ],
+   "birthYear": 1982,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicki%20Minaj%202025%20%283x4%20cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q162202",
+   "sitelinks": 117
   },
   {
    "id": "Q19794",
@@ -2152,21 +2182,6 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrison%20Ford%20-%20Televerse%202025-03.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q81328",
    "sitelinks": 117
-  },
-  {
-   "id": "Q162202",
-   "name": "Nicki Minaj",
-   "roles": [
-    "actor",
-    "film actor",
-    "musician",
-    "rapper",
-    "singer"
-   ],
-   "birthYear": 1982,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicki%20Minaj%202025%20%283x4%20cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q162202",
-   "sitelinks": 116
   },
   {
    "id": "Q21914464",
@@ -2250,6 +2265,17 @@
    "birthYear": 1984,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LeBron%20James%20%2851959977144%29%20%28cropped2%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q36159",
+   "sitelinks": 115
+  },
+  {
+   "id": "Q42101",
+   "name": "Denzel Washington",
+   "roles": [
+    "actor"
+   ],
+   "birthYear": 1954,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel%20Washington%20at%20the%202025%20Cannes%20Film%20Festival.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q42101",
    "sitelinks": 115
   },
   {
@@ -2371,17 +2397,6 @@
    "sitelinks": 114
   },
   {
-   "id": "Q42101",
-   "name": "Denzel Washington",
-   "roles": [
-    "actor"
-   ],
-   "birthYear": 1954,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel%20Washington%20at%20the%202025%20Cannes%20Film%20Festival.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q42101",
-   "sitelinks": 114
-  },
-  {
    "id": "Q44077",
    "name": "Jessica Alba",
    "roles": [
@@ -2472,6 +2487,21 @@
    "sitelinks": 112
   },
   {
+   "id": "Q71206",
+   "name": "Bette Davis",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "character actor",
+    "film actor",
+    "musician"
+   ],
+   "birthYear": 1908,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BetteDavis1935.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q71206",
+   "sitelinks": 112
+  },
+  {
    "id": "Q7542",
    "name": "Prince",
    "roles": [
@@ -2484,6 +2514,21 @@
    "birthYear": 1958,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince%20promo%20picture%20%281988%3B%20cropped%20and%20retouched%29.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q7542",
+   "sitelinks": 112
+  },
+  {
+   "id": "Q79031",
+   "name": "Mike Tyson",
+   "roles": [
+    "actor",
+    "autobiographer",
+    "boxer",
+    "podcaster",
+    "voice actor"
+   ],
+   "birthYear": 1966,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Tyson%20Photo%20Op%20GalaxyCon%20Austin%202023.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q79031",
    "sitelinks": 112
   },
   {
@@ -2500,6 +2545,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Megan%20Fox%20-%20Jennifer%27s%20Body.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q80069",
    "sitelinks": 112
+  },
+  {
+   "id": "Q11930",
+   "name": "Kevin Costner",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1955,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Costner%202016.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q11930",
+   "sitelinks": 111
   },
   {
    "id": "Q2516",
@@ -2572,36 +2632,6 @@
    "sitelinks": 111
   },
   {
-   "id": "Q71206",
-   "name": "Bette Davis",
-   "roles": [
-    "actor",
-    "autobiographer",
-    "character actor",
-    "film actor",
-    "musician"
-   ],
-   "birthYear": 1908,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BetteDavis1935.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q71206",
-   "sitelinks": 111
-  },
-  {
-   "id": "Q79031",
-   "name": "Mike Tyson",
-   "roles": [
-    "actor",
-    "autobiographer",
-    "boxer",
-    "podcaster",
-    "voice actor"
-   ],
-   "birthYear": 1966,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Tyson%20Photo%20Op%20GalaxyCon%20Austin%202023.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q79031",
-   "sitelinks": 111
-  },
-  {
    "id": "Q10490",
    "name": "Ayrton Senna",
    "roles": [
@@ -2628,21 +2658,6 @@
    "birthYear": 1933,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Belmondo%201960.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q106255",
-   "sitelinks": 110
-  },
-  {
-   "id": "Q11930",
-   "name": "Kevin Costner",
-   "roles": [
-    "actor",
-    "director",
-    "film actor",
-    "film director",
-    "film producer"
-   ],
-   "birthYear": 1955,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Costner%202016.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q11930",
    "sitelinks": 110
   },
   {
@@ -2880,6 +2895,21 @@
    "sitelinks": 108
   },
   {
+   "id": "Q25191",
+   "name": "Christopher Nolan",
+   "roles": [
+    "camera operator",
+    "cinematographer",
+    "director",
+    "executive producer",
+    "film actor"
+   ],
+   "birthYear": 1970,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Nolan%20August%202026.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q25191",
+   "sitelinks": 108
+  },
+  {
    "id": "Q71243",
    "name": "Clark Gable",
    "roles": [
@@ -2909,6 +2939,20 @@
    "sitelinks": 107
   },
   {
+   "id": "Q189489",
+   "name": "Zendaya",
+   "roles": [
+    "film actor",
+    "singer",
+    "television actor",
+    "voice actor"
+   ],
+   "birthYear": 1996,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zendaya-byPhilipRomano.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q189489",
+   "sitelinks": 107
+  },
+  {
    "id": "Q193426",
    "name": "Nancy Reagan",
    "roles": [
@@ -2921,21 +2965,6 @@
    "birthYear": 1921,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy%20Reagan.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q193426",
-   "sitelinks": 107
-  },
-  {
-   "id": "Q25191",
-   "name": "Christopher Nolan",
-   "roles": [
-    "camera operator",
-    "cinematographer",
-    "director",
-    "executive producer",
-    "film actor"
-   ],
-   "birthYear": 1970,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Nolan%20August%202026.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q25191",
    "sitelinks": 107
   },
   {
@@ -2980,20 +3009,6 @@
    "birthYear": 1948,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OzzyChangingHands02-20-2010.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q133151",
-   "sitelinks": 106
-  },
-  {
-   "id": "Q189489",
-   "name": "Zendaya",
-   "roles": [
-    "film actor",
-    "singer",
-    "television actor",
-    "voice actor"
-   ],
-   "birthYear": 1996,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zendaya-byPhilipRomano.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q189489",
    "sitelinks": 106
   },
   {
@@ -3142,7 +3157,7 @@
     "television actor"
    ],
    "birthYear": 1945,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MKr24815%20Helen%20Mirren%20%28Golda%2C%20Berlinale%202023%29.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Helen%20Mirren%20at%20the%202026%20Toronto%20International%20Film%20Festival%204%20%28cropped%20II%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q349391",
    "sitelinks": 104
   },
@@ -3513,6 +3528,17 @@
    "sitelinks": 101
   },
   {
+   "id": "Q170576",
+   "name": "Milla Jovovich",
+   "roles": [
+    "actor"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milla%20Jovovich%20-%20Protector.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q170576",
+   "sitelinks": 101
+  },
+  {
    "id": "Q191966",
    "name": "Gene Wilder",
    "roles": [
@@ -3565,17 +3591,6 @@
    "birthYear": 1946,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diane%20Keaton%20by%20Firooz%20Zahedi%202.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q102642",
-   "sitelinks": 100
-  },
-  {
-   "id": "Q170576",
-   "name": "Milla Jovovich",
-   "roles": [
-    "actor"
-   ],
-   "birthYear": 1975,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milla%20Jovovich%20-%20Protector.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q170576",
    "sitelinks": 100
   },
   {
@@ -3725,6 +3740,21 @@
    "sitelinks": 99
   },
   {
+   "id": "Q182580",
+   "name": "Shirley Temple",
+   "roles": [
+    "actor",
+    "ambassador",
+    "child actor",
+    "dancer",
+    "diplomat"
+   ],
+   "birthYear": 1928,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirleytemple.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q182580",
+   "sitelinks": 99
+  },
+  {
    "id": "Q53002",
    "name": "François Truffaut",
    "roles": [
@@ -3818,21 +3848,6 @@
    "birthYear": 1901,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Mead%20%281901-1978%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q180099",
-   "sitelinks": 98
-  },
-  {
-   "id": "Q182580",
-   "name": "Shirley Temple",
-   "roles": [
-    "actor",
-    "ambassador",
-    "child actor",
-    "dancer",
-    "diplomat"
-   ],
-   "birthYear": 1928,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirleytemple.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q182580",
    "sitelinks": 98
   },
   {
@@ -4095,6 +4110,21 @@
    "sitelinks": 96
   },
   {
+   "id": "Q193517",
+   "name": "Emily Blunt",
+   "roles": [
+    "actor",
+    "film actor",
+    "screenwriter",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1983,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q193517",
+   "sitelinks": 96
+  },
+  {
    "id": "Q426582",
    "name": "Anthony Bourdain",
    "roles": [
@@ -4210,6 +4240,21 @@
    "sitelinks": 95
   },
   {
+   "id": "Q177984",
+   "name": "Peter Sellers",
+   "roles": [
+    "actor",
+    "banjoist",
+    "comedian",
+    "director",
+    "film actor"
+   ],
+   "birthYear": 1925,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Sellers%20Allan%20Warren.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q177984",
+   "sitelinks": 95
+  },
+  {
    "id": "Q190386",
    "name": "Rachel McAdams",
    "roles": [
@@ -4222,21 +4267,6 @@
    "birthYear": 1978,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20McAdams%20-%20Walk%20of%20Fame.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q190386",
-   "sitelinks": 95
-  },
-  {
-   "id": "Q193517",
-   "name": "Emily Blunt",
-   "roles": [
-    "actor",
-    "film actor",
-    "screenwriter",
-    "stage actor",
-    "television actor"
-   ],
-   "birthYear": 1983,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q193517",
    "sitelinks": 95
   },
   {
@@ -4325,6 +4355,18 @@
    "sitelinks": 95
   },
   {
+   "id": "Q128297",
+   "name": "Maria Callas",
+   "roles": [
+    "actor",
+    "opera singer"
+   ],
+   "birthYear": 1923,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Callas%201958.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q128297",
+   "sitelinks": 95
+  },
+  {
    "id": "Q8927",
    "name": "Marion Cotillard",
    "roles": [
@@ -4334,6 +4376,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marion%20Cotillard-1061%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q8927",
    "sitelinks": 95
+  },
+  {
+   "id": "Q106383",
+   "name": "Isabelle Adjani",
+   "roles": [
+    "actor",
+    "co-producer",
+    "executive producer",
+    "film actor",
+    "musician"
+   ],
+   "birthYear": 1955,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabelle%20Adjani%20Cannes%202018.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q106383",
+   "sitelinks": 94
   },
   {
    "id": "Q122614",
@@ -4366,18 +4423,16 @@
    "sitelinks": 94
   },
   {
-   "id": "Q177984",
-   "name": "Peter Sellers",
+   "id": "Q308722",
+   "name": "James Gandolfini",
    "roles": [
     "actor",
-    "banjoist",
-    "comedian",
-    "director",
-    "film actor"
+    "film actor",
+    "television actor"
    ],
-   "birthYear": 1925,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Sellers%20Allan%20Warren.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q177984",
+   "birthYear": 1961,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Gandolfini%20in%20Kuwait%20City%202010%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q308722",
    "sitelinks": 94
   },
   {
@@ -4393,33 +4448,6 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilary%20Swank%20Life%20Ball%202013%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q93187",
    "sitelinks": 94
-  },
-  {
-   "id": "Q128297",
-   "name": "Maria Callas",
-   "roles": [
-    "actor",
-    "opera singer"
-   ],
-   "birthYear": 1923,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Callas%201958.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q128297",
-   "sitelinks": 94
-  },
-  {
-   "id": "Q106383",
-   "name": "Isabelle Adjani",
-   "roles": [
-    "actor",
-    "co-producer",
-    "executive producer",
-    "film actor",
-    "musician"
-   ],
-   "birthYear": 1955,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabelle%20Adjani%20Cannes%202018.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q106383",
-   "sitelinks": 93
   },
   {
    "id": "Q132952",
@@ -4463,19 +4491,6 @@
    "birthYear": 1969,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthew%20McConaughey%202025.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q188955",
-   "sitelinks": 93
-  },
-  {
-   "id": "Q308722",
-   "name": "James Gandolfini",
-   "roles": [
-    "actor",
-    "film actor",
-    "television actor"
-   ],
-   "birthYear": 1961,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Gandolfini%20in%20Kuwait%20City%202010%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q308722",
    "sitelinks": 93
   },
   {
@@ -5022,6 +5037,21 @@
    "sitelinks": 89
   },
   {
+   "id": "Q26806",
+   "name": "Danny DeVito",
+   "roles": [
+    "actor",
+    "comedian",
+    "director",
+    "dub actor",
+    "film actor"
+   ],
+   "birthYear": 1944,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20DeVito%20cropped%20and%20edited%20for%20brightness.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q26806",
+   "sitelinks": 89
+  },
+  {
    "id": "Q36290",
    "name": "Diana Ross",
    "roles": [
@@ -5046,6 +5076,21 @@
    "birthYear": 1932,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milos%20Forman.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q51525",
+   "sitelinks": 89
+  },
+  {
+   "id": "Q58912",
+   "name": "Courteney Cox",
+   "roles": [
+    "actor",
+    "film actor",
+    "film director",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1964,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CourteneyCoxFeb09%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q58912",
    "sitelinks": 89
   },
   {
@@ -5137,21 +5182,6 @@
    "sitelinks": 88
   },
   {
-   "id": "Q26806",
-   "name": "Danny DeVito",
-   "roles": [
-    "actor",
-    "comedian",
-    "director",
-    "dub actor",
-    "film actor"
-   ],
-   "birthYear": 1944,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20DeVito%20cropped%20and%20edited%20for%20brightness.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q26806",
-   "sitelinks": 88
-  },
-  {
    "id": "Q294641",
    "name": "Martin Landau",
    "roles": [
@@ -5164,6 +5194,21 @@
    "birthYear": 1928,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Landau-Mission-1968.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q294641",
+   "sitelinks": 88
+  },
+  {
+   "id": "Q47100",
+   "name": "Ben Stiller",
+   "roles": [
+    "Trekkie",
+    "actor",
+    "character actor",
+    "comedian",
+    "director"
+   ],
+   "birthYear": 1965,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q47100",
    "sitelinks": 88
   },
   {
@@ -5210,21 +5255,6 @@
    "sitelinks": 88
   },
   {
-   "id": "Q58912",
-   "name": "Courteney Cox",
-   "roles": [
-    "actor",
-    "film actor",
-    "film director",
-    "film producer",
-    "model"
-   ],
-   "birthYear": 1964,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CourteneyCoxFeb09%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q58912",
-   "sitelinks": 88
-  },
-  {
    "id": "Q62766",
    "name": "Jay-Z",
    "roles": [
@@ -5262,6 +5292,21 @@
    "birthYear": 1900,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spencer%20tracy%20state%20of%20the%20union.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q71275",
+   "sitelinks": 88
+  },
+  {
+   "id": "Q73089",
+   "name": "Gene Kelly",
+   "roles": [
+    "actor",
+    "choreographer",
+    "dancer",
+    "director",
+    "film actor"
+   ],
+   "birthYear": 1912,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gene%20kelly.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q73089",
    "sitelinks": 88
   },
   {
@@ -5424,21 +5469,6 @@
    "sitelinks": 87
   },
   {
-   "id": "Q47100",
-   "name": "Ben Stiller",
-   "roles": [
-    "Trekkie",
-    "actor",
-    "character actor",
-    "comedian",
-    "director"
-   ],
-   "birthYear": 1965,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q47100",
-   "sitelinks": 87
-  },
-  {
    "id": "Q57319",
    "name": "Norodom Sihamoni",
    "roles": [
@@ -5451,21 +5481,6 @@
    "birthYear": 1953,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceremonial%20Reception%20of%20the%20King%20of%20Cambodia%2C%20Norodom%20Sihamoni%20on%20May%2030%2C%202023%20%283x4%20cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q57319",
-   "sitelinks": 87
-  },
-  {
-   "id": "Q73089",
-   "name": "Gene Kelly",
-   "roles": [
-    "actor",
-    "choreographer",
-    "dancer",
-    "director",
-    "film actor"
-   ],
-   "birthYear": 1912,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gene%20kelly.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q73089",
    "sitelinks": 87
   },
   {
@@ -5573,6 +5588,34 @@
    "sitelinks": 86
   },
   {
+   "id": "Q94002",
+   "name": "Barbara Stanwyck",
+   "roles": [
+    "Ziegfeld girl",
+    "actor",
+    "dancer",
+    "film actor",
+    "model"
+   ],
+   "birthYear": 1907,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Actrice%20Barbara%20Stanwyck%20%281907-1990%29%20speelde%20mee%20in%20ongeveer%20honderd%20films%20waaronder%20Titanic%20%28%2C%20SFA001017811.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q94002",
+   "sitelinks": 86
+  },
+  {
+   "id": "Q9550",
+   "name": "Katrina Kaif",
+   "roles": [
+    "actor",
+    "film actor",
+    "model"
+   ],
+   "birthYear": 1983,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katrina%20Kaif%20at%20the%20Bharat%20audio%20launch.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q9550",
+   "sitelinks": 86
+  },
+  {
    "id": "Q106275",
    "name": "Juliette Binoche",
    "roles": [
@@ -5662,20 +5705,6 @@
    "sitelinks": 85
   },
   {
-   "id": "Q179414",
-   "name": "Kate Beckinsale",
-   "roles": [
-    "actor",
-    "film actor",
-    "model",
-    "stage actor"
-   ],
-   "birthYear": 1973,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Beckinsale%20Comicpalooza%202016%20%2827689187571%29%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q179414",
-   "sitelinks": 85
-  },
-  {
    "id": "Q183532",
    "name": "Anne Bancroft",
    "roles": [
@@ -5688,6 +5717,20 @@
    "birthYear": 1931,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne%20Bancroft%20Chrysler%20Theatre%201964%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q183532",
+   "sitelinks": 85
+  },
+  {
+   "id": "Q179414",
+   "name": "Kate Beckinsale",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "stage actor"
+   ],
+   "birthYear": 1973,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Beckinsale%20Comicpalooza%202016%20%2827689187571%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q179414",
    "sitelinks": 85
   },
   {
@@ -5712,8 +5755,8 @@
     "actor",
     "beauty pageant contestant",
     "film actor",
-    "socialite",
-    "stage actor"
+    "musician",
+    "socialite"
    ],
    "birthYear": 1917,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabor%2C%20Zsa%20Zsa.jpg?width=200",
@@ -5765,34 +5808,6 @@
    "sitelinks": 85
   },
   {
-   "id": "Q94002",
-   "name": "Barbara Stanwyck",
-   "roles": [
-    "Ziegfeld girl",
-    "actor",
-    "dancer",
-    "film actor",
-    "model"
-   ],
-   "birthYear": 1907,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Actrice%20Barbara%20Stanwyck%20%281907-1990%29%20speelde%20mee%20in%20ongeveer%20honderd%20films%20waaronder%20Titanic%20%28%2C%20SFA001017811.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q94002",
-   "sitelinks": 85
-  },
-  {
-   "id": "Q9550",
-   "name": "Katrina Kaif",
-   "roles": [
-    "actor",
-    "film actor",
-    "model"
-   ],
-   "birthYear": 1983,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katrina%20Kaif%20at%20the%20Bharat%20audio%20launch.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q9550",
-   "sitelinks": 85
-  },
-  {
    "id": "Q164782",
    "name": "Ashton Kutcher",
    "roles": [
@@ -5823,21 +5838,6 @@
    "sitelinks": 84
   },
   {
-   "id": "Q178882",
-   "name": "Kristen Bell",
-   "roles": [
-    "film actor",
-    "singer",
-    "stage actor",
-    "television actor",
-    "television director"
-   ],
-   "birthYear": 1980,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kristen%20Bell%20at%20Televerse%202025.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q178882",
-   "sitelinks": 84
-  },
-  {
    "id": "Q180455",
    "name": "Aristotle Onassis",
    "roles": [
@@ -5863,6 +5863,21 @@
    "birthYear": 1989,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NinaDobrev-TIFF2025-01.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q183439",
+   "sitelinks": 84
+  },
+  {
+   "id": "Q178882",
+   "name": "Kristen Bell",
+   "roles": [
+    "film actor",
+    "singer",
+    "stage actor",
+    "television actor",
+    "television director"
+   ],
+   "birthYear": 1980,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kristen%20Bell%20at%20Televerse%202025.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q178882",
    "sitelinks": 84
   },
   {
@@ -5908,6 +5923,21 @@
    "birthYear": 1942,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John-cale.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q45909",
+   "sitelinks": 84
+  },
+  {
+   "id": "Q483379",
+   "name": "Gwen Stefani",
+   "roles": [
+    "actor",
+    "fashion designer",
+    "musician",
+    "pop singer",
+    "rapper"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwen%20Stefani%20Singing%20at%20the%20No%20Doubt%20Las%20Vegas%20Residency%20-%20May%2027th%2C%202026.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q483379",
    "sitelinks": 84
   },
   {
@@ -6031,15 +6061,30 @@
    "id": "Q1770624",
    "name": "Kylie Jenner",
    "roles": [
+    "celebrity",
     "collector",
     "entrepreneur",
     "fashion designer",
-    "influencer",
-    "model"
+    "influencer"
    ],
    "birthYear": 1997,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylie%20Jenner1%20%28cropped%29.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q1770624",
+   "sitelinks": 83
+  },
+  {
+   "id": "Q214289",
+   "name": "Michelle Yeoh",
+   "roles": [
+    "actor",
+    "beauty pageant contestant",
+    "film actor",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1962,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Yeoh-2268.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q214289",
    "sitelinks": 83
   },
   {
@@ -6097,21 +6142,6 @@
    "birthYear": 1968,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Maldini%20press%20conference%20in%20Tehran%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q483027",
-   "sitelinks": 83
-  },
-  {
-   "id": "Q483379",
-   "name": "Gwen Stefani",
-   "roles": [
-    "actor",
-    "fashion designer",
-    "musician",
-    "pop singer",
-    "rapper"
-   ],
-   "birthYear": 1969,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwen%20Stefani%20Singing%20at%20the%20No%20Doubt%20Las%20Vegas%20Residency%20-%20May%2027th%2C%202026.png?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q483379",
    "sitelinks": 83
   },
   {
@@ -6220,21 +6250,6 @@
    "birthYear": 1960,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyle-cassidy-neil-gaiman-April-2013.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q210059",
-   "sitelinks": 82
-  },
-  {
-   "id": "Q214289",
-   "name": "Michelle Yeoh",
-   "roles": [
-    "actor",
-    "beauty pageant contestant",
-    "film actor",
-    "film producer",
-    "model"
-   ],
-   "birthYear": 1962,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Yeoh-2268.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q214289",
    "sitelinks": 82
   },
   {
@@ -6799,6 +6814,21 @@
    "sitelinks": 79
   },
   {
+   "id": "Q54527",
+   "name": "Billie Jean King",
+   "roles": [
+    "athlete",
+    "sports commentator",
+    "tennis coach",
+    "tennis player",
+    "writer"
+   ],
+   "birthYear": 1943,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie%20Jean%20King%20at%20the%202026%20Sundance%20Film%20Festival%2002%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q54527",
+   "sitelinks": 79
+  },
+  {
    "id": "Q9446",
    "name": "Pete Sampras",
    "roles": [
@@ -6987,21 +7017,6 @@
    "birthYear": 1960,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Duchovny%20-%20LATFOB%202026-02.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q484365",
-   "sitelinks": 78
-  },
-  {
-   "id": "Q54527",
-   "name": "Billie Jean King",
-   "roles": [
-    "athlete",
-    "sports commentator",
-    "tennis coach",
-    "tennis player",
-    "writer"
-   ],
-   "birthYear": 1943,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie%20Jean%20King%20at%20the%202026%20Sundance%20Film%20Festival%2002%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q54527",
    "sitelinks": 78
   },
   {
@@ -7318,6 +7333,21 @@
    "sitelinks": 76
   },
   {
+   "id": "Q180727",
+   "name": "John Cage",
+   "roles": [
+    "author",
+    "composer",
+    "conceptual artist",
+    "draftsperson",
+    "graphic artist"
+   ],
+   "birthYear": 1912,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Opdracht%20GPD%20componist%20John%20Cage%20%2C%20kop%2C%20Bestanddeelnr%20934-2728.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q180727",
+   "sitelinks": 76
+  },
+  {
    "id": "Q178517",
    "name": "David Gilmour",
    "roles": [
@@ -7333,18 +7363,18 @@
    "sitelinks": 76
   },
   {
-   "id": "Q180727",
-   "name": "John Cage",
+   "id": "Q191719",
+   "name": "Zooey Deschanel",
    "roles": [
-    "author",
-    "composer",
-    "conceptual artist",
-    "draftsperson",
-    "graphic artist"
+    "actor",
+    "fashion model",
+    "film actor",
+    "film producer",
+    "model"
    ],
-   "birthYear": 1912,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Opdracht%20GPD%20componist%20John%20Cage%20%2C%20kop%2C%20Bestanddeelnr%20934-2728.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q180727",
+   "birthYear": 1980,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zooey%20Deschanel%20-%20Song%20Sung%20Blue.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q191719",
    "sitelinks": 76
   },
   {
@@ -7534,21 +7564,6 @@
    "sitelinks": 75
   },
   {
-   "id": "Q191719",
-   "name": "Zooey Deschanel",
-   "roles": [
-    "actor",
-    "fashion model",
-    "film actor",
-    "film producer",
-    "model"
-   ],
-   "birthYear": 1980,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zooey%20Deschanel%20-%20Song%20Sung%20Blue.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q191719",
-   "sitelinks": 75
-  },
-  {
    "id": "Q193368",
    "name": "Ted Turner",
    "roles": [
@@ -7619,7 +7634,7 @@
     "socialite"
    ],
    "birthYear": 1989,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolkien%20%2833926801908%29%20%28cropped%29.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lily%20Collins%20Emily%20in%20Paris-2.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q229184",
    "sitelinks": 75
   },
@@ -7714,7 +7729,7 @@
     "voice actor"
    ],
    "birthYear": 1991,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Roberts%20%285064303033%29.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Roberts%20GalaxyCon%20Columbus%2012-5-2026%200005.JPG?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q228598",
    "sitelinks": 75
   },
@@ -8182,6 +8197,21 @@
    "sitelinks": 71
   },
   {
+   "id": "Q55294",
+   "name": "Kenneth Branagh",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Branagh%20portrait%20at%20TIFF%202026.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q55294",
+   "sitelinks": 71
+  },
+  {
    "id": "Q78469",
    "name": "Romy Schneider",
    "roles": [
@@ -8316,21 +8346,6 @@
    "sitelinks": 70
   },
   {
-   "id": "Q55294",
-   "name": "Kenneth Branagh",
-   "roles": [
-    "actor",
-    "director",
-    "film actor",
-    "film director",
-    "film producer"
-   ],
-   "birthYear": 1960,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Branagh%20portrait%20at%20TIFF%202026.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q55294",
-   "sitelinks": 70
-  },
-  {
    "id": "Q95048",
    "name": "Tim Robbins",
    "roles": [
@@ -8383,6 +8398,36 @@
    "birthYear": 1966,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Wright%20Cannes%202017%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q272972",
+   "sitelinks": 69
+  },
+  {
+   "id": "Q44333953",
+   "name": "Bad Bunny",
+   "roles": [
+    "actor",
+    "composer",
+    "lyricist",
+    "musician",
+    "rapper"
+   ],
+   "birthYear": 1994,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad%20Bunny%202019%20by%20Glenn%20Francis%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q44333953",
+   "sitelinks": 69
+  },
+  {
+   "id": "Q744166",
+   "name": "Jenny Slate",
+   "roles": [
+    "actor",
+    "children's writer",
+    "comedian",
+    "film producer",
+    "screenwriter"
+   ],
+   "birthYear": 1982,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jenny%20Slate%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q744166",
    "sitelinks": 69
   },
   {
@@ -8470,18 +8515,18 @@
    "sitelinks": 68
   },
   {
-   "id": "Q44333953",
-   "name": "Bad Bunny",
+   "id": "Q28755",
+   "name": "Matthew Broderick",
    "roles": [
     "actor",
-    "composer",
-    "lyricist",
-    "musician",
-    "rapper"
+    "film actor",
+    "film director",
+    "film producer",
+    "musician"
    ],
-   "birthYear": 1994,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad%20Bunny%202019%20by%20Glenn%20Francis%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q44333953",
+   "birthYear": 1962,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MatthewBroderick-byPhilipRomano.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q28755",
    "sitelinks": 68
   },
   {
@@ -8494,21 +8539,6 @@
    "birthYear": 1988,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana%20de%20Armas%20%2854462619561%29%20%28cropped%203%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q698173",
-   "sitelinks": 68
-  },
-  {
-   "id": "Q744166",
-   "name": "Jenny Slate",
-   "roles": [
-    "actor",
-    "children's writer",
-    "comedian",
-    "film producer",
-    "screenwriter"
-   ],
-   "birthYear": 1982,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jenny%20Slate%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q744166",
    "sitelinks": 68
   },
   {
@@ -8598,18 +8628,18 @@
    "sitelinks": 67
   },
   {
-   "id": "Q28755",
-   "name": "Matthew Broderick",
+   "id": "Q295420",
+   "name": "Mikhail Baryshnikov",
    "roles": [
     "actor",
-    "film actor",
-    "film director",
-    "film producer",
-    "musician"
+    "ballet dancer",
+    "ballet master",
+    "choreographer",
+    "dancer"
    ],
-   "birthYear": 1962,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MatthewBroderick-byPhilipRomano.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q28755",
+   "birthYear": 1948,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Baryshnikov.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q295420",
    "sitelinks": 67
   },
   {
@@ -8705,21 +8735,6 @@
    "birthYear": 1996,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Pugh%202026.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q22277803",
-   "sitelinks": 66
-  },
-  {
-   "id": "Q295420",
-   "name": "Mikhail Baryshnikov",
-   "roles": [
-    "actor",
-    "ballet dancer",
-    "ballet master",
-    "choreographer",
-    "dancer"
-   ],
-   "birthYear": 1948,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Baryshnikov.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q295420",
    "sitelinks": 66
   },
   {
@@ -8833,7 +8848,7 @@
     "film producer"
    ],
    "birthYear": 1971,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PaulBettany-byPhilipRomano.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Bettany%20GalaxyCon%20Columbus%2012-5-2026%200141.JPG?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q242707",
    "sitelinks": 65
   },
@@ -8851,6 +8866,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny%20Marshall%201976%20%28cropped%29.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q237659",
    "sitelinks": 65
+  },
+  {
+   "id": "Q10068",
+   "name": "Lindsey Vonn",
+   "roles": [
+    "alpine skier",
+    "film director",
+    "skier",
+    "television presenter",
+    "writer"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/25th%20Laureus%20World%20Sports%20Awards%20-%20Lindsey%20Vonn%20-%20240421%20160319.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q10068",
+   "sitelinks": 64
   },
   {
    "id": "Q106881",
@@ -8924,6 +8954,21 @@
    "sitelinks": 64
   },
   {
+   "id": "Q105466",
+   "name": "Bonnie Wright",
+   "roles": [
+    "YouTuber",
+    "actor",
+    "author",
+    "child actor",
+    "director"
+   ],
+   "birthYear": 1991,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stuttgart%202021%20-Comic%20Con%20Germany-%20by-RaBoe%20120%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q105466",
+   "sitelinks": 64
+  },
+  {
    "id": "Q187832",
    "name": "Mandy Moore",
    "roles": [
@@ -8993,21 +9038,6 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra%20Kvitov%C3%A1%20Maud%20Watson%20trophy%202018.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q30812",
    "sitelinks": 64
-  },
-  {
-   "id": "Q10068",
-   "name": "Lindsey Vonn",
-   "roles": [
-    "alpine skier",
-    "film director",
-    "skier",
-    "television presenter",
-    "writer"
-   ],
-   "birthYear": 1984,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/25th%20Laureus%20World%20Sports%20Awards%20-%20Lindsey%20Vonn%20-%20240421%20160319.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q10068",
-   "sitelinks": 63
   },
   {
    "id": "Q16128113",
@@ -9106,7 +9136,7 @@
     "television actor"
    ],
    "birthYear": 1982,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matt%20Smith%20at%20BAFTAs%202026%2005.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matt%20Smith%20GalaxyCon%20Columbus%2012-5-2026%200078.JPG?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q312385",
    "sitelinks": 63
   },
@@ -9121,21 +9151,6 @@
    "birthYear": 1990,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Liam%20Hemsworth%20SDCC%202015%20%28file%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q32045",
-   "sitelinks": 63
-  },
-  {
-   "id": "Q105466",
-   "name": "Bonnie Wright",
-   "roles": [
-    "YouTuber",
-    "actor",
-    "author",
-    "child actor",
-    "director"
-   ],
-   "birthYear": 1991,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stuttgart%202021%20-Comic%20Con%20Germany-%20by-RaBoe%20120%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q105466",
    "sitelinks": 63
   },
   {
@@ -9427,8 +9442,23 @@
     "film actor"
    ],
    "birthYear": 1984,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Khloe%20Kardashian%20Glamour%202.png?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Khloe%20Kardashian%20Glamour.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q231270",
+   "sitelinks": 61
+  },
+  {
+   "id": "Q234773",
+   "name": "Priscilla Presley",
+   "roles": [
+    "actor",
+    "entrepreneur",
+    "film actor",
+    "film producer",
+    "model"
+   ],
+   "birthYear": 1945,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Priscilla%20Presley%202014.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q234773",
    "sitelinks": 61
   },
   {
@@ -9580,21 +9610,6 @@
    "birthYear": 1986,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irina%20Shayk%20at%20the%2083rd%20Venice%20International%20Film%20Festival%20%282%29%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q234458",
-   "sitelinks": 60
-  },
-  {
-   "id": "Q234773",
-   "name": "Priscilla Presley",
-   "roles": [
-    "actor",
-    "entrepreneur",
-    "film actor",
-    "film producer",
-    "model"
-   ],
-   "birthYear": 1945,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Priscilla%20Presley%202014.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q234773",
    "sitelinks": 60
   },
   {
@@ -9815,6 +9830,21 @@
    "sitelinks": 58
   },
   {
+   "id": "Q139330",
+   "name": "Zach Braff",
+   "roles": [
+    "actor",
+    "blogger",
+    "comedian",
+    "director",
+    "film actor"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zach%20Braff%20-%20PaleyLive%202024%20-%20Shrinking.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q139330",
+   "sitelinks": 58
+  },
+  {
    "id": "Q152165",
    "name": "Dominic Monaghan",
    "roles": [
@@ -10006,6 +10036,20 @@
    "sitelinks": 58
   },
   {
+   "id": "Q28843759",
+   "name": "Rosalía",
+   "roles": [
+    "composer",
+    "musician",
+    "singer",
+    "singer-songwriter"
+   ],
+   "birthYear": 1992,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/27th%20Latin%20GRAMMY%20Awards%20-%20Red%20Carpet%200292%20-Rosal%C3%ADa%20Vila%20Tobella%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q28843759",
+   "sitelinks": 58
+  },
+  {
    "id": "Q299419",
    "name": "Carlo Ponti",
    "roles": [
@@ -10057,21 +10101,6 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyle%20MacLachlan%20by%20Gage%20Skidmore.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q207506",
    "sitelinks": 58
-  },
-  {
-   "id": "Q139330",
-   "name": "Zach Braff",
-   "roles": [
-    "actor",
-    "blogger",
-    "comedian",
-    "director",
-    "film actor"
-   ],
-   "birthYear": 1975,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zach%20Braff%20-%20PaleyLive%202024%20-%20Shrinking.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q139330",
-   "sitelinks": 57
   },
   {
    "id": "Q191088",
@@ -10203,6 +10232,21 @@
    "sitelinks": 57
   },
   {
+   "id": "Q469954",
+   "name": "Austin Butler",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "singer",
+    "television actor"
+   ],
+   "birthYear": 1991,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Austin%20Butler%20at%20the%202025%20Cannes%20Film%20Festival%2002.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q469954",
+   "sitelinks": 57
+  },
+  {
    "id": "Q575689",
    "name": "Kourtney Kardashian",
    "roles": [
@@ -10281,7 +10325,7 @@
     "radio personality"
    ],
    "birthYear": 1982,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Parker%20France%2020260628%20%285%29.jpg?width=200",
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Parker%20ASVEL%20Basket%20Euroleague%2020261117%20%286%29%20%28cropped%29.JPG?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q193108",
    "sitelinks": 56
   },
@@ -10366,21 +10410,6 @@
    ],
    "birthYear": 1971,
    "wikiUrl": "https://www.wikidata.org/wiki/Q317824",
-   "sitelinks": 56
-  },
-  {
-   "id": "Q469954",
-   "name": "Austin Butler",
-   "roles": [
-    "actor",
-    "film actor",
-    "model",
-    "singer",
-    "television actor"
-   ],
-   "birthYear": 1991,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Austin%20Butler%20at%20the%202025%20Cannes%20Film%20Festival%2002.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q469954",
    "sitelinks": 56
   },
   {
@@ -10542,6 +10571,21 @@
    "sitelinks": 55
   },
   {
+   "id": "Q2388576",
+   "name": "Taika Waititi",
+   "roles": [
+    "actor",
+    "comedian",
+    "director",
+    "executive producer",
+    "film actor"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taika%20Waititi%20photo%20by%20pouria%20afkhami%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2388576",
+   "sitelinks": 55
+  },
+  {
    "id": "Q244214",
    "name": "Dita Von Teese",
    "roles": [
@@ -10640,6 +10684,21 @@
    "sitelinks": 55
   },
   {
+   "id": "Q229013",
+   "name": "Sarah Silverman",
+   "roles": [
+    "actor",
+    "comedian",
+    "film actor",
+    "guitarist",
+    "screenwriter"
+   ],
+   "birthYear": 1970,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Silverman.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q229013",
+   "sitelinks": 55
+  },
+  {
    "id": "Q229957",
    "name": "Mary-Louise Parker",
    "roles": [
@@ -10714,21 +10773,6 @@
    "sitelinks": 54
   },
   {
-   "id": "Q2388576",
-   "name": "Taika Waititi",
-   "roles": [
-    "actor",
-    "comedian",
-    "director",
-    "executive producer",
-    "film actor"
-   ],
-   "birthYear": 1975,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taika%20Waititi%20photo%20by%20pouria%20afkhami%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q2388576",
-   "sitelinks": 54
-  },
-  {
    "id": "Q26424",
    "name": "Calista Flockhart",
    "roles": [
@@ -10800,21 +10844,6 @@
    "birthYear": 1978,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MIA%20press%20photo%202016.png?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q204019",
-   "sitelinks": 54
-  },
-  {
-   "id": "Q229013",
-   "name": "Sarah Silverman",
-   "roles": [
-    "actor",
-    "comedian",
-    "film actor",
-    "guitarist",
-    "screenwriter"
-   ],
-   "birthYear": 1970,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Silverman.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q229013",
    "sitelinks": 54
   },
   {
@@ -11183,21 +11212,6 @@
    "sitelinks": 51
   },
   {
-   "id": "Q232052",
-   "name": "Asia Argento",
-   "roles": [
-    "activist",
-    "actor",
-    "disc jockey",
-    "film actor",
-    "film director"
-   ],
-   "birthYear": 1975,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asia%20argento%20at%2079th%20Locarno%20Film%20Festival%20-%20Red%20Carpet%20-%20Day%209-37.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q232052",
-   "sitelinks": 51
-  },
-  {
    "id": "Q230303",
    "name": "Caroline Kennedy",
    "roles": [
@@ -11210,6 +11224,21 @@
    "birthYear": 1957,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caroline%20Kennedy%2C%20U.S.%20Ambassador%202.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q230303",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q232052",
+   "name": "Asia Argento",
+   "roles": [
+    "activist",
+    "actor",
+    "disc jockey",
+    "film actor",
+    "film director"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asia%20argento%20at%2079th%20Locarno%20Film%20Festival%20-%20Red%20Carpet%20-%20Day%209-37.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q232052",
    "sitelinks": 51
   },
   {
@@ -11270,6 +11299,21 @@
    "birthYear": 1975,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20White%202025.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q272031",
+   "sitelinks": 51
+  },
+  {
+   "id": "Q296609",
+   "name": "Russell Brand",
+   "roles": [
+    "YouTuber",
+    "actor",
+    "autobiographer",
+    "blogger",
+    "columnist"
+   ],
+   "birthYear": 1975,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Brand%20in%202025%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q296609",
    "sitelinks": 51
   },
   {
@@ -11431,21 +11475,6 @@
    "sitelinks": 50
   },
   {
-   "id": "Q296609",
-   "name": "Russell Brand",
-   "roles": [
-    "YouTuber",
-    "actor",
-    "autobiographer",
-    "blogger",
-    "columnist"
-   ],
-   "birthYear": 1975,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Brand%20in%202025%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q296609",
-   "sitelinks": 50
-  },
-  {
    "id": "Q297142",
    "name": "Joe DiMaggio",
    "roles": [
@@ -11500,6 +11529,21 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya%20Hawke%20%40%20Sid%20The%20Cat%20Auditorium.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q46994907",
    "sitelinks": 50
+  },
+  {
+   "id": "Q107769",
+   "name": "Luke Wilson",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1971,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luke%20Wilson%20%282016%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q107769",
+   "sitelinks": 49
   },
   {
    "id": "Q16202406",
@@ -11648,21 +11692,6 @@
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JacksonBrowne3.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q355009",
    "sitelinks": 49
-  },
-  {
-   "id": "Q107769",
-   "name": "Luke Wilson",
-   "roles": [
-    "actor",
-    "director",
-    "film actor",
-    "film director",
-    "film producer"
-   ],
-   "birthYear": 1971,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luke%20Wilson%20%282016%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q107769",
-   "sitelinks": 48
   },
   {
    "id": "Q220140",
@@ -11983,20 +12012,6 @@
    "sitelinks": 47
   },
   {
-   "id": "Q258220",
-   "name": "Annabelle Wallis",
-   "roles": [
-    "actor",
-    "film actor",
-    "stage actor",
-    "television actor"
-   ],
-   "birthYear": 1984,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annabelle%20Wallis%20%2834704885721%29%20%282%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q258220",
-   "sitelinks": 47
-  },
-  {
    "id": "Q25714026",
    "name": "Jake Paul",
    "roles": [
@@ -12009,6 +12024,20 @@
    "birthYear": 1997,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake%20Paul%20%2853116882732%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q25714026",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q258220",
+   "name": "Annabelle Wallis",
+   "roles": [
+    "actor",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1984,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annabelle%20Wallis%20%2834704885721%29%20%282%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q258220",
    "sitelinks": 47
   },
   {
@@ -12063,6 +12092,20 @@
    "birthYear": 1969,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spike%20Jonze%20Her%20Premiere%20NYFF%202013%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q259913",
+   "sitelinks": 47
+  },
+  {
+   "id": "Q59248250",
+   "name": "Hunter Schafer",
+   "roles": [
+    "LGBTQ rights activist",
+    "actor",
+    "model",
+    "screenwriter"
+   ],
+   "birthYear": 1998,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunter%20Schafer-64616%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q59248250",
    "sitelinks": 47
   },
   {
@@ -13218,15 +13261,18 @@
    "sitelinks": 42
   },
   {
-   "id": "Q2670291",
-   "name": "Amrita Singh",
+   "id": "Q230045",
+   "name": "Tiffani Thiessen",
    "roles": [
+    "actor",
     "film actor",
-    "television actor"
+    "film director",
+    "film producer",
+    "model"
    ],
-   "birthYear": 1958,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amrita%20Singh%20%26%20Sara%20Ali%20Khan%20at%20Shaadi%20By%20Marriott%20showcase%20%2808%29%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q2670291",
+   "birthYear": 1974,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiffani%20Thiessen%20%282018%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q230045",
    "sitelinks": 42
   },
   {
@@ -13257,6 +13303,18 @@
    "birthYear": 1985,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TalulahRileyAug09%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q269309",
+   "sitelinks": 42
+  },
+  {
+   "id": "Q2670291",
+   "name": "Amrita Singh",
+   "roles": [
+    "film actor",
+    "television actor"
+   ],
+   "birthYear": 1958,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amrita%20Singh%20%26%20Sara%20Ali%20Khan%20at%20Shaadi%20By%20Marriott%20showcase%20%2808%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2670291",
    "sitelinks": 42
   },
   {
@@ -13402,6 +13460,20 @@
    "sitelinks": 41
   },
   {
+   "id": "Q1411012",
+   "name": "Jeremy Allen White",
+   "roles": [
+    "actor",
+    "film actor",
+    "screenwriter",
+    "television actor"
+   ],
+   "birthYear": 1991,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeremy%20Allen%20White%20Springsteen-33%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1411012",
+   "sitelinks": 41
+  },
+  {
    "id": "Q165706",
    "name": "Rodion Shchedrin",
    "roles": [
@@ -13414,21 +13486,6 @@
    "birthYear": 1932,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rodion%20Shchedrin%20%282009-04-21%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q165706",
-   "sitelinks": 41
-  },
-  {
-   "id": "Q230045",
-   "name": "Tiffani Thiessen",
-   "roles": [
-    "actor",
-    "film actor",
-    "film director",
-    "film producer",
-    "model"
-   ],
-   "birthYear": 1974,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiffani%20Thiessen%20%282018%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q230045",
    "sitelinks": 41
   },
   {
@@ -13459,6 +13516,21 @@
    "birthYear": 1971,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kid%20Rock%2C%20December%202007.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q158175",
+   "sitelinks": 40
+  },
+  {
+   "id": "Q15291033",
+   "name": "FKA twigs",
+   "roles": [
+    "actor",
+    "dancer",
+    "director",
+    "drummer",
+    "film director"
+   ],
+   "birthYear": 1988,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FKA%20twigs%20%2816391770926%29%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q15291033",
    "sitelinks": 40
   },
   {
@@ -13518,6 +13590,21 @@
    "sitelinks": 40
   },
   {
+   "id": "Q231233",
+   "name": "Miranda Lambert",
+   "roles": [
+    "country musician",
+    "guitarist",
+    "musician",
+    "recording artist",
+    "singer"
+   ],
+   "birthYear": 1983,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MirandaLambertApr10.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q231233",
+   "sitelinks": 40
+  },
+  {
    "id": "Q232343",
    "name": "Bridget Moynahan",
    "roles": [
@@ -13544,21 +13631,6 @@
    "birthYear": 1980,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jenna%20Dewan%20at%20San%20Diego%20Comic%20Con%202026-2.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q232708",
-   "sitelinks": 40
-  },
-  {
-   "id": "Q231233",
-   "name": "Miranda Lambert",
-   "roles": [
-    "country musician",
-    "guitarist",
-    "musician",
-    "recording artist",
-    "singer"
-   ],
-   "birthYear": 1983,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MirandaLambertApr10.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q231233",
    "sitelinks": 40
   },
   {
@@ -13810,21 +13882,6 @@
    "sitelinks": 39
   },
   {
-   "id": "Q15291033",
-   "name": "FKA twigs",
-   "roles": [
-    "actor",
-    "dancer",
-    "director",
-    "drummer",
-    "film director"
-   ],
-   "birthYear": 1988,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FKA%20twigs%20%2816391770926%29%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q15291033",
-   "sitelinks": 39
-  },
-  {
    "id": "Q215497",
    "name": "Kevin Federline",
    "roles": [
@@ -13940,6 +13997,21 @@
    "birthYear": 1972,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiara%20Mastroianni%20at%2083rd%20Venice%20International%20Film%20Festival-33.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q283317",
+   "sitelinks": 39
+  },
+  {
+   "id": "Q284166",
+   "name": "Sondra Locke",
+   "roles": [
+    "autobiographer",
+    "director",
+    "film actor",
+    "film director",
+    "film producer"
+   ],
+   "birthYear": 1944,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sondra%20Locke%201976.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q284166",
    "sitelinks": 39
   },
   {
@@ -14204,6 +14276,21 @@
    "sitelinks": 38
   },
   {
+   "id": "Q266808",
+   "name": "Gilda Radner",
+   "roles": [
+    "autobiographer",
+    "comedian",
+    "film actor",
+    "screenwriter",
+    "singer"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilda%20Radner%20-%201980.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q266808",
+   "sitelinks": 38
+  },
+  {
    "id": "Q26703036",
    "name": "Monica Barbaro",
    "roles": [
@@ -14214,21 +14301,6 @@
    "birthYear": 1989,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monica%20Barbaro%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q26703036",
-   "sitelinks": 38
-  },
-  {
-   "id": "Q284166",
-   "name": "Sondra Locke",
-   "roles": [
-    "autobiographer",
-    "director",
-    "film actor",
-    "film director",
-    "film producer"
-   ],
-   "birthYear": 1944,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sondra%20Locke%201976.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q284166",
    "sitelinks": 38
   },
   {
@@ -14285,6 +14357,20 @@
    "birthYear": 1910,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artie%20Shaw%205%20-%20Film%20Second%20Chorus.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q320065",
+   "sitelinks": 38
+  },
+  {
+   "id": "Q35011",
+   "name": "Frances Fisher",
+   "roles": [
+    "actor",
+    "film actor",
+    "stage actor",
+    "television actor"
+   ],
+   "birthYear": 1952,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FrancesFisher-byPhilipRomano.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q35011",
    "sitelinks": 38
   },
   {
@@ -14482,6 +14568,18 @@
    "sitelinks": 37
   },
   {
+   "id": "Q171998",
+   "name": "Jean Todt",
+   "roles": [
+    "co-driver",
+    "team manager"
+   ],
+   "birthYear": 1946,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Todt%20%28Official%29.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q171998",
+   "sitelinks": 37
+  },
+  {
    "id": "Q1754735",
    "name": "Marie Avgeropoulos",
    "roles": [
@@ -14581,21 +14679,6 @@
    "sitelinks": 37
   },
   {
-   "id": "Q266808",
-   "name": "Gilda Radner",
-   "roles": [
-    "autobiographer",
-    "comedian",
-    "film actor",
-    "screenwriter",
-    "singer"
-   ],
-   "birthYear": 1946,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilda%20Radner%20-%201980.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q266808",
-   "sitelinks": 37
-  },
-  {
    "id": "Q302581",
    "name": "Aaron Rodgers",
    "roles": [
@@ -14634,20 +14717,6 @@
    "birthYear": 1981,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rupert%20Friend-8712.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q314659",
-   "sitelinks": 37
-  },
-  {
-   "id": "Q35011",
-   "name": "Frances Fisher",
-   "roles": [
-    "actor",
-    "film actor",
-    "stage actor",
-    "television actor"
-   ],
-   "birthYear": 1952,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FrancesFisher-byPhilipRomano.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q35011",
    "sitelinks": 37
   },
   {
@@ -14724,6 +14793,21 @@
    "sitelinks": 37
   },
   {
+   "id": "Q331759",
+   "name": "Michael Hutchence",
+   "roles": [
+    "actor",
+    "composer",
+    "film actor",
+    "musician",
+    "singer"
+   ],
+   "birthYear": 1960,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael-hutchence-INXS-1986.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q331759",
+   "sitelinks": 37
+  },
+  {
    "id": "Q388785",
    "name": "Flavor Flav",
    "roles": [
@@ -14747,18 +14831,6 @@
    "birthYear": 1908,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia%20Cherrill%20by%20Lansing%20Brown.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q13435675",
-   "sitelinks": 36
-  },
-  {
-   "id": "Q171998",
-   "name": "Jean Todt",
-   "roles": [
-    "co-driver",
-    "team manager"
-   ],
-   "birthYear": 1946,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Todt%20%28Official%29.png?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q171998",
    "sitelinks": 36
   },
   {
@@ -14915,6 +14987,36 @@
    "sitelinks": 36
   },
   {
+   "id": "Q447507",
+   "name": "Anne Wiazemsky",
+   "roles": [
+    "actor",
+    "director",
+    "film actor",
+    "film director",
+    "novelist"
+   ],
+   "birthYear": 1947,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne%20Wiazemsky%20in%20Il%20seme%20dell%27uomo.png?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q447507",
+   "sitelinks": 36
+  },
+  {
+   "id": "Q454088",
+   "name": "Lee Majors",
+   "roles": [
+    "actor",
+    "film actor",
+    "film producer",
+    "musician",
+    "singer"
+   ],
+   "birthYear": 1939,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee%20Majors%201972.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q454088",
+   "sitelinks": 36
+  },
+  {
    "id": "Q455313",
    "name": "Beverly Aadland",
    "roles": [
@@ -15005,21 +15107,6 @@
    "birthYear": 1985,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Lafferty%20at%20Nostalgia%20Con%20Anaheim%202026.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q313095",
-   "sitelinks": 36
-  },
-  {
-   "id": "Q331759",
-   "name": "Michael Hutchence",
-   "roles": [
-    "actor",
-    "composer",
-    "film actor",
-    "musician",
-    "singer"
-   ],
-   "birthYear": 1960,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael-hutchence-INXS-1986.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q331759",
    "sitelinks": 36
   },
   {
@@ -15249,21 +15336,6 @@
    "birthYear": 1974,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek%20Jeter%20during%20MLB%20on%20Fox%20pre-game%20show%2C%20October%2016%2C%202024%20-%20001%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q353511",
-   "sitelinks": 35
-  },
-  {
-   "id": "Q447507",
-   "name": "Anne Wiazemsky",
-   "roles": [
-    "actor",
-    "director",
-    "film actor",
-    "film director",
-    "novelist"
-   ],
-   "birthYear": 1947,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne%20Wiazemsky%20in%20Il%20seme%20dell%27uomo.png?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q447507",
    "sitelinks": 35
   },
   {
@@ -15583,18 +15655,18 @@
    "sitelinks": 34
   },
   {
-   "id": "Q454088",
-   "name": "Lee Majors",
+   "id": "Q444371",
+   "name": "Lew Ayres",
    "roles": [
     "actor",
+    "banjoist",
+    "director",
     "film actor",
-    "film producer",
-    "musician",
-    "singer"
+    "film director"
    ],
-   "birthYear": 1939,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee%20Majors%201972.JPG?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q454088",
+   "birthYear": 1908,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lew%20Ayres-publicity.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q444371",
    "sitelinks": 34
   },
   {
@@ -15913,21 +15985,6 @@
    "sitelinks": 33
   },
   {
-   "id": "Q444371",
-   "name": "Lew Ayres",
-   "roles": [
-    "actor",
-    "banjoist",
-    "director",
-    "film actor",
-    "film director"
-   ],
-   "birthYear": 1908,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lew%20Ayres-publicity.JPG?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q444371",
-   "sitelinks": 33
-  },
-  {
    "id": "Q45870",
    "name": "Gauri Khan",
    "roles": [
@@ -16123,6 +16180,21 @@
    "birthYear": 1986,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bree%20Olson%20at%20AVN%20Adult%20Entertainment%20Expo%202012%202.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q235053",
+   "sitelinks": 32
+  },
+  {
+   "id": "Q238432",
+   "name": "Bridgette Wilson",
+   "roles": [
+    "actor",
+    "beauty pageant contestant",
+    "film actor",
+    "model",
+    "singer"
+   ],
+   "birthYear": 1973,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgette-Wilson.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q238432",
    "sitelinks": 32
   },
   {
@@ -16471,21 +16543,6 @@
    "sitelinks": 31
   },
   {
-   "id": "Q238432",
-   "name": "Bridgette Wilson",
-   "roles": [
-    "actor",
-    "beauty pageant contestant",
-    "film actor",
-    "model",
-    "singer"
-   ],
-   "birthYear": 1973,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgette-Wilson.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q238432",
-   "sitelinks": 31
-  },
-  {
    "id": "Q26318",
    "name": "Rob Kardashian",
    "roles": [
@@ -16709,19 +16766,6 @@
    "sitelinks": 31
   },
   {
-   "id": "Q253487",
-   "name": "Mia Sara",
-   "roles": [
-    "actor",
-    "film actor",
-    "model",
-    "television actor"
-   ],
-   "birthYear": 1967,
-   "wikiUrl": "https://www.wikidata.org/wiki/Q253487",
-   "sitelinks": 31
-  },
-  {
    "id": "Q262507",
    "name": "Connie Stevens",
    "roles": [
@@ -16734,6 +16778,19 @@
    "birthYear": 1938,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Connie%20Stevens%201960.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q262507",
+   "sitelinks": 31
+  },
+  {
+   "id": "Q253487",
+   "name": "Mia Sara",
+   "roles": [
+    "actor",
+    "film actor",
+    "model",
+    "television actor"
+   ],
+   "birthYear": 1967,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q253487",
    "sitelinks": 31
   },
   {
@@ -17838,16 +17895,6 @@
    "sitelinks": 28
   },
   {
-   "id": "Q6318376",
-   "name": "Justine Musk",
-   "roles": [
-    "novelist"
-   ],
-   "birthYear": 1972,
-   "wikiUrl": "https://www.wikidata.org/wiki/Q6318376",
-   "sitelinks": 28
-  },
-  {
    "id": "Q703278",
    "name": "Tom Sturridge",
    "roles": [
@@ -17872,6 +17919,27 @@
    "birthYear": 1964,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/French%20Stewart%20on%20Lifestyle.org%20%28cropped%29.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q707410",
+   "sitelinks": 28
+  },
+  {
+   "id": "Q6318376",
+   "name": "Justine Musk",
+   "roles": [
+    "novelist"
+   ],
+   "birthYear": 1972,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q6318376",
+   "sitelinks": 28
+  },
+  {
+   "id": "Q97760769",
+   "name": "Trinity Rodman",
+   "roles": [
+    "association football player"
+   ],
+   "birthYear": 2002,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity%20Rodman%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q97760769",
    "sitelinks": 28
   },
   {
@@ -18011,6 +18079,19 @@
    "sitelinks": 27
   },
   {
+   "id": "Q274169",
+   "name": "Kathryn Crosby",
+   "roles": [
+    "actor",
+    "singer",
+    "voice actor"
+   ],
+   "birthYear": 1933,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathryn%20Crosby%201976%20%28cropped%29.JPG?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q274169",
+   "sitelinks": 27
+  },
+  {
    "id": "Q2939998",
    "name": "Caroline Flack",
    "roles": [
@@ -18064,6 +18145,18 @@
    "birthYear": 1916,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Cerdan.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q347201",
+   "sitelinks": 27
+  },
+  {
+   "id": "Q368501",
+   "name": "Sergei Fedorov",
+   "roles": [
+    "ice hockey coach",
+    "ice hockey player"
+   ],
+   "birthYear": 1969,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergey%20Fyodorov%20for%20Prosport.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q368501",
    "sitelinks": 27
   },
   {
@@ -18184,17 +18277,6 @@
    "sitelinks": 27
   },
   {
-   "id": "Q97760769",
-   "name": "Trinity Rodman",
-   "roles": [
-    "association football player"
-   ],
-   "birthYear": 2002,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity%20Rodman%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q97760769",
-   "sitelinks": 27
-  },
-  {
    "id": "Q1149781",
    "name": "Russell Wilson",
    "roles": [
@@ -18260,16 +18342,17 @@
    "sitelinks": 26
   },
   {
-   "id": "Q274169",
-   "name": "Kathryn Crosby",
+   "id": "Q28170",
+   "name": "Max Brooks",
    "roles": [
+    "Lehrbeauftragter",
     "actor",
-    "singer",
-    "voice actor"
+    "screenwriter",
+    "writer"
    ],
-   "birthYear": 1933,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathryn%20Crosby%201976%20%28cropped%29.JPG?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q274169",
+   "birthYear": 1972,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Brooks%208220696.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q28170",
    "sitelinks": 26
   },
   {
@@ -18285,18 +18368,6 @@
    "birthYear": 1975,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SuttonFoster-byPhilipRomano.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q3011954",
-   "sitelinks": 26
-  },
-  {
-   "id": "Q368501",
-   "name": "Sergei Fedorov",
-   "roles": [
-    "ice hockey coach",
-    "ice hockey player"
-   ],
-   "birthYear": 1969,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergey%20Fyodorov%20for%20Prosport.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q368501",
    "sitelinks": 26
   },
   {
@@ -18604,20 +18675,6 @@
    "birthYear": 1916,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Movita%20in%20Mutiny%20on%20the%20Bounty%20trailer.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q269037",
-   "sitelinks": 25
-  },
-  {
-   "id": "Q28170",
-   "name": "Max Brooks",
-   "roles": [
-    "Lehrbeauftragter",
-    "actor",
-    "screenwriter",
-    "writer"
-   ],
-   "birthYear": 1972,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Brooks%208220696.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q28170",
    "sitelinks": 25
   },
   {
@@ -18967,6 +19024,7 @@
    "name": "Nancy Spungen",
    "roles": [
     "drug trafficker",
+    "groupie",
     "prostitute"
    ],
    "birthYear": 1958,
@@ -19549,19 +19607,6 @@
    "sitelinks": 23
   },
   {
-   "id": "Q4521676",
-   "name": "Katherine Schwarzenegger",
-   "roles": [
-    "author",
-    "blogger",
-    "writer"
-   ],
-   "birthYear": 1989,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine%20Schwarzenegger%20World%20Dog%20Awards%202015%20%28cropped%29.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q4521676",
-   "sitelinks": 23
-  },
-  {
    "id": "Q460457",
    "name": "Kate Burton",
    "roles": [
@@ -19574,6 +19619,19 @@
    "birthYear": 1957,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KateBurton-byPhilipRomano.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q460457",
+   "sitelinks": 23
+  },
+  {
+   "id": "Q4521676",
+   "name": "Katherine Schwarzenegger",
+   "roles": [
+    "author",
+    "blogger",
+    "writer"
+   ],
+   "birthYear": 1989,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine%20Schwarzenegger%20World%20Dog%20Awards%202015%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q4521676",
    "sitelinks": 23
   },
   {
@@ -20039,6 +20097,17 @@
    "sitelinks": 22
   },
   {
+   "id": "Q433157",
+   "name": "Susan Downey",
+   "roles": [
+    "film producer"
+   ],
+   "birthYear": 1973,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SusanDowney-byPhilipRomano.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q433157",
+   "sitelinks": 22
+  },
+  {
    "id": "Q443063",
    "name": "Jackie Sandler",
    "roles": [
@@ -20114,8 +20183,8 @@
     "actor",
     "fashion model",
     "film actor",
-    "model",
-    "socialite"
+    "socialite",
+    "television actor"
    ],
    "birthYear": 1993,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8%20%28cropped%29.jpg?width=200",
@@ -20583,17 +20652,6 @@
    "sitelinks": 21
   },
   {
-   "id": "Q433157",
-   "name": "Susan Downey",
-   "roles": [
-    "film producer"
-   ],
-   "birthYear": 1973,
-   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SusanDowney-byPhilipRomano.jpg?width=200",
-   "wikiUrl": "https://www.wikidata.org/wiki/Q433157",
-   "sitelinks": 21
-  },
-  {
    "id": "Q433769",
    "name": "Ilana Kloss",
    "roles": [
@@ -20921,6 +20979,18 @@
    "sitelinks": 21
   },
   {
+   "id": "Q1106981",
+   "name": "Viktoria Brezhneva",
+   "roles": [
+    "housewife",
+    "midwife"
+   ],
+   "birthYear": 1907,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brezneva.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q1106981",
+   "sitelinks": 20
+  },
+  {
    "id": "Q113627113",
    "name": "Davide Ancelotti",
    "roles": [
@@ -21118,6 +21188,18 @@
    "birthYear": 1925,
    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brigitte%20Auber%2C%20Studio%20Harcourt%2C%201957%2004.jpg?width=200",
    "wikiUrl": "https://www.wikidata.org/wiki/Q292227",
+   "sitelinks": 20
+  },
+  {
+   "id": "Q2935061",
+   "name": "Camille Rowe",
+   "roles": [
+    "Playboy Playmate",
+    "actor",
+    "model"
+   ],
+   "birthYear": 1990,
+   "wikiUrl": "https://www.wikidata.org/wiki/Q2935061",
    "sitelinks": 20
   },
   {
@@ -21358,6 +21440,21 @@
    "sitelinks": 20
   },
   {
+   "id": "Q61586861",
+   "name": "Rauw Alejandro",
+   "roles": [
+    "businessperson",
+    "composer",
+    "dancer",
+    "rapper",
+    "record producer"
+   ],
+   "birthYear": 1993,
+   "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16%20Gala%20de%20los%20Latin%20Grammy%2C%2013%20%28cropped%29.jpg?width=200",
+   "wikiUrl": "https://www.wikidata.org/wiki/Q61586861",
+   "sitelinks": 20
+  },
+  {
    "id": "Q705212",
    "name": "Kim Ok",
    "roles": [
@@ -21573,6 +21670,11 @@
   {
    "source": "Q10665",
    "target": "Q4330912",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q11256",
+   "target": "Q1939343",
    "type": "parent_child"
   },
   {
@@ -22188,11 +22290,6 @@
    "type": "parent_child"
   },
   {
-   "source": "Q11256",
-   "target": "Q1939343",
-   "type": "parent_child"
-  },
-  {
    "source": "Q11637",
    "target": "Q14441",
    "type": "parent_child"
@@ -22766,6 +22863,13 @@
    "endYear": 1960
   },
   {
+   "source": "Q129591",
+   "target": "Q447694",
+   "type": "ex_spouse",
+   "startYear": 1996,
+   "endYear": 2023
+  },
+  {
    "source": "Q11571",
    "target": "Q33729164",
    "type": "spouse",
@@ -22788,6 +22892,11 @@
   {
    "source": "Q11662",
    "target": "Q60897",
+   "type": "spouse"
+  },
+  {
+   "source": "Q129591",
+   "target": "Q3011954",
    "type": "spouse"
   },
   {
@@ -23063,13 +23172,6 @@
    ]
   },
   {
-   "source": "Q129591",
-   "target": "Q447694",
-   "type": "ex_spouse",
-   "startYear": 1996,
-   "endYear": 2023
-  },
-  {
    "source": "Q131120",
    "target": "Q368501",
    "type": "ex_spouse",
@@ -23262,12 +23364,7 @@
    "source": "Q13560423",
    "target": "Q57415344",
    "type": "spouse",
-   "startYear": 2023
-  },
-  {
-   "source": "Q129591",
-   "target": "Q3011954",
-   "type": "spouse"
+   "startYear": 2026
   },
   {
    "source": "Q136986",
@@ -24033,6 +24130,19 @@
    "endYear": 2021
   },
   {
+   "source": "Q172035",
+   "target": "Q445583",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2010
+  },
+  {
+   "source": "Q172035",
+   "target": "Q273484",
+   "type": "ex_partner",
+   "endYear": 2001
+  },
+  {
    "source": "Q164782",
    "target": "Q37628",
    "type": "partner",
@@ -24324,19 +24434,6 @@
    "source": "Q180560",
    "target": "Q108734363",
    "type": "parent_child"
-  },
-  {
-   "source": "Q172035",
-   "target": "Q445583",
-   "type": "ex_partner",
-   "startYear": 2009,
-   "endYear": 2010
-  },
-  {
-   "source": "Q172035",
-   "target": "Q273484",
-   "type": "ex_partner",
-   "endYear": 2001
   },
   {
    "source": "Q172044",
@@ -25639,225 +25736,6 @@
    "type": "parent_child"
   },
   {
-   "source": "Q210059",
-   "target": "Q240377",
-   "type": "spouse",
-   "startYear": 2011
-  },
-  {
-   "source": "Q212064",
-   "target": "Q232708",
-   "type": "ex_spouse",
-   "startYear": 2009,
-   "endYear": 2019
-  },
-  {
-   "source": "Q214289",
-   "target": "Q171998",
-   "type": "spouse",
-   "startYear": 2023
-  },
-  {
-   "source": "Q214642",
-   "target": "Q1280035",
-   "type": "ex_spouse",
-   "startYear": 1974,
-   "endYear": 1977,
-   "sharedChildren": [
-    {
-     "name": "Daniel Auster",
-     "birthYear": 1977
-    }
-   ]
-  },
-  {
-   "source": "Q214642",
-   "target": "Q259543",
-   "type": "ex_spouse",
-   "startYear": 1982,
-   "endYear": 2024,
-   "sharedChildren": [
-    {
-     "name": "Sophie Auster",
-     "birthYear": 1987
-    }
-   ]
-  },
-  {
-   "source": "Q220140",
-   "target": "Q575689",
-   "type": "spouse",
-   "startYear": 2022,
-   "sharedChildren": [
-    {
-     "name": "Rocky Barker",
-     "birthYear": 2023
-    }
-   ]
-  },
-  {
-   "source": "Q220140",
-   "target": "Q258736",
-   "type": "ex_spouse",
-   "startYear": 2004,
-   "endYear": 2008,
-   "sharedChildren": [
-    {
-     "name": "Landon Barker",
-     "birthYear": 2003
-    },
-    {
-     "name": "Alabama Barker",
-     "birthYear": 2005
-    }
-   ]
-  },
-  {
-   "source": "Q220918",
-   "target": "Q185465",
-   "type": "ex_spouse",
-   "startYear": 1992,
-   "endYear": 1994
-  },
-  {
-   "source": "Q222071",
-   "target": "Q8446",
-   "type": "ex_spouse",
-   "startYear": 1992,
-   "endYear": 1994
-  },
-  {
-   "source": "Q2263",
-   "target": "Q234144",
-   "type": "spouse",
-   "startYear": 1988,
-   "sharedChildren": [
-    {
-     "name": "Chet Hanks",
-     "birthYear": 1990
-    },
-    {
-     "name": "Truman Hanks",
-     "birthYear": 1995
-    }
-   ]
-  },
-  {
-   "source": "Q22686",
-   "target": "Q2597050",
-   "type": "ex_spouse",
-   "startYear": 1993,
-   "endYear": 1999
-  },
-  {
-   "source": "Q22686",
-   "target": "Q432473",
-   "type": "spouse",
-   "startYear": 2005
-  },
-  {
-   "source": "Q22686",
-   "target": "Q242351",
-   "type": "ex_spouse",
-   "startYear": 1977,
-   "endYear": 1990
-  },
-  {
-   "source": "Q227129",
-   "target": "Q20993783",
-   "type": "ex_spouse",
-   "startYear": 2019,
-   "endYear": 2021
-  },
-  {
-   "source": "Q228787",
-   "target": "Q40096",
-   "type": "ex_spouse",
-   "startYear": 1998,
-   "endYear": 2026
-  },
-  {
-   "source": "Q229166",
-   "target": "Q37175",
-   "type": "ex_spouse",
-   "startYear": 2015,
-   "endYear": 2017
-  },
-  {
-   "source": "Q229760",
-   "target": "Q2388576",
-   "type": "spouse",
-   "startYear": 2022
-  },
-  {
-   "source": "Q230123",
-   "target": "Q54314",
-   "type": "spouse",
-   "sharedChildren": [
-    {
-     "name": "India Rose Hemsworth",
-     "birthYear": 2012
-    },
-    {
-     "name": "Sasha Hemsworth",
-     "birthYear": 2014
-    },
-    {
-     "name": "Tristan Hemsworth",
-     "birthYear": 2014
-    }
-   ]
-  },
-  {
-   "source": "Q230654",
-   "target": "Q2685",
-   "type": "ex_spouse",
-   "startYear": 1986,
-   "endYear": 2021,
-   "sharedChildren": [
-    {
-     "name": "Christina Schwarzenegger",
-     "birthYear": 1991
-    },
-    {
-     "name": "Christopher Schwarzenegger",
-     "birthYear": 1997
-    }
-   ]
-  },
-  {
-   "source": "Q231270",
-   "target": "Q296403",
-   "type": "ex_spouse",
-   "startYear": 2009,
-   "endYear": 2016
-  },
-  {
-   "source": "Q231648",
-   "target": "Q31683",
-   "type": "spouse",
-   "startYear": 2014,
-   "sharedChildren": [
-    {
-     "name": "Zaya Wade",
-     "birthYear": 2007
-    }
-   ]
-  },
-  {
-   "source": "Q231911",
-   "target": "Q470005",
-   "type": "ex_spouse",
-   "startYear": 2015,
-   "endYear": 2023
-  },
-  {
-   "source": "Q231726",
-   "target": "Q27966578",
-   "type": "spouse",
-   "startYear": 2025
-  },
-  {
    "source": "Q212064",
    "target": "Q18814",
    "type": "ex_partner",
@@ -26127,6 +26005,225 @@
    "source": "Q227129",
    "target": "Q3626966",
    "type": "partner",
+   "startYear": 2025
+  },
+  {
+   "source": "Q210059",
+   "target": "Q240377",
+   "type": "spouse",
+   "startYear": 2011
+  },
+  {
+   "source": "Q212064",
+   "target": "Q232708",
+   "type": "ex_spouse",
+   "startYear": 2009,
+   "endYear": 2019
+  },
+  {
+   "source": "Q214289",
+   "target": "Q171998",
+   "type": "spouse",
+   "startYear": 2023
+  },
+  {
+   "source": "Q214642",
+   "target": "Q1280035",
+   "type": "ex_spouse",
+   "startYear": 1974,
+   "endYear": 1977,
+   "sharedChildren": [
+    {
+     "name": "Daniel Auster",
+     "birthYear": 1977
+    }
+   ]
+  },
+  {
+   "source": "Q214642",
+   "target": "Q259543",
+   "type": "ex_spouse",
+   "startYear": 1982,
+   "endYear": 2024,
+   "sharedChildren": [
+    {
+     "name": "Sophie Auster",
+     "birthYear": 1987
+    }
+   ]
+  },
+  {
+   "source": "Q220140",
+   "target": "Q575689",
+   "type": "spouse",
+   "startYear": 2022,
+   "sharedChildren": [
+    {
+     "name": "Rocky Barker",
+     "birthYear": 2023
+    }
+   ]
+  },
+  {
+   "source": "Q220140",
+   "target": "Q258736",
+   "type": "ex_spouse",
+   "startYear": 2004,
+   "endYear": 2008,
+   "sharedChildren": [
+    {
+     "name": "Landon Barker",
+     "birthYear": 2003
+    },
+    {
+     "name": "Alabama Barker",
+     "birthYear": 2005
+    }
+   ]
+  },
+  {
+   "source": "Q220918",
+   "target": "Q185465",
+   "type": "ex_spouse",
+   "startYear": 1992,
+   "endYear": 1994
+  },
+  {
+   "source": "Q222071",
+   "target": "Q8446",
+   "type": "ex_spouse",
+   "startYear": 1992,
+   "endYear": 1994
+  },
+  {
+   "source": "Q2263",
+   "target": "Q234144",
+   "type": "spouse",
+   "startYear": 1988,
+   "sharedChildren": [
+    {
+     "name": "Chet Hanks",
+     "birthYear": 1990
+    },
+    {
+     "name": "Truman Hanks",
+     "birthYear": 1995
+    }
+   ]
+  },
+  {
+   "source": "Q22686",
+   "target": "Q2597050",
+   "type": "ex_spouse",
+   "startYear": 1993,
+   "endYear": 1999
+  },
+  {
+   "source": "Q22686",
+   "target": "Q432473",
+   "type": "spouse",
+   "startYear": 2005
+  },
+  {
+   "source": "Q22686",
+   "target": "Q242351",
+   "type": "ex_spouse",
+   "startYear": 1977,
+   "endYear": 1990
+  },
+  {
+   "source": "Q227129",
+   "target": "Q20993783",
+   "type": "ex_spouse",
+   "startYear": 2019,
+   "endYear": 2021
+  },
+  {
+   "source": "Q228787",
+   "target": "Q40096",
+   "type": "ex_spouse",
+   "startYear": 1998,
+   "endYear": 2026
+  },
+  {
+   "source": "Q229166",
+   "target": "Q37175",
+   "type": "ex_spouse",
+   "startYear": 2015,
+   "endYear": 2017
+  },
+  {
+   "source": "Q229760",
+   "target": "Q2388576",
+   "type": "spouse",
+   "startYear": 2022
+  },
+  {
+   "source": "Q230123",
+   "target": "Q54314",
+   "type": "spouse",
+   "sharedChildren": [
+    {
+     "name": "India Rose Hemsworth",
+     "birthYear": 2012
+    },
+    {
+     "name": "Sasha Hemsworth",
+     "birthYear": 2014
+    },
+    {
+     "name": "Tristan Hemsworth",
+     "birthYear": 2014
+    }
+   ]
+  },
+  {
+   "source": "Q230654",
+   "target": "Q2685",
+   "type": "ex_spouse",
+   "startYear": 1986,
+   "endYear": 2021,
+   "sharedChildren": [
+    {
+     "name": "Christina Schwarzenegger",
+     "birthYear": 1991
+    },
+    {
+     "name": "Christopher Schwarzenegger",
+     "birthYear": 1997
+    }
+   ]
+  },
+  {
+   "source": "Q231270",
+   "target": "Q296403",
+   "type": "ex_spouse",
+   "startYear": 2009,
+   "endYear": 2016
+  },
+  {
+   "source": "Q231648",
+   "target": "Q31683",
+   "type": "spouse",
+   "startYear": 2014,
+   "sharedChildren": [
+    {
+     "name": "Zaya Wade",
+     "birthYear": 2007
+    }
+   ]
+  },
+  {
+   "source": "Q231911",
+   "target": "Q470005",
+   "type": "ex_spouse",
+   "startYear": 2015,
+   "endYear": 2023
+  },
+  {
+   "source": "Q231726",
+   "target": "Q27966578",
+   "type": "spouse",
    "startYear": 2025
   },
   {
@@ -26893,6 +26990,313 @@
    "type": "parent_child"
   },
   {
+   "source": "Q31164",
+   "target": "Q19004",
+   "type": "ex_partner",
+   "startYear": 2012,
+   "endYear": 2012
+  },
+  {
+   "source": "Q31164",
+   "target": "Q1051531",
+   "type": "ex_partner",
+   "startYear": 2014,
+   "endYear": 2016
+  },
+  {
+   "source": "Q31164",
+   "target": "Q542571",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2013
+  },
+  {
+   "source": "Q313381",
+   "target": "Q232343",
+   "type": "ex_partner",
+   "startYear": 2004,
+   "endYear": 2006,
+   "sharedChildren": [
+    {
+     "name": "John Edward Thomas Moynahan",
+     "birthYear": 2007
+    }
+   ]
+  },
+  {
+   "source": "Q315271",
+   "target": "Q18684239",
+   "type": "partner",
+   "startYear": 2024
+  },
+  {
+   "source": "Q32045",
+   "target": "Q572761",
+   "type": "ex_partner",
+   "startYear": 2013,
+   "endYear": 2013
+  },
+  {
+   "source": "Q32045",
+   "target": "Q4235",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2013
+  },
+  {
+   "source": "Q32522",
+   "target": "Q302650",
+   "type": "ex_partner",
+   "startYear": 1995,
+   "endYear": 1998
+  },
+  {
+   "source": "Q32522",
+   "target": "Q35332",
+   "type": "ex_partner",
+   "startYear": 1998,
+   "endYear": 2000
+  },
+  {
+   "source": "Q32522",
+   "target": "Q316596",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2015
+  },
+  {
+   "source": "Q32522",
+   "target": "Q107730",
+   "type": "ex_partner",
+   "startYear": 2005,
+   "endYear": 2006
+  },
+  {
+   "source": "Q34012",
+   "target": "Q230563",
+   "type": "ex_partner"
+  },
+  {
+   "source": "Q34086",
+   "target": "Q83287",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2018
+  },
+  {
+   "source": "Q34424",
+   "target": "Q17507",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2022,
+   "sharedChildren": [
+    {
+     "name": "Milan Piqué",
+     "birthYear": 2013
+    },
+    {
+     "name": "Sasha Piqué Mebarak",
+     "birthYear": 2015
+    }
+   ]
+  },
+  {
+   "source": "Q34436",
+   "target": "Q5145253",
+   "type": "ex_partner",
+   "startYear": 2017,
+   "endYear": 2020
+  },
+  {
+   "source": "Q34460",
+   "target": "Q193160",
+   "type": "ex_partner",
+   "startYear": 1991,
+   "endYear": 1992
+  },
+  {
+   "source": "Q34460",
+   "target": "Q483118",
+   "type": "ex_partner",
+   "startYear": 1997,
+   "endYear": 2000
+  },
+  {
+   "source": "Q34460",
+   "target": "Q35332",
+   "type": "ex_partner",
+   "startYear": 1994,
+   "endYear": 1997
+  },
+  {
+   "source": "Q34460",
+   "target": "Q107769",
+   "type": "ex_partner",
+   "startYear": 2001,
+   "endYear": 2002
+  },
+  {
+   "source": "Q34670",
+   "target": "Q270834",
+   "type": "ex_partner",
+   "startYear": 1944,
+   "endYear": 1945
+  },
+  {
+   "source": "Q34670",
+   "target": "Q270834",
+   "type": "ex_partner",
+   "startYear": 1948,
+   "endYear": 1960
+  },
+  {
+   "source": "Q348533",
+   "target": "Q438366",
+   "type": "ex_partner",
+   "startYear": 2015,
+   "endYear": 2016
+  },
+  {
+   "source": "Q348533",
+   "target": "Q1770657",
+   "type": "ex_partner",
+   "startYear": 2002,
+   "endYear": 2002
+  },
+  {
+   "source": "Q348533",
+   "target": "Q230501",
+   "type": "ex_partner",
+   "startYear": 2003,
+   "endYear": 2005
+  },
+  {
+   "source": "Q348533",
+   "target": "Q233768",
+   "type": "ex_partner",
+   "startYear": 2007,
+   "endYear": 2007
+  },
+  {
+   "source": "Q35332",
+   "target": "Q230523",
+   "type": "ex_partner",
+   "startYear": 1990,
+   "endYear": 1993
+  },
+  {
+   "source": "Q36268",
+   "target": "Q160433",
+   "type": "ex_partner",
+   "startYear": 1958,
+   "endYear": 1958
+  },
+  {
+   "source": "Q36268",
+   "target": "Q1698",
+   "type": "ex_partner",
+   "startYear": 1967,
+   "endYear": 1970
+  },
+  {
+   "source": "Q3626950",
+   "target": "Q16126719",
+   "type": "ex_partner",
+   "startYear": 2012,
+   "endYear": 2015
+  },
+  {
+   "source": "Q3626966",
+   "target": "Q2935061",
+   "type": "ex_partner",
+   "startYear": 2017,
+   "endYear": 2019
+  },
+  {
+   "source": "Q3626966",
+   "target": "Q2939998",
+   "type": "ex_partner",
+   "startYear": 2011,
+   "endYear": 2012
+  },
+  {
+   "source": "Q36290",
+   "target": "Q207197",
+   "type": "ex_partner",
+   "startYear": 1980,
+   "endYear": 1983
+  },
+  {
+   "source": "Q36290",
+   "target": "Q355288",
+   "type": "ex_partner",
+   "startYear": 1965,
+   "endYear": 1971,
+   "sharedChildren": [
+    {
+     "name": "Rhonda Ross Kendrick",
+     "birthYear": 1971
+    }
+   ]
+  },
+  {
+   "source": "Q36767",
+   "target": "Q16235151",
+   "type": "partner",
+   "startYear": 2018,
+   "sharedChildren": [
+    {
+     "name": "1",
+     "birthYear": 2024
+    }
+   ]
+  },
+  {
+   "source": "Q36767",
+   "target": "Q15291033",
+   "type": "ex_partner",
+   "startYear": 2014,
+   "endYear": 2017
+  },
+  {
+   "source": "Q349391",
+   "target": "Q58444",
+   "type": "partner"
+  },
+  {
+   "source": "Q3099714",
+   "target": "Q42493",
+   "type": "partner",
+   "startYear": 2025
+  },
+  {
+   "source": "Q33240",
+   "target": "Q36844",
+   "type": "ex_partner",
+   "startYear": 2009,
+   "endYear": 2016
+  },
+  {
+   "source": "Q34436",
+   "target": "Q303957",
+   "type": "ex_partner",
+   "endYear": 2006
+  },
+  {
+   "source": "Q34436",
+   "target": "Q151304",
+   "type": "ex_partner",
+   "startYear": 2001,
+   "endYear": 2002
+  },
+  {
+   "source": "Q33240",
+   "target": "Q40715",
+   "type": "ex_partner",
+   "startYear": 2016,
+   "endYear": 2017
+  },
+  {
    "source": "Q3099714",
    "target": "Q3788185",
    "type": "ex_spouse",
@@ -27190,306 +27594,6 @@
      "birthYear": 2024
     }
    ]
-  },
-  {
-   "source": "Q31164",
-   "target": "Q19004",
-   "type": "ex_partner",
-   "startYear": 2012,
-   "endYear": 2012
-  },
-  {
-   "source": "Q31164",
-   "target": "Q1051531",
-   "type": "ex_partner",
-   "startYear": 2014,
-   "endYear": 2016
-  },
-  {
-   "source": "Q31164",
-   "target": "Q542571",
-   "type": "ex_partner",
-   "startYear": 2013,
-   "endYear": 2013
-  },
-  {
-   "source": "Q313381",
-   "target": "Q232343",
-   "type": "ex_partner",
-   "startYear": 2004,
-   "endYear": 2006,
-   "sharedChildren": [
-    {
-     "name": "John Edward Thomas Moynahan",
-     "birthYear": 2007
-    }
-   ]
-  },
-  {
-   "source": "Q315271",
-   "target": "Q18684239",
-   "type": "partner",
-   "startYear": 2024
-  },
-  {
-   "source": "Q32045",
-   "target": "Q572761",
-   "type": "ex_partner",
-   "startYear": 2013,
-   "endYear": 2013
-  },
-  {
-   "source": "Q32045",
-   "target": "Q4235",
-   "type": "ex_partner",
-   "startYear": 2009,
-   "endYear": 2013
-  },
-  {
-   "source": "Q32522",
-   "target": "Q302650",
-   "type": "ex_partner",
-   "startYear": 1995,
-   "endYear": 1998
-  },
-  {
-   "source": "Q32522",
-   "target": "Q35332",
-   "type": "ex_partner",
-   "startYear": 1998,
-   "endYear": 2000
-  },
-  {
-   "source": "Q32522",
-   "target": "Q316596",
-   "type": "ex_partner",
-   "startYear": 2011,
-   "endYear": 2015
-  },
-  {
-   "source": "Q32522",
-   "target": "Q107730",
-   "type": "ex_partner",
-   "startYear": 2005,
-   "endYear": 2006
-  },
-  {
-   "source": "Q34012",
-   "target": "Q230563",
-   "type": "ex_partner"
-  },
-  {
-   "source": "Q34086",
-   "target": "Q83287",
-   "type": "ex_partner",
-   "startYear": 2010,
-   "endYear": 2018
-  },
-  {
-   "source": "Q34424",
-   "target": "Q17507",
-   "type": "ex_partner",
-   "startYear": 2011,
-   "endYear": 2022,
-   "sharedChildren": [
-    {
-     "name": "Milan Piqué",
-     "birthYear": 2013
-    },
-    {
-     "name": "Sasha Piqué Mebarak",
-     "birthYear": 2015
-    }
-   ]
-  },
-  {
-   "source": "Q34436",
-   "target": "Q5145253",
-   "type": "ex_partner",
-   "startYear": 2017,
-   "endYear": 2020
-  },
-  {
-   "source": "Q34460",
-   "target": "Q193160",
-   "type": "ex_partner",
-   "startYear": 1991,
-   "endYear": 1992
-  },
-  {
-   "source": "Q34460",
-   "target": "Q483118",
-   "type": "ex_partner",
-   "startYear": 1997,
-   "endYear": 2000
-  },
-  {
-   "source": "Q34460",
-   "target": "Q35332",
-   "type": "ex_partner",
-   "startYear": 1994,
-   "endYear": 1997
-  },
-  {
-   "source": "Q34460",
-   "target": "Q107769",
-   "type": "ex_partner",
-   "startYear": 2001,
-   "endYear": 2002
-  },
-  {
-   "source": "Q34670",
-   "target": "Q270834",
-   "type": "ex_partner",
-   "startYear": 1944,
-   "endYear": 1945
-  },
-  {
-   "source": "Q34670",
-   "target": "Q270834",
-   "type": "ex_partner",
-   "startYear": 1948,
-   "endYear": 1960
-  },
-  {
-   "source": "Q348533",
-   "target": "Q438366",
-   "type": "ex_partner",
-   "startYear": 2015,
-   "endYear": 2016
-  },
-  {
-   "source": "Q348533",
-   "target": "Q1770657",
-   "type": "ex_partner",
-   "startYear": 2002,
-   "endYear": 2002
-  },
-  {
-   "source": "Q348533",
-   "target": "Q230501",
-   "type": "ex_partner",
-   "startYear": 2003,
-   "endYear": 2005
-  },
-  {
-   "source": "Q348533",
-   "target": "Q233768",
-   "type": "ex_partner",
-   "startYear": 2007,
-   "endYear": 2007
-  },
-  {
-   "source": "Q35332",
-   "target": "Q230523",
-   "type": "ex_partner",
-   "startYear": 1990,
-   "endYear": 1993
-  },
-  {
-   "source": "Q36268",
-   "target": "Q160433",
-   "type": "ex_partner",
-   "startYear": 1958,
-   "endYear": 1958
-  },
-  {
-   "source": "Q36268",
-   "target": "Q1698",
-   "type": "ex_partner",
-   "startYear": 1967,
-   "endYear": 1970
-  },
-  {
-   "source": "Q3626950",
-   "target": "Q16126719",
-   "type": "ex_partner",
-   "startYear": 2012,
-   "endYear": 2015
-  },
-  {
-   "source": "Q3626966",
-   "target": "Q2939998",
-   "type": "ex_partner",
-   "startYear": 2011,
-   "endYear": 2012
-  },
-  {
-   "source": "Q36290",
-   "target": "Q207197",
-   "type": "ex_partner",
-   "startYear": 1980,
-   "endYear": 1983
-  },
-  {
-   "source": "Q36290",
-   "target": "Q355288",
-   "type": "ex_partner",
-   "startYear": 1965,
-   "endYear": 1971,
-   "sharedChildren": [
-    {
-     "name": "Rhonda Ross Kendrick",
-     "birthYear": 1971
-    }
-   ]
-  },
-  {
-   "source": "Q36767",
-   "target": "Q16235151",
-   "type": "partner",
-   "startYear": 2018,
-   "sharedChildren": [
-    {
-     "name": "1",
-     "birthYear": 2024
-    }
-   ]
-  },
-  {
-   "source": "Q36767",
-   "target": "Q15291033",
-   "type": "ex_partner",
-   "startYear": 2014,
-   "endYear": 2017
-  },
-  {
-   "source": "Q349391",
-   "target": "Q58444",
-   "type": "partner"
-  },
-  {
-   "source": "Q3099714",
-   "target": "Q42493",
-   "type": "partner",
-   "startYear": 2025
-  },
-  {
-   "source": "Q33240",
-   "target": "Q36844",
-   "type": "ex_partner",
-   "startYear": 2009,
-   "endYear": 2016
-  },
-  {
-   "source": "Q34436",
-   "target": "Q303957",
-   "type": "ex_partner",
-   "endYear": 2006
-  },
-  {
-   "source": "Q34436",
-   "target": "Q151304",
-   "type": "ex_partner",
-   "startYear": 2001,
-   "endYear": 2002
-  },
-  {
-   "source": "Q33240",
-   "target": "Q40715",
-   "type": "ex_partner",
-   "startYear": 2016,
-   "endYear": 2017
   },
   {
    "source": "Q392",
@@ -27918,7 +28022,7 @@
    "sharedChildren": [
     {
      "name": "Drena De Niro",
-     "birthYear": 1971
+     "birthYear": 1967
     },
     {
      "name": "Raphael De Niro",
@@ -29516,6 +29620,13 @@
    ]
   },
   {
+   "source": "Q61586861",
+   "target": "Q28843759",
+   "type": "ex_partner",
+   "startYear": 2019,
+   "endYear": 2023
+  },
+  {
    "source": "Q53909401",
    "target": "Q1375057",
    "type": "partner"
@@ -29966,6 +30077,23 @@
     {
      "name": "Ennis Plemons",
      "birthYear": 2018
+    }
+   ]
+  },
+  {
+   "source": "Q765165",
+   "target": "Q1106981",
+   "type": "ex_spouse",
+   "startYear": 1928,
+   "endYear": 1982,
+   "sharedChildren": [
+    {
+     "name": "Galina Brezhneva",
+     "birthYear": 1929
+    },
+    {
+     "name": "Yuri Brezhnev",
+     "birthYear": 1933
     }
    ]
   },
@@ -30839,108 +30967,6 @@
    "type": "parent_child"
   },
   {
-   "source": "Q151304",
-   "target": "Q17380672",
-   "type": "spouse",
-   "startYear": 2023
-  },
-  {
-   "source": "Q153694",
-   "target": "Q234939",
-   "type": "spouse",
-   "startYear": 2011
-  },
-  {
-   "source": "Q17380672",
-   "target": "Q151304",
-   "type": "ex_spouse",
-   "startYear": 2023,
-   "endYear": 2026
-  },
-  {
-   "source": "Q175104",
-   "target": "Q3644457",
-   "type": "spouse",
-   "startYear": 2013
-  },
-  {
-   "source": "Q175571",
-   "target": "Q313023",
-   "type": "ex_spouse",
-   "startYear": 1957,
-   "endYear": 1967
-  },
-  {
-   "source": "Q176455",
-   "target": "Q705477",
-   "type": "ex_spouse",
-   "startYear": 1980,
-   "endYear": 1987
-  },
-  {
-   "source": "Q176455",
-   "target": "Q309788",
-   "type": "ex_spouse",
-   "startYear": 1989,
-   "endYear": 1996
-  },
-  {
-   "source": "Q176455",
-   "target": "Q309788",
-   "type": "ex_spouse",
-   "startYear": 1976,
-   "endYear": 1976
-  },
-  {
-   "source": "Q179150",
-   "target": "Q12003",
-   "type": "ex_spouse",
-   "startYear": 1964,
-   "endYear": 1975
-  },
-  {
-   "source": "Q180224",
-   "target": "Q232414",
-   "type": "ex_spouse",
-   "startYear": 1987,
-   "endYear": 1993
-  },
-  {
-   "source": "Q182991",
-   "target": "Q283317",
-   "type": "ex_spouse",
-   "startYear": 2002,
-   "endYear": 2009,
-   "sharedChildren": [
-    {
-     "name": "Anna Biolay",
-     "birthYear": 2003
-    }
-   ]
-  },
-  {
-   "source": "Q180011",
-   "target": "Q103578",
-   "type": "spouse",
-   "sharedChildren": [
-    {
-     "name": "Dakota Song Culkin",
-     "birthYear": 2021
-    }
-   ]
-  },
-  {
-   "source": "Q16126719",
-   "target": "Q194149",
-   "type": "spouse",
-   "startYear": 2026
-  },
-  {
-   "source": "Q1698",
-   "target": "Q212873",
-   "type": "spouse"
-  },
-  {
    "source": "Q14537",
    "target": "Q16832136",
    "type": "ex_partner",
@@ -31110,6 +31136,108 @@
    "endYear": 2004
   },
   {
+   "source": "Q151304",
+   "target": "Q17380672",
+   "type": "spouse",
+   "startYear": 2023
+  },
+  {
+   "source": "Q153694",
+   "target": "Q234939",
+   "type": "spouse",
+   "startYear": 2011
+  },
+  {
+   "source": "Q17380672",
+   "target": "Q151304",
+   "type": "ex_spouse",
+   "startYear": 2023,
+   "endYear": 2026
+  },
+  {
+   "source": "Q175104",
+   "target": "Q3644457",
+   "type": "spouse",
+   "startYear": 2013
+  },
+  {
+   "source": "Q175571",
+   "target": "Q313023",
+   "type": "ex_spouse",
+   "startYear": 1957,
+   "endYear": 1967
+  },
+  {
+   "source": "Q176455",
+   "target": "Q705477",
+   "type": "ex_spouse",
+   "startYear": 1980,
+   "endYear": 1987
+  },
+  {
+   "source": "Q176455",
+   "target": "Q309788",
+   "type": "ex_spouse",
+   "startYear": 1989,
+   "endYear": 1996
+  },
+  {
+   "source": "Q176455",
+   "target": "Q309788",
+   "type": "ex_spouse",
+   "startYear": 1976,
+   "endYear": 1976
+  },
+  {
+   "source": "Q179150",
+   "target": "Q12003",
+   "type": "ex_spouse",
+   "startYear": 1964,
+   "endYear": 1975
+  },
+  {
+   "source": "Q180224",
+   "target": "Q232414",
+   "type": "ex_spouse",
+   "startYear": 1987,
+   "endYear": 1993
+  },
+  {
+   "source": "Q182991",
+   "target": "Q283317",
+   "type": "ex_spouse",
+   "startYear": 2002,
+   "endYear": 2009,
+   "sharedChildren": [
+    {
+     "name": "Anna Biolay",
+     "birthYear": 2003
+    }
+   ]
+  },
+  {
+   "source": "Q180011",
+   "target": "Q103578",
+   "type": "spouse",
+   "sharedChildren": [
+    {
+     "name": "Dakota Song Culkin",
+     "birthYear": 2021
+    }
+   ]
+  },
+  {
+   "source": "Q16126719",
+   "target": "Q194149",
+   "type": "spouse",
+   "startYear": 2026
+  },
+  {
+   "source": "Q1698",
+   "target": "Q212873",
+   "type": "spouse"
+  },
+  {
    "source": "Q191064",
    "target": "Q256738",
    "type": "parent_child"
@@ -31250,12 +31378,6 @@
    "type": "partner"
   },
   {
-   "source": "Q219653",
-   "target": "Q3840847",
-   "type": "partner",
-   "startYear": 2023
-  },
-  {
    "source": "Q216936",
    "target": "Q72832",
    "type": "ex_partner",
@@ -31354,6 +31476,12 @@
    "source": "Q230303",
    "target": "Q21012765",
    "type": "parent_child"
+  },
+  {
+   "source": "Q219653",
+   "target": "Q3840847",
+   "type": "partner",
+   "startYear": 2023
   },
   {
    "source": "Q220901",
@@ -31645,21 +31773,6 @@
    "type": "parent_child"
   },
   {
-   "source": "Q242351",
-   "target": "Q239411",
-   "type": "parent_child"
-  },
-  {
-   "source": "Q242351",
-   "target": "Q3713655",
-   "type": "parent_child"
-  },
-  {
-   "source": "Q242351",
-   "target": "Q3731533",
-   "type": "parent_child"
-  },
-  {
    "source": "Q233966",
    "target": "Q557272",
    "type": "partner"
@@ -31878,6 +31991,21 @@
    "source": "Q234667",
    "target": "Q11584",
    "type": "spouse"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q239411",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q3713655",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q242351",
+   "target": "Q3731533",
+   "type": "parent_child"
   },
   {
    "source": "Q252290",
@@ -32184,6 +32312,20 @@
    "type": "partner"
   },
   {
+   "source": "Q28843759",
+   "target": "Q59248250",
+   "type": "ex_partner",
+   "startYear": 2019,
+   "endYear": 2019
+  },
+  {
+   "source": "Q28843759",
+   "target": "Q1411012",
+   "type": "ex_partner",
+   "startYear": 2023,
+   "endYear": 2024
+  },
+  {
    "source": "Q288656",
    "target": "Q183439",
    "type": "partner",
@@ -32213,20 +32355,6 @@
    "source": "Q2939998",
    "target": "Q152316",
    "type": "partner"
-  },
-  {
-   "source": "Q298276",
-   "target": "Q190386",
-   "type": "ex_partner",
-   "startYear": 2010,
-   "endYear": 2013
-  },
-  {
-   "source": "Q298276",
-   "target": "Q229013",
-   "type": "ex_partner",
-   "startYear": 2014,
-   "endYear": 2018
   },
   {
    "source": "Q271045",
@@ -32300,6 +32428,20 @@
    "source": "Q3078773",
    "target": "Q7137312",
    "type": "parent_child"
+  },
+  {
+   "source": "Q298276",
+   "target": "Q190386",
+   "type": "ex_partner",
+   "startYear": 2010,
+   "endYear": 2013
+  },
+  {
+   "source": "Q298276",
+   "target": "Q229013",
+   "type": "ex_partner",
+   "startYear": 2014,
+   "endYear": 2018
   },
   {
    "source": "Q298371",
@@ -32421,17 +32563,6 @@
    "target": "Q2806299",
    "type": "partner",
    "startYear": 2023
-  },
-  {
-   "source": "Q3378469",
-   "target": "Q43416",
-   "type": "partner",
-   "sharedChildren": [
-    {
-     "name": "Ava Reeves",
-     "birthYear": 1999
-    }
-   ]
   },
   {
    "source": "Q310944",
@@ -32585,6 +32716,17 @@
    "source": "Q3514842",
    "target": "Q238483",
    "type": "parent_child"
+  },
+  {
+   "source": "Q3378469",
+   "target": "Q43416",
+   "type": "partner",
+   "sharedChildren": [
+    {
+     "name": "Ava Reeves",
+     "birthYear": 1999
+    }
+   ]
   },
   {
    "source": "Q347201",
@@ -32829,11 +32971,6 @@
    "type": "parent_child"
   },
   {
-   "source": "Q472535",
-   "target": "Q469401",
-   "type": "parent_child"
-  },
-  {
    "source": "Q437351",
    "target": "Q20178",
    "type": "ex_partner",
@@ -32936,6 +33073,11 @@
   {
    "source": "Q56226",
    "target": "Q14864448",
+   "type": "parent_child"
+  },
+  {
+   "source": "Q472535",
+   "target": "Q469401",
    "type": "parent_child"
   },
   {
@@ -33048,13 +33190,6 @@
    "endYear": 2012
   },
   {
-   "source": "Q58331177",
-   "target": "Q57360950",
-   "type": "ex_partner",
-   "startYear": 2018,
-   "endYear": 2019
-  },
-  {
    "source": "Q51582",
    "target": "Q115250",
    "type": "ex_spouse",
@@ -33082,22 +33217,6 @@
    "startYear": 2009
   },
   {
-   "source": "Q57415344",
-   "target": "Q13560423",
-   "type": "spouse",
-   "startYear": 2026
-  },
-  {
-   "source": "Q9696",
-   "target": "Q230303",
-   "type": "parent_child"
-  },
-  {
-   "source": "Q9696",
-   "target": "Q316064",
-   "type": "parent_child"
-  },
-  {
    "source": "Q78469",
    "target": "Q441822",
    "type": "parent_child"
@@ -33111,6 +33230,59 @@
    "source": "Q780846",
    "target": "Q554091",
    "type": "parent_child"
+  },
+  {
+   "source": "Q6414821",
+   "target": "Q9557",
+   "type": "spouse",
+   "startYear": 2005,
+   "sharedChildren": [
+    {
+     "name": "Azad Rao Khan",
+     "birthYear": 2011
+    }
+   ]
+  },
+  {
+   "source": "Q705212",
+   "target": "Q10665",
+   "type": "ex_spouse",
+   "startYear": 2004,
+   "endYear": 2011
+  },
+  {
+   "source": "Q73362",
+   "target": "Q81131",
+   "type": "spouse",
+   "startYear": 2002
+  },
+  {
+   "source": "Q780846",
+   "target": "Q77112",
+   "type": "ex_spouse",
+   "startYear": 1991,
+   "endYear": 2005
+  },
+  {
+   "source": "Q80596",
+   "target": "Q112033",
+   "type": "ex_spouse",
+   "startYear": 1962,
+   "endYear": 2002
+  },
+  {
+   "source": "Q60897",
+   "target": "Q11662",
+   "type": "ex_spouse",
+   "startYear": 1992,
+   "endYear": 1999
+  },
+  {
+   "source": "Q58331177",
+   "target": "Q57360950",
+   "type": "ex_partner",
+   "startYear": 2018,
+   "endYear": 2019
   },
   {
    "source": "Q60306",
@@ -33197,23 +33369,6 @@
    "type": "ex_partner"
   },
   {
-   "source": "Q9696",
-   "target": "Q230555",
-   "type": "partner"
-  },
-  {
-   "source": "Q9696",
-   "target": "Q235989",
-   "type": "partner"
-  },
-  {
-   "source": "Q970408",
-   "target": "Q270146",
-   "type": "ex_partner",
-   "startYear": 2005,
-   "endYear": 2012
-  },
-  {
    "source": "Q59727812",
    "target": "Q21914464",
    "type": "partner"
@@ -33224,43 +33379,14 @@
    "type": "partner"
   },
   {
-   "source": "Q6414821",
-   "target": "Q9557",
-   "type": "spouse",
-   "startYear": 2005,
-   "sharedChildren": [
-    {
-     "name": "Azad Rao Khan",
-     "birthYear": 2011
-    }
-   ]
+   "source": "Q9696",
+   "target": "Q230303",
+   "type": "parent_child"
   },
   {
-   "source": "Q705212",
-   "target": "Q10665",
-   "type": "ex_spouse",
-   "startYear": 2004,
-   "endYear": 2011
-  },
-  {
-   "source": "Q73362",
-   "target": "Q81131",
-   "type": "spouse",
-   "startYear": 2002
-  },
-  {
-   "source": "Q780846",
-   "target": "Q77112",
-   "type": "ex_spouse",
-   "startYear": 1991,
-   "endYear": 2005
-  },
-  {
-   "source": "Q80596",
-   "target": "Q112033",
-   "type": "ex_spouse",
-   "startYear": 1962,
-   "endYear": 2002
+   "source": "Q9696",
+   "target": "Q316064",
+   "type": "parent_child"
   },
   {
    "source": "Q962908",
@@ -33283,11 +33409,21 @@
    "startYear": 2018
   },
   {
-   "source": "Q60897",
-   "target": "Q11662",
-   "type": "ex_spouse",
-   "startYear": 1992,
-   "endYear": 1999
+   "source": "Q9696",
+   "target": "Q230555",
+   "type": "partner"
+  },
+  {
+   "source": "Q9696",
+   "target": "Q235989",
+   "type": "partner"
+  },
+  {
+   "source": "Q970408",
+   "target": "Q270146",
+   "type": "ex_partner",
+   "startYear": 2005,
+   "endYear": 2012
   }
  ]
 }
