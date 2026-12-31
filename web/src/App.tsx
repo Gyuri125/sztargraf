@@ -5,7 +5,7 @@ import SearchBar from "./components/SearchBar";
 import Sidebar from "./components/Sidebar";
 import { EDGE_STYLE, type EdgeType, type GraphFile } from "./types";
 import { applyReviews, fetchSavedReviews, loadLocalReviews } from "./utils/reviews";
-import { buildAdjacency, neighborhood, shortestPath, subgraph, topNodes } from "./utils/graphAlgo";
+import { buildAdjacency, isEntertainmentNode, neighborhood, shortestPath, subgraph, topNodes } from "./utils/graphAlgo";
 
 const ALL_EDGE_TYPES = Object.keys(EDGE_STYLE) as EdgeType[];
 const OVERVIEW_SIZES = [50, 150, 400, 1000];
@@ -21,7 +21,7 @@ export default function App() {
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [hops, setHops] = useState<1 | 2 | 3>(1);
-  const [overviewSize, setOverviewSize] = useState(150);
+  const [overviewSize, setOverviewSize] = useState(50);
   const [enabledTypes, setEnabledTypes] = useState<Set<EdgeType>>(() => new Set(ALL_EDGE_TYPES));
   const [showPathFinder, setShowPathFinder] = useState(false);
   const [pathQuery, setPathQuery] = useState<{ from: string; to: string } | null>(null);
@@ -48,11 +48,11 @@ export default function App() {
   }, [data]);
   const byId = useMemo(() => (data ? new Map(data.nodes.map((n) => [n.id, n])) : null), [data]);
 
-  // Top connected stars shown as quick-start chips in overview mode.
+  // Top connected entertainment/sports stars shown as quick-start chips in overview mode.
   const hubs = useMemo(() => {
     if (!data || !adj) return [];
     return [...data.nodes]
-      .filter((n) => (adj.get(n.id)?.size ?? 0) >= 3)
+      .filter((n) => (adj.get(n.id)?.size ?? 0) >= 3 && isEntertainmentNode(n))
       .sort((a, b) => (adj.get(b.id)!.size * 25 + b.sitelinks) - (adj.get(a.id)!.size * 25 + a.sitelinks))
       .slice(0, 6);
   }, [data, adj]);
@@ -157,7 +157,7 @@ export default function App() {
 
       <header
         className="pointer-events-none absolute left-0 top-0 flex flex-col gap-2 p-4"
-        style={{ right: selectedId ? "22rem" : 0 }}
+        style={{ right: selectedId ? "23rem" : 0 }}
       >
         <div className="flex flex-wrap items-start gap-2.5">
           <div className="pointer-events-auto rounded-lg glass px-4 py-2 shadow">
