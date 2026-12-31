@@ -13,8 +13,8 @@ interface Props {
   onNodeDoubleClick?: (id: string) => void;
 }
 
-const NODE_R = 13;
-const radiusOf = (n: GraphNode) => NODE_R + Math.min(n.sitelinks / 50, 4);
+const NODE_R = 22;
+const radiusOf = (n: GraphNode) => NODE_R + Math.min(n.sitelinks / 45, 6);
 const endpointId = (x: string | GraphNode) => (typeof x === "string" ? x : x.id);
 const easeOutBack = (t: number) => {
   const c1 = 1.70158;
@@ -54,7 +54,7 @@ function edgeTag(e: GraphEdge): string {
 /** O(N) spatial-grid anti-overlap force so avatars stay cleanly spaced apart without slowing down 1000-node graphs. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function makeCollideForce(nodes: any[], padding: number) {
-  const cell = 72;
+  const cell = 100;
   return (alpha: number) => {
     const grid = new Map<string, number[]>();
     for (let i = 0; i < nodes.length; i++) {
@@ -170,14 +170,26 @@ export default function GraphCanvas({ nodes, links, focusId, locateTarget, highl
     return map;
   }, [links]);
 
-  // Spacious, breathable physics (no crushing gravity) + O(N) anti-overlap collision.
+  // Spacious, balanced physics: large readable avatars, zero overlap, and ultra-gentle centering so islands stay in view.
   useEffect(() => {
     const fg = fgRef.current;
     if (!fg) return;
-    fg.d3Force("charge")?.strength(big ? -360 : focusedTree ? -540 : -450).distanceMax(big ? 750 : 650);
-    fg.d3Force("link")?.distance((l: GraphEdge) => (l.type === "parent_child" ? 90 : big ? 130 : focusedTree ? 145 : 130));
-    fg.d3Force("gravity", null);
-    fg.d3Force("collide", makeCollideForce(graphData.nodes, big ? 18 : 24));
+    fg.d3Force("charge")?.strength(big ? -320 : focusedTree ? -650 : -480).distanceMax(big ? 620 : 680);
+    fg.d3Force("link")?.distance((l: GraphEdge) => (l.type === "parent_child" ? 95 : big ? 115 : focusedTree ? 155 : 125));
+
+    const pull = big ? 0.018 : 0.01;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const gravity = (alpha: number) => {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      for (const n of graphData.nodes as any[]) {
+        if (n.x !== undefined && n.y !== undefined) {
+          n.vx = (n.vx ?? 0) - n.x * pull * alpha;
+          n.vy = (n.vy ?? 0) - n.y * pull * alpha;
+        }
+      }
+    };
+    fg.d3Force("gravity", gravity);
+    fg.d3Force("collide", makeCollideForce(graphData.nodes, big ? 10 : 16));
     fg.d3ReheatSimulation();
   }, [graphData, big, focusedTree]);
 
@@ -248,17 +260,25 @@ export default function GraphCanvas({ nodes, links, focusId, locateTarget, highl
       const baseR = radiusOf(n);
       const r = (isFocus || isLocated || onPath ? baseR * 1.25 : isHovered ? baseR * 1.12 : baseR) * pop;
 
-      // Fast-path when zoomed far out on 400–1000 node graphs: crisp dots until zoomed in or spotlighted.
-      if (big && scale < 0.38 && !highlighted) {
+      // Fast-path only when zoomed extremely far out; otherwise render crisp circular avatars.
+      if (big && scale < 0.16 && !highlighted) {
         ctx.beginPath();
-        ctx.arc(n.x, n.y, r * 0.72, 0, 2 * Math.PI);
-        ctx.fillStyle = dimmed ? "rgba(51,65,85,0.18)" : "#334155";
+        ctx.arc(n.x, n.y, r, 0, 2 * Math.PI);
+        ctx.fillStyle = dimmed ? "rgba(51,65,85,0.22)" : "#334155";
         ctx.fill();
-        ctx.strokeStyle = dimmed ? "rgba(71,85,105,0.16)" : "#64748b";
-        ctx.lineWidth = 1 / Math.max(scale, 0.25);
+        ctx.strokeStyle = dimmed ? "rgba(71,85,105,0.18)" : "#64748b";
+        ctx.lineWidth = 1 / Math.max(scale, 0.2);
         ctx.stroke();
         return;
       }
+
+      // Only request thumbnails for nodes actually visible on screen (or highlighted) so zoomed areas load immediately.
+      const m = ctx.getTransform();
+      const sx = m.a * n.x + m.e;
+      const sy = m.d * n.y + m.f;
+      const inView =
+        highlighted ||
+        (sx >= -120 && sx <= ctx.canvas.width + 120 && sy >= -120 && sy <= ctx.canvas.height + 120);
 
       ctx.save();
       ctx.globalAlpha = (dimmed ? 0.16 : 1) * Math.min(1, age * 2);
@@ -282,7 +302,9 @@ export default function GraphCanvas({ nodes, links, focusId, locateTarget, highl
       ctx.fillStyle = "#1e293b";
       ctx.fill();
       ctx.clip();
-      const img = requestImage(n.imageUrl, isFocus || isLocated || isHovered || focusedTree || (spotlightSet?.has(n.id) ?? false));
+      const img = inView
+        ? requestImage(n.imageUrl, isFocus || isLocated || isHovered || focusedTree || (spotlightSet?.has(n.id) ?? false))
+        : null;
       if (img) {
         const s = Math.min(img.width, img.height);
         const f = n.imageFocus ?? DEFAULT_FOCUS;
