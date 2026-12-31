@@ -25,6 +25,8 @@ export default function App() {
   const [enabledTypes, setEnabledTypes] = useState<Set<EdgeType>>(() => new Set(ALL_EDGE_TYPES));
   const [showPathFinder, setShowPathFinder] = useState(false);
   const [pathQuery, setPathQuery] = useState<{ from: string; to: string } | null>(null);
+  const [locateTarget, setLocateTarget] = useState<{ id: string; seq: number } | null>(null);
+  const [pinnedIds, setPinnedIds] = useState<string[]>([]);
 
   useEffect(() => {
     Promise.all([
@@ -76,12 +78,17 @@ export default function App() {
       ids = neighborhood(focusId, hops, adj);
     } else {
       ids = topNodes(data, adj, overviewSize);
+      for (const pid of pinnedIds) {
+        ids.add(pid);
+        for (const nb of adj.get(pid) ?? []) ids.add(nb);
+      }
     }
     return { ids, ...subgraph(data, ids, enabledTypes) };
-  }, [data, adj, focusId, hops, overviewSize, enabledTypes, activePath]);
+  }, [data, adj, focusId, hops, overviewSize, enabledTypes, activePath, pinnedIds]);
 
   const navigateFocus = (nextId: string | null) => {
     setPathQuery(null);
+    setLocateTarget(null);
     if (nextId === focusId) {
       if (nextId) setSelectedId(nextId);
       return;
@@ -90,6 +97,19 @@ export default function App() {
     setHistory(nextHist);
     setHistIdx(nextHist.length - 1);
     if (nextId) setSelectedId(nextId);
+  };
+
+  // Hover-dwell in SearchBar: stay on the big overview map, ensure the person is on it, and zoom straight to them.
+  const locateOnMap = (id: string) => {
+    setPathQuery(null);
+    setSelectedId(null);
+    if (focusId !== null) {
+      const nextHist = [...history.slice(0, histIdx + 1), null];
+      setHistory(nextHist);
+      setHistIdx(nextHist.length - 1);
+    }
+    setPinnedIds((prev) => (prev.includes(id) ? prev : [...prev, id]));
+    setLocateTarget({ id, seq: Date.now() });
   };
 
   const goBack = () => {
@@ -150,6 +170,7 @@ export default function App() {
         nodes={view.nodes}
         links={view.links}
         focusId={selectedId ?? focusId}
+        locateTarget={locateTarget}
         highlightPath={activePath}
         onNodeClick={select}
         onNodeDoubleClick={focus}
@@ -172,7 +193,7 @@ export default function App() {
           </div>
 
           <div className="pointer-events-auto">
-            <SearchBar nodes={data.nodes} degree={degree} onSelect={focus} />
+            <SearchBar nodes={data.nodes} degree={degree} onSelect={focus} onLocateOnMap={locateOnMap} />
           </div>
 
           {(canBack || canForward) && (

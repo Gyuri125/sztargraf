@@ -84,91 +84,35 @@ export function subgraph(
   };
 }
 
-/** Compute connected components sorted largest-first. */
-function connectedComponents(nodes: GraphNode[], adj: Adjacency): string[][] {
-  const seen = new Set<string>();
-  const comps: string[][] = [];
-  for (const n of nodes) {
-    if (seen.has(n.id) || (adj.get(n.id)?.size ?? 0) === 0) continue;
-    const comp = [n.id];
-    seen.add(n.id);
-    for (let i = 0; i < comp.length; i++) {
-      for (const nb of adj.get(comp[i]) ?? []) {
-        if (!seen.has(nb)) {
-          seen.add(nb);
-          comp.push(nb);
-        }
-      }
-    }
-    comps.push(comp);
-  }
-  comps.sort((a, b) => b.length - a.length);
-  return comps;
-}
-
 /**
- * Pick up to `count` people for the overview by expanding cleanly inside the largest
- * connected celebrity web first (so 50 / 150 views form cohesive, zoomed-in networks instead of
- * scattered 2-person islands pushing the camera far out).
+ * Pick up to `count` people for the overview by taking the top entertainment/sports hubs
+ * and their immediate circles — producing clean, well-separated celebrity clusters instead of
+ * one giant tangled hairball.
  */
 export function topNodes(data: GraphFile, adj: Adjacency, count: number): Set<string> {
   if (count >= data.nodes.length) {
     return new Set(data.nodes.filter((n) => (adj.get(n.id)?.size ?? 0) > 0).map((n) => n.id));
   }
 
-  const byId = new Map(data.nodes.map((n) => [n.id, n]));
-  const scoreNode = (id: string) => {
-    const n = byId.get(id);
-    if (!n) return 0;
-    const deg = adj.get(id)?.size ?? 0;
-    const entBonus = isEntertainmentNode(n) ? 1.0 : 0.35;
-    return (deg * 28 + n.sitelinks) * entBonus;
-  };
+  const ranked = [...data.nodes]
+    .filter((n) => (adj.get(n.id)?.size ?? 0) > 0)
+    .sort((a, b) => {
+      const sa = (adj.get(a.id)!.size * 22 + a.sitelinks) * (isEntertainmentNode(a) ? 1 : 0.3);
+      const sb = (adj.get(b.id)!.size * 22 + b.sitelinks) * (isEntertainmentNode(b) ? 1 : 0.3);
+      return sb - sa;
+    });
 
-  const comps = connectedComponents(data.nodes, adj);
   const picked = new Set<string>();
-
-  for (const comp of comps) {
+  for (const seed of ranked) {
     if (picked.size >= count) break;
-    // Skip tiny disconnected pairs when showing compact overviews (<= 150)
-    if (count <= 150 && comp.length < 4 && picked.size > 0) break;
-
-    if (comp.length <= count - picked.size) {
-      // If the whole cluster is small and entertainment-heavy, include it together
-      const bestInComp = Math.max(...comp.map(scoreNode));
-      if (bestInComp < 120 && count <= 150 && picked.size >= Math.floor(count * 0.7)) continue;
-      for (const id of comp) picked.add(id);
-      continue;
-    }
-
-    // Large component (e.g. main Hollywood/Music web): grow via priority BFS from its top hub
-    const start = [...comp].sort((a, b) => scoreNode(b) - scoreNode(a))[0];
-    picked.add(start);
-    const frontier = new Set<string>(adj.get(start) ?? []);
-
-    while (picked.size < count && frontier.size > 0) {
-      // Pick the highest-scoring neighbor on the frontier
-      let bestId = "";
-      let bestScore = -1;
-      for (const id of frontier) {
-        if (picked.has(id)) {
-          frontier.delete(id);
-          continue;
-        }
-        const s = scoreNode(id);
-        if (s > bestScore) {
-          bestScore = s;
-          bestId = id;
-        }
-      }
-      if (!bestId) break;
-      frontier.delete(bestId);
-      picked.add(bestId);
-      for (const nb of adj.get(bestId) ?? []) {
-        if (!picked.has(nb)) frontier.add(nb);
-      }
+    if (picked.has(seed.id)) continue;
+    const neighbors = [...(adj.get(seed.id) ?? [])];
+    if (neighbors.length === 0) continue;
+    picked.add(seed.id);
+    for (const nb of neighbors) {
+      if (picked.size >= count) break;
+      picked.add(nb);
     }
   }
-
   return picked;
 }

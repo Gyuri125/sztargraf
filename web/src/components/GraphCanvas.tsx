@@ -7,13 +7,14 @@ interface Props {
   nodes: GraphNode[];
   links: GraphEdge[];
   focusId: string | null;
+  locateTarget?: { id: string; seq: number } | null;
   highlightPath?: string[] | null;
   onNodeClick: (id: string) => void;
   onNodeDoubleClick?: (id: string) => void;
 }
 
-const NODE_R = 14;
-const radiusOf = (n: GraphNode) => NODE_R + Math.min(n.sitelinks / 45, 5);
+const NODE_R = 13;
+const radiusOf = (n: GraphNode) => NODE_R + Math.min(n.sitelinks / 50, 4);
 const endpointId = (x: string | GraphNode) => (typeof x === "string" ? x : x.id);
 const easeOutBack = (t: number) => {
   const c1 = 1.70158;
@@ -50,19 +51,71 @@ function edgeTag(e: GraphEdge): string {
   return `${range}${kids}`;
 }
 
-export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNodeClick, onNodeDoubleClick }: Props) {
+/** O(N) spatial-grid anti-overlap force so avatars stay cleanly spaced apart without slowing down 1000-node graphs. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function makeCollideForce(nodes: any[], padding: number) {
+  const cell = 72;
+  return (alpha: number) => {
+    const grid = new Map<string, number[]>();
+    for (let i = 0; i < nodes.length; i++) {
+      const n = nodes[i];
+      if (n.x === undefined || n.y === undefined) continue;
+      const cx = Math.floor(n.x / cell);
+      const cy = Math.floor(n.y / cell);
+      const key = `${cx},${cy}`;
+      const arr = grid.get(key);
+      if (arr) arr.push(i);
+      else grid.set(key, [i]);
+    }
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      if (a.x === undefined || a.y === undefined) continue;
+      const cx = Math.floor(a.x / cell);
+      const cy = Math.floor(a.y / cell);
+      const ra = radiusOf(a);
+      for (let ox = -1; ox <= 1; ox++) {
+        for (let oy = -1; oy <= 1; oy++) {
+          const bucket = grid.get(`${cx + ox},${cy + oy}`);
+          if (!bucket) continue;
+          for (const j of bucket) {
+            if (j <= i) continue;
+            const b = nodes[j];
+            const dx = (b.x ?? 0) - a.x;
+            const dy = (b.y ?? 0) - a.y;
+            const minD = ra + radiusOf(b) + padding;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < minD * minD) {
+              const dist = Math.sqrt(distSq) || 0.1;
+              const push = ((minD - dist) / dist) * 0.45 * alpha;
+              const ux = dx === 0 && dy === 0 ? (i % 2 ? 1 : -1) : dx;
+              const uy = dx === 0 && dy === 0 ? (j % 2 ? 1 : -1) : dy;
+              a.vx = (a.vx ?? 0) - ux * push;
+              a.vy = (a.vy ?? 0) - uy * push;
+              b.vx = (b.vx ?? 0) + ux * push;
+              b.vy = (b.vy ?? 0) + uy * push;
+            }
+          }
+        }
+      }
+    }
+  };
+}
+
+export default function GraphCanvas({ nodes, links, focusId, locateTarget, highlightPath, onNodeClick, onNodeDoubleClick }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const fgRef = useRef<any>(null);
   const lastClickRef = useRef<{ id: string; time: number } | null>(null);
   const bornRef = useRef<Map<string, number>>(new Map());
+  const skipFitSeqRef = useRef<number>(0);
   const [size, setSize] = useState({ w: 800, h: 600 });
   const [imgTick, setImgTick] = useState(0);
   const [hover, setHover] = useState<string | null>(null);
+  const [locatedId, setLocatedId] = useState<string | null>(null);
 
   const big = nodes.length > 250;
   const focusedTree = nodes.length <= 45;
-  const animate = nodes.length < 300; // smooth 60fps pulse/entrance on compact views; auto-pause on huge views
+  const animate = nodes.length < 300;
 
   useEffect(() => {
     const el = wrapRef.current;
@@ -73,7 +126,7 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
     return () => ro.disconnect();
   }, []);
 
-  // Redraw canvas whenever a batch of images finishes loading (works even with autoPauseRedraw=true!)
+  // Redraw canvas whenever a batch of images finishes loading (works even with autoPauseRedraw=true)
   useEffect(() => subscribeImageLoads(() => setImgTick((t) => t + 1)), []);
 
   const graphData = useMemo(() => {
@@ -89,18 +142,19 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
     return s;
   }, [highlightPath]);
 
-  // Neighbours of the hovered node so everything else fades back cleanly.
-  const hoverSet = useMemo(() => {
-    if (!hover) return null;
-    const s = new Set([hover]);
+  // Active spotlight: either hovered node OR a celebrity located via the search bar dwell.
+  const spotlight = hover ?? locatedId;
+  const spotlightSet = useMemo(() => {
+    if (!spotlight) return null;
+    const s = new Set([spotlight]);
     for (const l of links) {
       const a = endpointId(l.source);
       const b = endpointId(l.target);
-      if (a === hover) s.add(b);
-      if (b === hover) s.add(a);
+      if (a === spotlight) s.add(b);
+      if (b === spotlight) s.add(a);
     }
     return s;
-  }, [hover, links]);
+  }, [spotlight, links]);
 
   // Parallel edges between the same pair get a gentle curve; single edges stay straight.
   const curvature = useMemo(() => {
@@ -116,57 +170,69 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
     return map;
   }, [links]);
 
-  // Physics: spacing + gentle radial gravity so disconnected clusters stay compact instead of flying off-screen.
+  // Spacious, breathable physics (no crushing gravity) + O(N) anti-overlap collision.
   useEffect(() => {
     const fg = fgRef.current;
     if (!fg) return;
-    fg.d3Force("charge")?.strength(big ? -180 : focusedTree ? -480 : -340).distanceMax(big ? 320 : 520);
-    fg.d3Force("link")?.distance((l: GraphEdge) => (l.type === "parent_child" ? 75 : focusedTree ? 130 : big ? 75 : 105));
-
-    const pull = big ? 0.09 : 0.05;
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const gravity = (alpha: number) => {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      for (const n of graphData.nodes as any[]) {
-        if (n.x !== undefined && n.y !== undefined) {
-          n.vx = (n.vx ?? 0) - n.x * pull * alpha;
-          n.vy = (n.vy ?? 0) - n.y * pull * alpha;
-        }
-      }
-    };
-    fg.d3Force("gravity", gravity);
+    fg.d3Force("charge")?.strength(big ? -360 : focusedTree ? -540 : -450).distanceMax(big ? 750 : 650);
+    fg.d3Force("link")?.distance((l: GraphEdge) => (l.type === "parent_child" ? 90 : big ? 130 : focusedTree ? 145 : 130));
+    fg.d3Force("gravity", null);
+    fg.d3Force("collide", makeCollideForce(graphData.nodes, big ? 18 : 24));
     fg.d3ReheatSimulation();
   }, [graphData, big, focusedTree]);
 
-  // Animated camera fit when graph changes; avoids zooming out into tiny unreadable dots.
+  // Fit graph when view changes (unless we're flying straight to a locateTarget).
   useEffect(() => {
+    if (locateTarget && locateTarget.seq === skipFitSeqRef.current) return;
     const t = setTimeout(() => {
       const fg = fgRef.current;
       if (!fg) return;
-      fg.zoomToFit(600, focusedTree ? 80 : 50);
+      fg.zoomToFit(650, focusedTree ? 80 : 55);
       setTimeout(() => {
-        const z = fg.zoom();
-        if (z > 2.2) fg.zoom(2.2, 250);
-        else if (!big && z < 0.72) fg.zoom(0.75, 300);
-      }, 650);
-    }, big ? 1000 : 750);
+        if (fg.zoom() > 2.2) fg.zoom(2.2, 250);
+      }, 700);
+    }, big ? 1100 : 800);
     return () => clearTimeout(t);
-  }, [graphData, big, focusedTree]);
+  }, [graphData, big, focusedTree]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Glide to a person when selected.
+  // Smooth fly-and-zoom straight onto a celebrity on the big map (triggered by hovering a search result).
+  useEffect(() => {
+    if (!locateTarget) {
+      setLocatedId(null);
+      return;
+    }
+    skipFitSeqRef.current = locateTarget.seq;
+    setLocatedId(locateTarget.id);
+
+    let attempts = 0;
+    const tryFly = () => {
+      const fg = fgRef.current;
+      const n = graphData.nodes.find((x) => x.id === locateTarget.id) as (GraphNode & { x?: number; y?: number }) | undefined;
+      if (fg && n?.x !== undefined && n?.y !== undefined && (Math.abs(n.x) > 0.01 || Math.abs(n.y) > 0.01 || attempts > 8)) {
+        fg.centerAt(n.x, n.y, 900);
+        fg.zoom(2.4, 900);
+        return;
+      }
+      if (attempts++ < 20) timer = setTimeout(tryFly, 120);
+    };
+    let timer: ReturnType<typeof setTimeout> = setTimeout(tryFly, 100);
+    return () => clearTimeout(timer);
+  }, [locateTarget, graphData]);
+
+  // Glide gently to a selected node when clicked.
   useEffect(() => {
     if (!focusId) return;
+    setLocatedId(null);
     const n = nodes.find((x) => x.id === focusId) as (GraphNode & { x?: number; y?: number }) | undefined;
     if (n?.x !== undefined && n?.y !== undefined) {
       fgRef.current?.centerAt(n.x, n.y, 550);
-      if (fgRef.current && fgRef.current.zoom() < 1.1) fgRef.current.zoom(1.35, 550);
     }
   }, [focusId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const drawNode = useCallback(
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     (node: any, ctx: CanvasRenderingContext2D, scale: number) => {
-      void imgTick; // bind image-load batches so ForceGraph2D repaints when photos arrive
+      void imgTick;
       const n = node as GraphNode & { x: number; y: number };
       const now = performance.now();
       if (!bornRef.current.has(n.id)) bornRef.current.set(n.id, now);
@@ -174,34 +240,39 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
       const pop = age >= 1 ? 1 : Math.max(0.01, easeOutBack(age));
 
       const isFocus = n.id === focusId;
+      const isLocated = n.id === locatedId;
       const isHovered = hover === n.id;
       const onPath = pathNodes ? pathNodes.has(n.id) : false;
-      const highlighted = isFocus || isHovered || onPath || (hoverSet?.has(n.id) ?? false);
-      const dimmed = (pathNodes !== null && !onPath) || (hoverSet !== null && !hoverSet.has(n.id));
+      const highlighted = isFocus || isLocated || isHovered || onPath || (spotlightSet?.has(n.id) ?? false);
+      const dimmed = (pathNodes !== null && !onPath) || (spotlightSet !== null && !spotlightSet.has(n.id));
       const baseR = radiusOf(n);
-      const r = (isFocus || onPath ? baseR * 1.25 : isHovered ? baseR * 1.12 : baseR) * pop;
+      const r = (isFocus || isLocated || onPath ? baseR * 1.25 : isHovered ? baseR * 1.12 : baseR) * pop;
 
-      // Performance fast-path when zoomed far out on 400–1000 node graphs: draw crisp dots until zoomed in.
-      if (big && scale < 0.42 && !highlighted) {
+      // Fast-path when zoomed far out on 400–1000 node graphs: crisp dots until zoomed in or spotlighted.
+      if (big && scale < 0.38 && !highlighted) {
         ctx.beginPath();
-        ctx.arc(n.x, n.y, r * 0.75, 0, 2 * Math.PI);
-        ctx.fillStyle = dimmed ? "rgba(51,65,85,0.22)" : "#334155";
+        ctx.arc(n.x, n.y, r * 0.72, 0, 2 * Math.PI);
+        ctx.fillStyle = dimmed ? "rgba(51,65,85,0.18)" : "#334155";
         ctx.fill();
-        ctx.strokeStyle = dimmed ? "rgba(71,85,105,0.2)" : "#64748b";
+        ctx.strokeStyle = dimmed ? "rgba(71,85,105,0.16)" : "#64748b";
         ctx.lineWidth = 1 / Math.max(scale, 0.25);
         ctx.stroke();
         return;
       }
 
       ctx.save();
-      ctx.globalAlpha = (dimmed ? 0.2 : 1) * Math.min(1, age * 2);
+      ctx.globalAlpha = (dimmed ? 0.16 : 1) * Math.min(1, age * 2);
 
-      // Soft glow behind selected / path nodes
-      if (isFocus || onPath) {
-        const pulse = animate ? (Math.sin(now / 280) + 1) / 2 : 0.5;
+      // Soft pulsing halo behind selected / located / path nodes
+      if (isFocus || isLocated || onPath) {
+        const pulse = animate ? (Math.sin(now / 260) + 1) / 2 : 0.6;
         ctx.beginPath();
-        ctx.arc(n.x, n.y, r + 4 + pulse * 5, 0, 2 * Math.PI);
-        ctx.fillStyle = onPath ? `rgba(250,204,21,${0.12 + pulse * 0.12})` : `rgba(56,189,248,${0.12 + pulse * 0.14})`;
+        ctx.arc(n.x, n.y, r + 4 + pulse * 6, 0, 2 * Math.PI);
+        ctx.fillStyle = onPath
+          ? `rgba(250,204,21,${0.14 + pulse * 0.14})`
+          : isLocated
+            ? `rgba(56,189,248,${0.18 + pulse * 0.18})`
+            : `rgba(56,189,248,${0.12 + pulse * 0.14})`;
         ctx.fill();
       }
 
@@ -211,7 +282,7 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
       ctx.fillStyle = "#1e293b";
       ctx.fill();
       ctx.clip();
-      const img = requestImage(n.imageUrl, isFocus || isHovered || focusedTree);
+      const img = requestImage(n.imageUrl, isFocus || isLocated || isHovered || focusedTree || (spotlightSet?.has(n.id) ?? false));
       if (img) {
         const s = Math.min(img.width, img.height);
         const f = n.imageFocus ?? DEFAULT_FOCUS;
@@ -227,29 +298,33 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
 
       ctx.beginPath();
       ctx.arc(n.x, n.y, r, 0, 2 * Math.PI);
-      ctx.lineWidth = (isFocus || onPath || isHovered ? 2.5 : 1.2) / Math.max(scale, 0.7);
-      ctx.strokeStyle = onPath ? "#facc15" : isFocus ? "#38bdf8" : isHovered ? "#e2e8f0" : "#475569";
+      ctx.lineWidth = (isFocus || isLocated || onPath || isHovered ? 2.5 : 1.2) / Math.max(scale, 0.7);
+      ctx.strokeStyle = onPath ? "#facc15" : isFocus || isLocated ? "#38bdf8" : isHovered ? "#e2e8f0" : "#475569";
       ctx.stroke();
 
-      // Name label: always on focused views & hovered/selected; on dense views once zoomed in.
-      const showLabel = focusedTree || scale > (big ? 0.85 : 0.6) || highlighted;
+      // Name label: constant ~11.5px on screen regardless of zoom (never explodes into giant letters!),
+      // and NEVER rendered on dimmed background nodes so hovering/locating stays 100% clutter-free.
+      const showLabel = !dimmed && (focusedTree || highlighted || scale > (big ? 1.35 : 0.75));
       if (showLabel && age > 0.4) {
-        const fontPx = Math.min(Math.max(10, 11.5 / scale), 15);
-        ctx.font = `${isFocus || onPath ? "600 " : ""}${fontPx}px sans-serif`;
+        const fontPx = Math.min(Math.max(3.2, 11.5 / scale), 12);
+        const padX = 4 / Math.max(scale, 0.85);
+        const padY = 2 / Math.max(scale, 0.85);
+        const gap = 3 / Math.max(scale, 0.85);
+
+        ctx.font = `${isFocus || isLocated || onPath ? "600 " : ""}${fontPx}px sans-serif`;
         const w = ctx.measureText(n.name).width;
-        const pad = 3.5;
-        const ly = n.y + r + 3;
-        ctx.fillStyle = "rgba(11, 15, 23, 0.85)";
-        ctx.fillRect(n.x - w / 2 - pad, ly, w + pad * 2, fontPx + 3.5);
+        const ly = n.y + r + gap;
+        ctx.fillStyle = "rgba(11, 15, 23, 0.86)";
+        ctx.fillRect(n.x - w / 2 - padX, ly, w + padX * 2, fontPx + padY * 2);
         ctx.textAlign = "center";
         ctx.textBaseline = "top";
-        ctx.fillStyle = onPath ? "#fde047" : isFocus ? "#7dd3fc" : "#e2e8f0";
-        ctx.fillText(n.name, n.x, ly + 1.5);
+        ctx.fillStyle = onPath ? "#fde047" : isFocus || isLocated ? "#7dd3fc" : "#e2e8f0";
+        ctx.fillText(n.name, n.x, ly + padY);
       }
 
       ctx.restore();
     },
-    [focusId, hover, hoverSet, pathNodes, animate, big, focusedTree, imgTick],
+    [focusId, locatedId, hover, spotlightSet, pathNodes, animate, big, focusedTree, imgTick],
   );
 
   const isPathLink = useCallback(
@@ -260,7 +335,7 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
     [pathPairs],
   );
 
-  // Draw inline date/status pills on edges when in focus tree, zoomed in, or hovering a celebrity.
+  // Draw sleek date/status pills on edges when in focus tree, hovering/locating, or zoomed into a node.
   const drawEdgeLabel = useCallback(
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     (link: any, ctx: CanvasRenderingContext2D, scale: number) => {
@@ -272,16 +347,15 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
 
       const a = e.source.id;
       const b = e.target.id;
-      const touchesHover = hover !== null && (a === hover || b === hover);
+      const touchesSpot = spotlight !== null && (a === spotlight || b === spotlight);
       const touchesFocus = focusId !== null && (a === focusId || b === focusId);
       const onPath = isPathLink(e);
 
-      // Show pills for hovered/selected/path edges, all edges in compact focus trees, or zoomed-in current edges.
       const shouldShow =
         onPath ||
-        touchesHover ||
+        touchesSpot ||
         (focusedTree && (scale > 0.7 || touchesFocus)) ||
-        (scale > 1.35 && !hover && (EDGE_STYLE[e.type].current || touchesFocus));
+        (!spotlight && scale > 1.8 && (EDGE_STYLE[e.type].current || touchesFocus));
 
       if (!shouldShow) return;
 
@@ -291,25 +365,24 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
       if (dist < 28) return;
 
       const c = curvature.get(link as GraphEdge) ?? 0;
-      // Midpoint of quadratic Bezier curve used by force-graph: control point is perpendicular by c * dist / 2
       const mx = (e.source.x + e.target.x) / 2 - dy * c * 0.5;
       const my = (e.source.y + e.target.y) / 2 + dx * c * 0.5;
 
       const text = edgeTag(e);
       const isCurrent = Boolean(EDGE_STYLE[e.type].current);
-      const fontPx = Math.min(Math.max(8.5, 10 / scale), 12);
+      const fontPx = Math.min(Math.max(2.8, 9.5 / scale), 10);
+      const px = 4 / Math.max(scale, 0.85);
+      const py = 1.8 / Math.max(scale, 0.85);
 
       ctx.save();
       ctx.font = `${isCurrent || onPath ? "600 " : ""}${fontPx}px sans-serif`;
       const tw = ctx.measureText(text).width;
-      const px = 4.5;
-      const py = 2;
       const bw = tw + px * 2;
       const bh = fontPx + py * 2;
 
-      ctx.fillStyle = isCurrent ? "rgba(15, 23, 42, 0.94)" : "rgba(11, 15, 23, 0.86)";
+      ctx.fillStyle = isCurrent ? "rgba(15, 23, 42, 0.94)" : "rgba(11, 15, 23, 0.88)";
       ctx.strokeStyle = onPath ? "#facc15" : EDGE_STYLE[e.type].color;
-      ctx.lineWidth = (isCurrent || onPath ? 1.4 : 0.8) / Math.max(scale, 0.8);
+      ctx.lineWidth = (isCurrent || onPath ? 1.3 : 0.8) / Math.max(scale, 0.85);
 
       ctx.beginPath();
       ctx.roundRect(mx - bw / 2, my - bh / 2, bw, bh, bh / 2);
@@ -319,10 +392,10 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
       ctx.fillStyle = onPath ? "#fde047" : isCurrent ? "#f8fafc" : "#cbd5e1";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText(text, mx, my + 0.5);
+      ctx.fillText(text, mx, my);
       ctx.restore();
     },
-    [hover, focusId, focusedTree, curvature, isPathLink],
+    [spotlight, focusId, focusedTree, curvature, isPathLink],
   );
 
   return (
@@ -334,10 +407,10 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
         graphData={graphData}
         backgroundColor="rgba(0,0,0,0)"
         nodeRelSize={NODE_R}
-        d3VelocityDecay={0.38}
+        d3VelocityDecay={0.35}
         autoPauseRedraw={!animate}
-        warmupTicks={big ? 110 : 25}
-        cooldownTicks={big ? 70 : 120}
+        warmupTicks={big ? 35 : 0}
+        cooldownTicks={big ? 100 : 130}
         nodeCanvasObject={drawNode}
         nodePointerAreaPaint={(node, color, ctx) => {
           const n = node as GraphNode & { x: number; y: number };
@@ -356,6 +429,7 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
           document.body.style.cursor = n ? "pointer" : "default";
         }}
         onNodeClick={(n) => {
+          setLocatedId(null);
           const id = (n as GraphNode).id;
           const now = Date.now();
           const prev = lastClickRef.current;
@@ -367,19 +441,20 @@ export default function GraphCanvas({ nodes, links, focusId, highlightPath, onNo
             onNodeClick(id);
           }
         }}
+        onBackgroundClick={() => setLocatedId(null)}
         linkColor={(l) => {
           const e = l as GraphEdge;
-          if (pathPairs) return isPathLink(e) ? "#facc15" : "rgba(100,116,139,0.14)";
-          if (hover) {
-            const touches = endpointId(e.source) === hover || endpointId(e.target) === hover;
-            return touches ? EDGE_STYLE[e.type].color : "rgba(100,116,139,0.1)";
+          if (pathPairs) return isPathLink(e) ? "#facc15" : "rgba(100,116,139,0.12)";
+          if (spotlight) {
+            const touches = endpointId(e.source) === spotlight || endpointId(e.target) === spotlight;
+            return touches ? EDGE_STYLE[e.type].color : "rgba(100,116,139,0.08)";
           }
           return EDGE_STYLE[e.type].color;
         }}
         linkWidth={(l) => {
           const e = l as GraphEdge;
           if (pathPairs) return isPathLink(e) ? 4 : 1;
-          if (EDGE_STYLE[e.type].current) return 3.2;
+          if (EDGE_STYLE[e.type].current) return 3;
           return e.type === "parent_child" ? 1.5 : 2;
         }}
         linkLabel={(l) => {

@@ -4,9 +4,13 @@ import { DEFAULT_FOCUS, type GraphNode } from "../types";
 interface Props {
   nodes: GraphNode[];
   degree?: Map<string, number>;
+  /** Clicking a result isolates/opens that celebrity's highlighted tree. */
   onSelect: (id: string) => void;
+  /** Dwelling on a result (3s hover, or clicking the locate button) zooms into them on the big map. */
+  onLocateOnMap?: (id: string) => void;
 }
 
+const DWELL_MS = 3000;
 const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 function score(name: string, q: string): number {
@@ -15,7 +19,6 @@ function score(name: string, q: string): number {
   if (n.startsWith(q)) return 60;
   if (n.split(/[\s\-.']+/).some((w) => w.startsWith(q))) return 40;
   if (n.includes(q)) return 20;
-  // loose "all tokens present" match, e.g. "pitt brad"
   const tokens = q.split(/\s+/).filter(Boolean);
   if (tokens.length > 1 && tokens.every((t) => n.includes(t))) return 15;
   return 0;
@@ -34,11 +37,13 @@ function Highlight({ text, q }: { text: string; q: string }) {
   );
 }
 
-export default function SearchBar({ nodes, degree, onSelect }: Props) {
+export default function SearchBar({ nodes, degree, onSelect, onLocateOnMap }: Props) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
+  const [dwellingId, setDwellingId] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const dwellTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const q = norm(query.trim());
   const matches = useMemo(() => {
@@ -51,7 +56,20 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
       .map((x) => x.n);
   }, [q, nodes, degree]);
 
-  useEffect(() => setActive(0), [q]);
+  const cancelDwell = () => {
+    if (dwellTimerRef.current !== null) {
+      clearTimeout(dwellTimerRef.current);
+      dwellTimerRef.current = null;
+    }
+    setDwellingId(null);
+  };
+
+  useEffect(() => {
+    setActive(0);
+    cancelDwell();
+  }, [q]);
+
+  useEffect(() => () => cancelDwell(), []);
 
   // "/" focuses the search box from anywhere
   useEffect(() => {
@@ -66,10 +84,27 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
   }, []);
 
   const pick = (n: GraphNode) => {
+    cancelDwell();
     onSelect(n.id);
     setQuery("");
     setOpen(false);
     inputRef.current?.blur();
+  };
+
+  const locate = (n: GraphNode) => {
+    cancelDwell();
+    onLocateOnMap?.(n.id);
+    setOpen(false);
+    inputRef.current?.blur();
+  };
+
+  const startDwell = (n: GraphNode) => {
+    if (!onLocateOnMap) return;
+    cancelDwell();
+    setDwellingId(n.id);
+    dwellTimerRef.current = setTimeout(() => {
+      locate(n);
+    }, DWELL_MS);
   };
 
   return (
@@ -87,7 +122,12 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
-          onBlur={() => setTimeout(() => setOpen(false), 150)}
+          onBlur={() =>
+            setTimeout(() => {
+              cancelDwell();
+              setOpen(false);
+            }, 180)
+          }
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") {
               e.preventDefault();
@@ -98,6 +138,7 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
             } else if (e.key === "Enter" && matches[active]) {
               pick(matches[active]);
             } else if (e.key === "Escape") {
+              cancelDwell();
               setOpen(false);
               inputRef.current?.blur();
             }
@@ -113,42 +154,97 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
       </div>
 
       {open && q && (
-        <ul className="glass animate-fade-up absolute z-30 mt-2 w-full overflow-hidden rounded-xl shadow-2xl">
-          {matches.length === 0 && <li className="px-3 py-3 text-sm text-slate-500">No match for “{query}”</li>}
-          {matches.map((n, i) => (
-            <li key={n.id}>
-              <button
-                className={`flex w-full items-center gap-3 px-3 py-2 text-left transition ${i === active ? "bg-sky-500/15" : "hover:bg-slate-800/70"}`}
-                onMouseEnter={() => setActive(i)}
-                onMouseDown={() => pick(n)}
-              >
-                {n.imageUrl ? (
-                  <img
-                    src={n.imageUrl}
-                    alt=""
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                    className="h-9 w-9 shrink-0 rounded-full border border-slate-700 object-cover"
-                    style={{ objectPosition: `${(n.imageFocus ?? DEFAULT_FOCUS).x * 100}% ${(n.imageFocus ?? DEFAULT_FOCUS).y * 100}%` }}
-                  />
-                ) : (
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-700 bg-slate-800 text-xs font-semibold text-slate-400">
-                    {n.name.split(/\s+/).slice(0, 2).map((p) => p[0]).join("").toUpperCase()}
+        <div
+          className="glass animate-fade-up absolute z-30 mt-2 w-full overflow-hidden rounded-xl shadow-2xl"
+          onMouseLeave={cancelDwell}
+        >
+          <ul>
+            {matches.length === 0 && <li className="px-3 py-3 text-sm text-slate-500">No match for “{query}”</li>}
+            {matches.map((n, i) => {
+              const isDwelling = dwellingId === n.id;
+              return (
+                <li key={n.id} className="relative">
+                  <div
+                    className={`flex w-full items-center gap-2.5 px-3 py-2 text-left transition ${
+                      i === active ? "bg-sky-500/15" : "hover:bg-slate-800/70"
+                    }`}
+                    onMouseEnter={() => {
+                      setActive(i);
+                      startDwell(n);
+                    }}
+                    onMouseLeave={() => {
+                      if (dwellingId === n.id) cancelDwell();
+                    }}
+                  >
+                    <button className="flex min-w-0 flex-1 items-center gap-3 text-left" onMouseDown={() => pick(n)}>
+                      {n.imageUrl ? (
+                        <img
+                          src={n.imageUrl}
+                          alt=""
+                          loading="lazy"
+                          referrerPolicy="no-referrer"
+                          className="h-9 w-9 shrink-0 rounded-full border border-slate-700 object-cover"
+                          style={{
+                            objectPosition: `${(n.imageFocus ?? DEFAULT_FOCUS).x * 100}% ${(n.imageFocus ?? DEFAULT_FOCUS).y * 100}%`,
+                          }}
+                        />
+                      ) : (
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-700 bg-slate-800 text-xs font-semibold text-slate-400">
+                          {n.name
+                            .split(/\s+/)
+                            .slice(0, 2)
+                            .map((p) => p[0])
+                            .join("")
+                            .toUpperCase()}
+                        </div>
+                      )}
+                      <div className="min-w-0 flex-1">
+                        <div className="truncate text-sm text-slate-100">
+                          <Highlight text={n.name} q={q} />
+                        </div>
+                        <div className="truncate text-xs text-slate-500">
+                          {isDwelling ? (
+                            <span className="text-sky-300">Zooming on map…</span>
+                          ) : (
+                            [n.roles[0], n.birthYear && `b. ${n.birthYear}`].filter(Boolean).join(" · ")
+                          )}
+                        </div>
+                      </div>
+                    </button>
+                    {onLocateOnMap && (
+                      <button
+                        title="Zoom to person on the big map"
+                        onMouseDown={(e) => {
+                          e.stopPropagation();
+                          locate(n);
+                        }}
+                        className="shrink-0 rounded-lg border border-slate-700/80 bg-slate-800/80 px-1.5 py-1 text-[11px] text-slate-300 hover:border-sky-400 hover:text-sky-200"
+                      >
+                        ◎
+                      </button>
+                    )}
+                    {degree && (
+                      <span className="shrink-0 rounded-full bg-slate-800 px-2 py-0.5 text-[11px] text-slate-400">
+                        {degree.get(n.id) ?? 0}
+                      </span>
+                    )}
                   </div>
-                )}
-                <div className="min-w-0 flex-1">
-                  <div className="truncate text-sm text-slate-100">
-                    <Highlight text={n.name} q={q} />
-                  </div>
-                  <div className="truncate text-xs text-slate-500">
-                    {[n.roles[0], n.birthYear && `b. ${n.birthYear}`].filter(Boolean).join(" · ")}
-                  </div>
-                </div>
-                {degree && <span className="shrink-0 rounded-full bg-slate-800 px-2 py-0.5 text-[11px] text-slate-400">{degree.get(n.id) ?? 0} links</span>}
-              </button>
-            </li>
-          ))}
-        </ul>
+                  {/* Smooth dwell-to-locate progress bar */}
+                  {isDwelling && (
+                    <div className="pointer-events-none absolute bottom-0 left-0 h-0.5 w-full bg-slate-800">
+                      <div className="animate-dwell-bar h-full bg-sky-400" />
+                    </div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          {matches.length > 0 && onLocateOnMap && (
+            <div className="border-t border-slate-800/80 bg-slate-950/60 px-3 py-1.5 text-[10px] text-slate-500">
+              Click: open tree · Hold 3s (or ◎): zoom on big map
+            </div>
+          )}
+        </div>
       )}
     </div>
   );
