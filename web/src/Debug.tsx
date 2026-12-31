@@ -48,6 +48,7 @@ function Card({
               src={node.imageUrl}
               alt=""
               loading="lazy"
+              referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
               style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
             />
@@ -57,6 +58,7 @@ function Card({
               src={node.imageUrl}
               alt=""
               loading="lazy"
+              referrerPolicy="no-referrer"
               className="block max-h-24 max-w-[7rem] object-contain"
               onLoad={(e) => setDim({ w: e.currentTarget.naturalWidth, h: e.currentTarget.naturalHeight })}
             />
