@@ -179,6 +179,53 @@ def _commons_thumb(url: str, width: int = 200) -> str:
     return url.replace("http://", "https://") + f"?width={width}"
 
 
+def fetch_person_extras(ids: list[str], use_cache: bool = True) -> dict[str, dict]:
+    """Fetch death year (P570) and reported number of children (P1971) in large batches."""
+    out: dict[str, dict] = {}
+    for chunk in _chunks(sorted(set(ids)), 150):
+        values = " ".join(f"wd:{i}" for i in chunk)
+        query = f"""
+        SELECT ?p (SAMPLE(?died) AS ?death) (MAX(?num) AS ?kids) WHERE {{
+          VALUES ?p {{ {values} }}
+          OPTIONAL {{ ?p wdt:P570 ?died }}
+          OPTIONAL {{ ?p wdt:P1971 ?num }}
+        }} GROUP BY ?p
+        """
+        for r in sparql(query, use_cache):
+            pid = qid(_val(r, "p"))
+            death = _val(r, "death")
+            kids = _val(r, "kids")
+            dyear = int(death[:4]) if death and death[:4].lstrip("-").isdigit() else None
+            kcount = None
+            if kids:
+                try:
+                    kcount = int(float(kids))
+                except ValueError:
+                    kcount = None
+            if dyear is not None or kcount is not None:
+                out[pid] = {"deathYear": dyear, "childrenCount": kcount}
+    return out
+
+
+def fetch_child_parents(child_ids: list[str], use_cache: bool = True) -> dict[str, set[str]]:
+    """For each child Q-ID, fetch father (P22) and mother (P25) so shared children match even when one parent wasn't expanded."""
+    parents: dict[str, set[str]] = {}
+    for chunk in _chunks(sorted(set(child_ids)), 150):
+        values = " ".join(f"wd:{i}" for i in chunk)
+        query = f"""
+        SELECT ?c ?parent WHERE {{
+          VALUES ?c {{ {values} }}
+          {{ ?c wdt:P22 ?parent }} UNION {{ ?c wdt:P25 ?parent }}
+          FILTER(isIRI(?parent))
+        }}
+        """
+        for r in sparql(query, use_cache):
+            cid = qid(_val(r, "c"))
+            pid = qid(_val(r, "parent"))
+            parents.setdefault(cid, set()).add(pid)
+    return parents
+
+
 def fetch_relations(ids: list[str], use_cache: bool = True) -> list[dict]:
     """Spouse (P26), partner (P451) and child (P40) statements with start/end qualifiers."""
     out: list[dict] = []
