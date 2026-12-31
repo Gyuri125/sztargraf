@@ -2,7 +2,7 @@
 
 Who dated whom, who's whose ex, and how many kids came out of it. Sztárgráf is an interactive graph of celebrity relationships: pick a star, see their love life and family tree as a glowing web of marriages, breakups and children, and hop from person to person.
 
-Everything runs as a static site on GitHub Pages. The data (1,100+ celebrities) comes from [Wikidata](https://www.wikidata.org/) and is refreshed automatically every week via GitHub Actions, with a small hand-edited file on top for the things Wikidata hasn't caught up with yet.
+Everything runs as a static site on GitHub Pages. The data (3,000+ celebrities, spouses, and families) comes from [Wikidata](https://www.wikidata.org/) and is refreshed automatically every week via GitHub Actions, with a small hand-edited file on top for the things Wikidata hasn't caught up with yet.
 
 **Live site:** https://gyuri125.github.io/sztargraf/
 
