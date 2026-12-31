@@ -4,6 +4,8 @@ export interface Child {
   id?: string;
   name: string;
   birthYear?: number;
+  otherParentId?: string;
+  otherParentName?: string;
 }
 
 export interface GraphNode {
@@ -11,11 +13,14 @@ export interface GraphNode {
   name: string;
   roles: string[];
   birthYear?: number;
+  deathYear?: number;
   imageUrl?: string;
   /** Where the square avatar crop sits inside the photo, 0..1 on each axis (set from image reviews). */
   imageFocus?: { x: number; y: number };
   wikiUrl?: string;
   sitelinks: number;
+  children?: Child[];
+  childrenCount?: number;
 }
 
 export interface GraphEdge {
@@ -44,10 +49,10 @@ export interface GraphFile {
   edges: GraphEdge[];
 }
 
-export const EDGE_STYLE: Record<EdgeType, { color: string; label: string; dash?: number[] }> = {
-  spouse: { color: "#22c55e", label: "Married" },
+export const EDGE_STYLE: Record<EdgeType, { color: string; label: string; dash?: number[]; current?: boolean }> = {
+  spouse: { color: "#22c55e", label: "Married (current)", current: true },
+  partner: { color: "#ec4899", label: "Partner (current)", current: true },
   ex_spouse: { color: "#ef4444", label: "Ex-spouse", dash: [6, 4] },
-  partner: { color: "#fb923c", label: "Partner" },
-  ex_partner: { color: "#fdba74", label: "Ex-partner", dash: [2, 3] },
+  ex_partner: { color: "#f59e0b", label: "Ex-partner", dash: [2, 3] },
   parent_child: { color: "#60a5fa", label: "Parent → child" },
 };
