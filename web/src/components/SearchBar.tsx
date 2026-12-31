@@ -123,9 +123,18 @@ export default function SearchBar({ nodes, degree, onSelect }: Props) {
                 onMouseDown={() => pick(n)}
               >
                 {n.imageUrl ? (
-                  <img src={n.imageUrl} alt="" loading="lazy" className="h-9 w-9 shrink-0 rounded-full border border-slate-700 object-cover" style={{ objectPosition: `${(n.imageFocus ?? DEFAULT_FOCUS).x * 100}% ${(n.imageFocus ?? DEFAULT_FOCUS).y * 100}%` }} />
+                  <img
+                    src={n.imageUrl}
+                    alt=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="h-9 w-9 shrink-0 rounded-full border border-slate-700 object-cover"
+                    style={{ objectPosition: `${(n.imageFocus ?? DEFAULT_FOCUS).x * 100}% ${(n.imageFocus ?? DEFAULT_FOCUS).y * 100}%` }}
+                  />
                 ) : (
-                  <div className="h-9 w-9 shrink-0 rounded-full bg-slate-800" />
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-700 bg-slate-800 text-xs font-semibold text-slate-400">
+                    {n.name.split(/\s+/).slice(0, 2).map((p) => p[0]).join("").toUpperCase()}
+                  </div>
                 )}
                 <div className="min-w-0 flex-1">
                   <div className="truncate text-sm text-slate-100">
